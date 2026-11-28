@@ -37,7 +37,10 @@ async function api(action,body={},auth){
  const get=['state','board'].includes(action);
  const key=auth??(desk?readKey('host.'+code):token('player'));
  const r=await fetch('/api/'+action+(get?'?kind=roulette&code='+encodeURIComponent(code):''),{method:get?'GET':'POST',headers:{'X-Device':key||'','Content-Type':'application/json'},body:get?undefined:JSON.stringify({kind:'roulette',code,step:state?.step,...body}),cache:'no-store'});
- const data=await r.json();if(!r.ok)throw Error(data.error||'The room did not respond.');return data;
+ let data;
+ try { data=await r.json(); }
+ catch { throw Error('The game server could not open this room. Ask your host to check the Worker deployment.'); }
+ if(!r.ok)throw Error(data.error||'The room did not respond.');return data;
 }
 async function create(solo,mixed=false,avatar=0){
  const k=solo?'solo':'class',id=token('pending.'+k),r=await api('create',{solo,mixed,avatar,...schedule},id);setKey('settings.'+r.code,JSON.stringify(schedule));setKey('host.'+r.code,id);setKey('resume','desk='+r.code);localStorage.removeItem('risk.pending.'+k);location.assign((localFile?location.pathname:'/')+'?desk='+r.code);

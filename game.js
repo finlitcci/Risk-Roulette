@@ -8,6 +8,7 @@ async function api(req,db){
  const raw=req.method==='GET'?'{}':await req.text();need(raw.length<4096,'Request too large.');
  let b;try{b=JSON.parse(raw)}catch{need(false,'Invalid request.')}need(b&&typeof b==='object','Invalid request.');
  if(a==='create'){
+   await db.prepare(ROOM_SCHEMA).run();
    for(let i=0;i<12;i++){
     let found=await db.prepare('SELECT code FROM rooms WHERE host=?').bind(t).first();if(found)return found;
     const code=Array.from(crypto.getRandomValues(new Uint8Array(5)),x=>'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[x%32]).join('');

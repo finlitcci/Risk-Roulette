@@ -14,5 +14,5 @@ for(const f of fs.readdirSync(new URL('rr-art/',import.meta.url))){
  assets['/rr-art/'+f]=[type,type==='text/plain'?read('rr-art/'+f):fs.readFileSync(new URL('rr-art/'+f,import.meta.url)).toString('base64')];
 }
 fs.mkdirSync('dist/server',{recursive:true});fs.mkdirSync('dist/.openai',{recursive:true});
-fs.writeFileSync('dist/server/index.js','const ASSETS='+JSON.stringify(assets)+';\n'+'const RR_CLASSIC='+read('risk-classic.json')+';\nconst RR_CARDS='+read('risk-cards.json')+';\n'+read('risk-math.js')+'\n'+read('risk-game.js')+'\n'+read('game.js'));
+fs.writeFileSync('dist/server/index.js','const ROOM_SCHEMA='+JSON.stringify(read('drizzle/0000_flats.sql'))+';\nconst ASSETS='+JSON.stringify(assets)+';\n'+'const RR_CLASSIC='+read('risk-classic.json')+';\nconst RR_CARDS='+read('risk-cards.json')+';\n'+read('risk-math.js')+'\n'+read('risk-game.js')+'\n'+read('game.js'));
 fs.copyFileSync('.openai/hosting.json','dist/.openai/hosting.json');

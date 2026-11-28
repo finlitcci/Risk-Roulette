@@ -8,5 +8,5 @@ With Node.js 24, run `npm run build` and then `npm start`. Open the address prin
 
 ## Build for other environments
 
-- For Cloudflare Workers, run `npm run build` and deploy `dist/server/index.js` as the Worker entry point. Bind a D1 database as `DB` and initialize it with `drizzle/0000_flats.sql`.
+- For Cloudflare Workers, use the repository root and deploy with `npx wrangler@latest deploy`. The Wrangler config builds the Worker and binds the room database. The first room creation initializes its table.
 - For offline play, run `node build-offline.mjs` and open `Risk-Roulette-Offline.html`.
