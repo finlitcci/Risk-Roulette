@@ -1,0 +1,224 @@
+{
+  "escape": [
+    {
+      "title": "The envelope under the door",
+      "message": "Rent is due this afternoon. Someone slipped a new payment address under your door. Find the three pieces of the handoff before anyone presses Send.",
+      "clues": [
+        [
+          "Front mat",
+          "A handwritten note asks for $960 at a new address before noon. It has no signature."
+        ],
+        [
+          "Kitchen drawer",
+          "Your signed lease lists Cedar Office and a phone number ending in 2041. It says to confirm changes with that office."
+        ],
+        [
+          "Desk",
+          "Yesterday\u2019s receipt shows $960 paid to Cedar Office. The new address has never appeared on a receipt."
+        ]
+      ],
+      "polls": [
+        {
+          "question": "What changed?",
+          "choices": [
+            "The rent amount",
+            "The recipient address",
+            "The unit number"
+          ],
+          "correct": 1
+        },
+        {
+          "question": "Which contact can verify the change?",
+          "choices": [
+            "The reply address on the note",
+            "A number sent by its author",
+            "The office number in the lease"
+          ],
+          "correct": 2
+        },
+        {
+          "question": "What happens to the transfer now?",
+          "choices": [
+            "Hold it until independently confirmed",
+            "Send half to each address",
+            "Pay the new address now"
+          ],
+          "correct": 0
+        }
+      ],
+      "reply": "The payment stays in the flat\u2019s account. Cedar Office answers the number in the lease.",
+      "why": "The amount matched an old receipt. The recipient did not. A familiar amount alone could not verify the new address.",
+      "voices": []
+    },
+    {
+      "title": "The last lock",
+      "message": "The office has opened your rent ledger. Reconstruct the payment from the records around the flat.",
+      "clues": [
+        [
+          "Noticeboard",
+          "Lease ledger: current rent $960."
+        ],
+        [
+          "Kitchen drawer",
+          "The office posted a $160 credit for this month."
+        ],
+        [
+          "Desk",
+          "A call you placed to the office number in the signed lease confirmed Cedar Office as the recipient and confirmed the $160 credit."
+        ]
+      ],
+      "polls": [
+        {
+          "question": "Which ledger entry reduces the balance?",
+          "choices": [
+            "A $960 deposit",
+            "A $160 posted credit",
+            "A $160 future promise"
+          ],
+          "correct": 1
+        },
+        {
+          "question": "How much is still due?",
+          "choices": [
+            "$960",
+            "$1,120",
+            "$800"
+          ],
+          "correct": 2
+        },
+        {
+          "question": "Which instruction clears the last lock?",
+          "choices": [
+            "Pay Cedar Office $800 and keep the receipt",
+            "Pay the handwritten address $800",
+            "Pay Cedar Office $960"
+          ],
+          "correct": 0
+        }
+      ],
+      "reply": "The ledger balances. The roommates can file their receipt.",
+      "why": "The posted credit leaves $800 due. The independent call confirms both the recipient and the credit.",
+      "voices": []
+    }
+  ],
+  "court": [
+    {
+      "title": "The soaked laptop",
+      "message": "A student requests $700 under the classroom contents policy. Hear both sides and examine the exhibits.",
+      "clues": [
+        [
+          "Repair invoice",
+          "Replacement motherboard and labour: $700."
+        ],
+        [
+          "Policy schedule",
+          "This fictional policy covers accidental spills on the listed laptop. Deductible: $200 per loss."
+        ],
+        [
+          "Incident report",
+          "The listed laptop was damaged when water spilled on it during the policy term."
+        ]
+      ],
+      "polls": [
+        {
+          "question": "Which exhibit settles whether spills qualify?",
+          "choices": [
+            "Repair invoice",
+            "Policy schedule",
+            "Incident report"
+          ],
+          "correct": 1
+        },
+        {
+          "question": "What is your ruling under these terms?",
+          "choices": [
+            "Decline the entire claim",
+            "Award $700",
+            "Award $500"
+          ],
+          "correct": 2
+        },
+        {
+          "question": "What explains the amount?",
+          "choices": [
+            "One $200 deductible applies",
+            "The invoice includes a $200 discount",
+            "The student pays half"
+          ],
+          "correct": 0
+        }
+      ],
+      "reply": "The court awards $500 under the supplied policy.",
+      "why": "The schedule expressly covers this spill. Subtracting the $200 deductible from the $700 repair leaves $500.",
+      "voices": [
+        [
+          "Claimant",
+          "I paid for the repair and submitted the full invoice. I am asking for $700."
+        ],
+        [
+          "Insurer",
+          "We agree the spill is covered. Please apply the deductible in the schedule."
+        ]
+      ]
+    },
+    {
+      "title": "The dent with two dates",
+      "message": "A driver says the dent first appeared during the policy term. Decide what the exhibits prove.",
+      "clues": [
+        [
+          "Photo appraisal",
+          "The repair is estimated at $860."
+        ],
+        [
+          "Coverage notice",
+          "This fictional collision policy starts at noon on April 5. It covers damage first sustained during the policy term."
+        ],
+        [
+          "Garage photos",
+          "Timestamped images show the same dent on April 4 and April 6. Its shape and size match."
+        ]
+      ],
+      "polls": [
+        {
+          "question": "Which exhibit establishes the earlier damage?",
+          "choices": [
+            "Photo appraisal",
+            "Coverage notice alone",
+            "Garage photos"
+          ],
+          "correct": 2
+        },
+        {
+          "question": "What is your ruling on this dent?",
+          "choices": [
+            "Pay $860",
+            "Decline this loss",
+            "Pay half"
+          ],
+          "correct": 1
+        },
+        {
+          "question": "What finding does the evidence support?",
+          "choices": [
+            "The driver deliberately lied",
+            "Every future claim must be declined",
+            "The dent existed before coverage began"
+          ],
+          "correct": 2
+        }
+      ],
+      "reply": "The claim is declined because the damage predates the policy.",
+      "why": "The dated images establish timing. They do not establish what the driver knew or intended.",
+      "voices": [
+        [
+          "Claimant",
+          "I noticed the dent on April 6. My coverage was active when I found it."
+        ],
+        [
+          "Insurer",
+          "The first time the driver noticed the dent may differ from the date it happened."
+        ]
+      ]
+    }
+  ]
+}

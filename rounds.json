@@ -1,0 +1,332 @@
+[
+  {
+    "day": 1,
+    "title": "Anyone seen my bike?",
+    "sender": "Jules",
+    "message": "First night in the apartment. Where are we keeping my $700 bike?",
+    "clues": [
+      [
+        "Bike owner",
+        "The bike is my way to work. Replacing it would cost $700."
+      ],
+      [
+        "Building notice",
+        "The shared garage has an open entrance. A fixed rack is available inside."
+      ],
+      [
+        "Policy excerpt",
+        "Our fictional tenant plan covers theft of a locked bike up to $800, with a $100 deductible."
+      ],
+      [
+        "Wallet",
+        "We can afford the $40 lock and the $100 deductible. We have only $150 for emergencies."
+      ]
+    ],
+    "polls": [
+      {
+        "question": "Which loss would stretch this household?",
+        "choices": [
+          "A $40 lock",
+          "Replacing the $700 bike",
+          "Paying the $100 deductible"
+        ],
+        "correct": 1
+      },
+      {
+        "question": "Which plan reduces theft risk and shares the remaining cost?",
+        "choices": [
+          "Lock the frame to the rack and keep the tenant cover",
+          "Save the receipt and leave it unlocked",
+          "Buy the lock and leave it in the box"
+        ],
+        "correct": 0
+      },
+      {
+        "question": "What makes the plan workable?",
+        "choices": [
+          "The garage is shared",
+          "A bike always holds its value",
+          "The household can cover the lock and deductible"
+        ],
+        "correct": 2
+      }
+    ],
+    "reply": "Got the lock. Frame goes through the rack this time.",
+    "why": "The lock lowers the chance of theft. Insurance shares the cost of a covered loss. The household still carries the deductible."
+  },
+  {
+    "day": 5,
+    "title": "The car was supposed to be cheap",
+    "sender": "Kai",
+    "message": "Same used hatchback. Three very different monthly quotes. Can I use it for deliveries?",
+    "clues": [
+      [
+        "Quote A",
+        "$180/month covers personal use only. Delivery use is excluded."
+      ],
+      [
+        "Quote B",
+        "$240/month includes delivery use. Its collision deductible is $500."
+      ],
+      [
+        "Driving log",
+        "Kai drives downtown deliveries four evenings a week. Higher mileage means more exposure."
+      ],
+      [
+        "Budget",
+        "Kai can spend $250/month and has $550 set aside for a deductible."
+      ]
+    ],
+    "polls": [
+      {
+        "question": "What risk needs attention?",
+        "choices": [
+          "An empty back seat",
+          "An older radio",
+          "A crash during delivery work"
+        ],
+        "correct": 2
+      },
+      {
+        "question": "Which choice fits the actual use and budget?",
+        "choices": [
+          "Take A and omit delivery use",
+          "Choose B and disclose delivery work",
+          "Assume the restaurant insures the car"
+        ],
+        "correct": 1
+      },
+      {
+        "question": "Which detail explains the price difference shown?",
+        "choices": [
+          "Delivery use and mileage",
+          "The paint colour",
+          "The driver’s favourite route name"
+        ],
+        "correct": 0
+      }
+    ],
+    "reply": "Keeping the delivery shifts. Quote B fits, and I can cover its deductible.",
+    "why": "Compare coverage and deductibles alongside price. Driving record, location, vehicle and use can all affect a real quote. These figures are classroom examples."
+  },
+  {
+    "day": 10,
+    "title": "My tooth has a budget",
+    "sender": "Noor",
+    "message": "The clinic estimate and pharmacy bill just arrived. How much should I set aside?",
+    "clues": [
+      [
+        "Clinic estimate",
+        "Eligible dental work costs $400."
+      ],
+      [
+        "Dental benefits",
+        "The fictional plan pays 75% of eligible dental expenses, up to $250 remaining this year."
+      ],
+      [
+        "Pharmacy",
+        "The eligible prescription costs $60."
+      ],
+      [
+        "Health benefits",
+        "The fictional drug plan pays 80% of this prescription. No deductible applies to either bill."
+      ]
+    ],
+    "polls": [
+      {
+        "question": "What might push the bill above the first estimate?",
+        "choices": [
+          "A dental benefit limit",
+          "The date on the calendar alone",
+          "Paying by debit"
+        ],
+        "correct": 0
+      },
+      {
+        "question": "How much does Noor need for both bills?",
+        "choices": [
+          "$112",
+          "$162",
+          "$210"
+        ],
+        "correct": 1
+      },
+      {
+        "question": "Which calculation supports that amount?",
+        "choices": [
+          "$400 minus 75% only",
+          "$60 plus the dental limit",
+          "$150 dental plus $12 pharmacy"
+        ],
+        "correct": 2
+      }
+    ],
+    "reply": "Putting $162 aside. I nearly missed the dental limit.",
+    "why": "75% of $400 is $300, but only $250 of benefits remain. Noor pays $150 for dental work and 20% of $60 for the prescription."
+  },
+  {
+    "day": 15,
+    "title": "New number, same landlord?",
+    "sender": "Rae",
+    "message": "Someone texted new rent-payment details. I’m one tap away from sending it.",
+    "clues": [
+      [
+        "Message",
+        "“Switched banks. Send this month’s rent to the new address. Please hurry.”"
+      ],
+      [
+        "Lease",
+        "The signed lease has a phone number you have used to reach the landlord before."
+      ],
+      [
+        "Payment history",
+        "The new recipient differs from every past rent payment."
+      ],
+      [
+        "Wallet",
+        "The transfer has not been sent. A roommate already typed their banking password into the linked page."
+      ]
+    ],
+    "polls": [
+      {
+        "question": "What could the household lose?",
+        "choices": [
+          "Only the phone’s battery",
+          "Rent money and access to a bank account",
+          "Only the text history"
+        ],
+        "correct": 1
+      },
+      {
+        "question": "What should happen before sending rent?",
+        "choices": [
+          "Reply to the new number",
+          "Send $5 to test it",
+          "Call the landlord using the number on the lease"
+        ],
+        "correct": 2
+      },
+      {
+        "question": "Which clue requires immediate bank follow-up?",
+        "choices": [
+          "A password was entered on the linked page",
+          "Rent is due soon",
+          "The phone received a text"
+        ],
+        "correct": 0
+      }
+    ],
+    "reply": "Landlord just called back. “I didn’t change banks.”",
+    "why": "Hold the transfer and verify through a known channel. For the exposed password, contact the bank through its official app or published number, secure the account and review transactions."
+  },
+  {
+    "day": 22,
+    "title": "Payday plot twist",
+    "sender": "Jules",
+    "message": "My shift got cut. The card payment is due Friday and groceries still have to happen.",
+    "clues": [
+      [
+        "Wallet",
+        "There is $220 in the account until payday."
+      ],
+      [
+        "Essentials",
+        "Groceries and transit will cost $150 before more income arrives."
+      ],
+      [
+        "Statement",
+        "Credit card balance $2,000. Minimum due Friday $40. Annual interest rate 21%."
+      ],
+      [
+        "Goal",
+        "Cover essentials, pay on time and reduce the balance as much as this budget allows."
+      ]
+    ],
+    "polls": [
+      {
+        "question": "What puts next week’s budget at risk?",
+        "choices": [
+          "Reading the statement",
+          "Paying before Friday",
+          "Missing the due date or using essential cash"
+        ],
+        "correct": 2
+      },
+      {
+        "question": "How much can Jules pay toward the card?",
+        "choices": [
+          "$70",
+          "$150",
+          "$220"
+        ],
+        "correct": 0
+      },
+      {
+        "question": "What supports the decision?",
+        "choices": [
+          "The minimum clears the debt",
+          "$220 minus $150 leaves $70, above the $40 minimum",
+          "Interest ends after one payment"
+        ],
+        "correct": 1
+      }
+    ],
+    "reply": "Paid $70. Grocery and transit money is still there.",
+    "why": "The required payment is covered on time. Paying $30 above the minimum reduces the balance on which interest can accrue."
+  },
+  {
+    "day": 29,
+    "title": "Who counts on you?",
+    "sender": "Kai",
+    "message": "We all got the same life insurance flyer. Would the same plan make sense for all four of us?",
+    "clues": [
+      [
+        "Family budget",
+        "Noor sends $600 each month to support a younger sibling."
+      ],
+      [
+        "Shared debt",
+        "Kai shares a small loan with a parent. Its remaining balance is $900."
+      ],
+      [
+        "Other roommates",
+        "Jules and Rae have no dependants or shared debts in this scenario."
+      ],
+      [
+        "Planning horizon",
+        "The family needs two more years of Noor’s help. No other funds are set aside for it."
+      ]
+    ],
+    "polls": [
+      {
+        "question": "Which household faces the largest stated financial gap after a death?",
+        "choices": [
+          "Jules’s household",
+          "Noor’s household",
+          "Rae’s household"
+        ],
+        "correct": 1
+      },
+      {
+        "question": "What should Noor assess first?",
+        "choices": [
+          "The price of the flyer’s largest plan",
+          "Every roommate’s age alone",
+          "Income the family would need to replace"
+        ],
+        "correct": 2
+      },
+      {
+        "question": "Which figure captures the stated support gap?",
+        "choices": [
+          "$600 × 24 months = $14,400",
+          "One month’s rent",
+          "The $900 loan"
+        ],
+        "correct": 0
+      }
+    ],
+    "reply": "I’ll start with what my sibling would need for those two years.",
+    "why": "Life insurance can provide money for dependants or shared obligations after a death. The $14,400 figure estimates one specific need, rather than a full insurance recommendation."
+  }
+]

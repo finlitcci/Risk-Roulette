@@ -1,0 +1,5365 @@
+[
+ {
+  "id": 1,
+  "group": "Prevention and everyday risk",
+  "title": "Bike cage",
+  "setup": "Your $650 bike gets you to work. The racks by your building are open to the street.",
+  "terms": "Pay $40 for a semester in the locked cage, or keep using the street rack.",
+  "wheel": "75% quiet week ($0); 15% seat stolen ($60); 10% bike stolen ($650). With the cage, the stolen seat and bike outcomes cost $0.",
+  "ask": "How much cash would let you comfortably take the street-rack risk?",
+  "odds": [
+   [
+    75,
+    "Quiet week"
+   ],
+   [
+    15,
+    "Seat stolen"
+   ],
+   [
+    10,
+    "Bike stolen"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Locked bike cage",
+    "price": 40,
+    "due": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "Street rack",
+    "price": 0,
+    "due": [
+     0,
+     60,
+     650
+    ]
+   }
+  ],
+  "art": "weigh-risk",
+  "goal": "Keep daily plans running through a disruption."
+ },
+ {
+  "id": 2,
+  "group": "Prevention and everyday risk",
+  "title": "High shelf",
+  "setup": "Your gear is stored in a basement locker beneath a water line.",
+  "terms": "Pay $25 to move the boxes to a high shelf, or leave them on the floor.",
+  "wheel": "75% no leak ($0); 20% shallow flood ($350); 5% water from the ceiling ($800). The shelf prevents the shallow-flood loss only.",
+  "ask": "Why does the source of the water matter to your plan?",
+  "odds": [
+   [
+    75,
+    "No leak"
+   ],
+   [
+    20,
+    "Shallow flood"
+   ],
+   [
+    5,
+    "Water from the ceiling"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Move boxes up",
+    "price": 25,
+    "due": [
+     0,
+     0,
+     800
+    ]
+   },
+   {
+    "name": "Keep floor storage",
+    "price": 0,
+    "due": [
+     0,
+     350,
+     800
+    ]
+   }
+  ],
+  "art": "weigh-risk",
+  "goal": "Keep daily plans running through a disruption."
+ },
+ {
+  "id": 3,
+  "group": "Prevention and everyday risk",
+  "title": "The backup drive",
+  "setup": "Your only copy of a semester’s work is on a computer you use at home.",
+  "terms": "Pay $30 for an automatic backup, or rely on the local files.",
+  "wheel": "80% normal term ($0); 15% drive fails ($300 recovery); 5% accidental deletion ($120 recovery). A backup makes recovery free in both cases.",
+  "ask": "What did the backup protect, and what would a hardware warranty protect?",
+  "odds": [
+   [
+    80,
+    "Normal term"
+   ],
+   [
+    15,
+    "Drive fails"
+   ],
+   [
+    5,
+    "Accidental deletion"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Back up the drive",
+    "price": 30,
+    "due": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "Keep local files",
+    "price": 0,
+    "due": [
+     0,
+     300,
+     120
+    ]
+   }
+  ],
+  "art": "weigh-risk",
+  "goal": "Keep daily plans running through a disruption."
+ },
+ {
+  "id": 4,
+  "group": "Prevention and everyday risk",
+  "title": "Black ice",
+  "setup": "You open a small pop-up booth. A morning freeze could delay opening.",
+  "terms": "Pay $35 to have the booth walkway treated, or open without treatment.",
+  "wheel": "70% dry pavement ($0); 20% slick entry ($100 lost sales); 10% unsafe entry ($300 lost sales). Treatment reduces those losses to $0 and $60.",
+  "ask": "Which costs do you pay even if nobody gets hurt?",
+  "odds": [
+   [
+    70,
+    "Dry pavement"
+   ],
+   [
+    20,
+    "Slick entry"
+   ],
+   [
+    10,
+    "Unsafe entry"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Treat the walkway",
+    "price": 35,
+    "due": [
+     0,
+     0,
+     60
+    ]
+   },
+   {
+    "name": "Open as usual",
+    "price": 0,
+    "due": [
+     0,
+     100,
+     300
+    ]
+   }
+  ],
+  "art": "weigh-risk",
+  "goal": "Keep daily plans running through a disruption."
+ },
+ {
+  "id": 5,
+  "group": "Prevention and everyday risk",
+  "title": "The spare key",
+  "setup": "Your landlord charges for after-hours lockouts. A trusted roommate can hold a spare.",
+  "terms": "Pay $15 to make an authorized spare, or use a single key.",
+  "wheel": "80% no lockout ($0); 15% daytime lockout ($55); 5% overnight lockout ($140). The spare gets you back in free during the day and costs $25 in travel overnight.",
+  "ask": "When is a cheap backup enough?",
+  "odds": [
+   [
+    80,
+    "No lockout"
+   ],
+   [
+    15,
+    "Daytime lockout"
+   ],
+   [
+    5,
+    "Overnight lockout"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Cut a spare key",
+    "price": 15,
+    "due": [
+     0,
+     0,
+     25
+    ]
+   },
+   {
+    "name": "Keep one key",
+    "price": 0,
+    "due": [
+     0,
+     55,
+     140
+    ]
+   }
+  ],
+  "art": "weigh-risk",
+  "goal": "Keep daily plans running through a disruption."
+ },
+ {
+  "id": 6,
+  "group": "Prevention and everyday risk",
+  "title": "Laptop sleeve",
+  "setup": "You carry a laptop on a crowded bus.",
+  "terms": "Pay $35 for a padded sleeve, or keep your regular bag.",
+  "wheel": "75% normal commute ($0); 20% bumped bag ($160 repair); 5% full bag theft ($850). The sleeve prevents the bump repair only.",
+  "ask": "Which risk would you address with a different tool?",
+  "odds": [
+   [
+    75,
+    "Normal commute"
+   ],
+   [
+    20,
+    "Bumped bag"
+   ],
+   [
+    5,
+    "Full bag theft"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Buy the sleeve",
+    "price": 35,
+    "due": [
+     0,
+     0,
+     850
+    ]
+   },
+   {
+    "name": "Use regular bag",
+    "price": 0,
+    "due": [
+     0,
+     160,
+     850
+    ]
+   }
+  ],
+  "art": "weigh-risk",
+  "goal": "Keep daily plans running through a disruption."
+ },
+ {
+  "id": 7,
+  "group": "Prevention and everyday risk",
+  "title": "The last ferry",
+  "setup": "Missing the last ferry costs your crew a hotel night.",
+  "terms": "Take an earlier ferry for $35 more, or take the last departure.",
+  "wheel": "70% normal trip ($0); 20% traffic delay ($220 hotel); 10% weather closure ($220 hotel). Leaving early prevents the traffic-related hotel cost only.",
+  "ask": "What risk can the crew actually control?",
+  "odds": [
+   [
+    70,
+    "Normal trip"
+   ],
+   [
+    20,
+    "Traffic delay"
+   ],
+   [
+    10,
+    "Weather closure"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Take earlier ferry",
+    "price": 35,
+    "due": [
+     0,
+     0,
+     220
+    ]
+   },
+   {
+    "name": "Take last ferry",
+    "price": 0,
+    "due": [
+     0,
+     220,
+     220
+    ]
+   }
+  ],
+  "art": "weigh-risk",
+  "goal": "Keep daily plans running through a disruption."
+ },
+ {
+  "id": 8,
+  "group": "Prevention and everyday risk",
+  "title": "Rain barrels",
+  "setup": "An outdoor fundraiser could lose its donated stock to weather.",
+  "terms": "Pay $50 for waterproof bins, or use the cardboard boxes you already have.",
+  "wheel": "70% dry weather ($0); 25% rain ($280 inventory loss); 5% wind damage ($120). Bins prevent rain damage and leave wind damage unchanged.",
+  "ask": "What would you protect first on a smaller budget?",
+  "odds": [
+   [
+    70,
+    "Dry weather"
+   ],
+   [
+    25,
+    "Rain"
+   ],
+   [
+    5,
+    "Wind damage"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Waterproof bins",
+    "price": 50,
+    "due": [
+     0,
+     0,
+     120
+    ]
+   },
+   {
+    "name": "Cardboard boxes",
+    "price": 0,
+    "due": [
+     0,
+     280,
+     120
+    ]
+   }
+  ],
+  "art": "weigh-risk",
+  "goal": "Keep daily plans running through a disruption."
+ },
+ {
+  "id": 9,
+  "group": "Prevention and everyday risk",
+  "title": "The shared freezer",
+  "setup": "A freezer holds $450 of food for several roommates.",
+  "terms": "Buy a $30 temperature alarm, or continue checking it by eye.",
+  "wheel": "80% freezer runs ($0); 15% lid left open ($250); 5% extended outage ($450). The alarm brings lid-open loss down to $20 and outage loss down to $350.",
+  "ask": "Why can an alarm limit a loss without eliminating it?",
+  "odds": [
+   [
+    80,
+    "Freezer runs"
+   ],
+   [
+    15,
+    "Lid left open"
+   ],
+   [
+    5,
+    "Extended outage"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Buy freezer alarm",
+    "price": 30,
+    "due": [
+     0,
+     20,
+     350
+    ]
+   },
+   {
+    "name": "Check by eye",
+    "price": 0,
+    "due": [
+     0,
+     250,
+     450
+    ]
+   }
+  ],
+  "art": "weigh-risk",
+  "goal": "Keep daily plans running through a disruption."
+ },
+ {
+  "id": 10,
+  "group": "Prevention and everyday risk",
+  "title": "Snow day shift",
+  "setup": "Your first shift starts before the main bus route is running.",
+  "terms": "Reserve a $24 ride, or plan to use the first bus.",
+  "wheel": "65% bus on time ($0); 25% late bus ($55 lost wages); 10% road closure ($90 wages). A reserved ride prevents the late-bus loss. A closure cancels the ride and its charge.",
+  "ask": "How does loss of income affect your choice?",
+  "odds": [
+   [
+    65,
+    "Bus on time"
+   ],
+   [
+    25,
+    "Late bus"
+   ],
+   [
+    10,
+    "Road closure"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Reserve a ride",
+    "price": 24,
+    "due": [
+     0,
+     0,
+     90
+    ],
+    "income": [
+     0,
+     0,
+     24
+    ]
+   },
+   {
+    "name": "Take the first bus",
+    "price": 0,
+    "due": [
+     0,
+     55,
+     90
+    ]
+   }
+  ],
+  "art": "weigh-risk",
+  "goal": "Keep daily plans running through a disruption."
+ },
+ {
+  "id": 11,
+  "group": "Tenant and belongings",
+  "title": "First apartment",
+  "setup": "Your laptop and bike are in your first apartment. Losing either would interrupt your work.",
+  "terms": "Pay $100 for a fictional contents policy with a $150 deductible on theft and fire, or self-fund.",
+  "wheel": "70% nothing ($0); 20% covered theft ($600); 10% covered fire ($2,000). Policy payouts on the two losses are $450 and $1,850.",
+  "ask": "How would you handle the uninsured fire shortfall?",
+  "odds": [
+   [
+    70,
+    "No loss"
+   ],
+   [
+    20,
+    "Covered theft"
+   ],
+   [
+    10,
+    "Covered fire"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Insure belongings",
+    "price": 100,
+    "due": [
+     0,
+     150,
+     150
+    ],
+    "paid": [
+     0,
+     450,
+     1850
+    ]
+   },
+   {
+    "name": "Cover it yourself",
+    "price": 0,
+    "due": [
+     0,
+     600,
+     2000
+    ]
+   }
+  ],
+  "art": "tenant",
+  "goal": "Keep your laptop and bike available for work."
+ },
+ {
+  "id": 12,
+  "group": "Tenant and belongings",
+  "title": "The steady drip",
+  "setup": "Your ceiling has been staining slowly since you moved in. Your fictional policy only covers sudden water damage.",
+  "terms": "Pay $90 for sudden-water coverage with a $200 deductible, or keep the premium in savings.",
+  "wheel": "70% dry term ($0); 20% pipe bursts ($900); 10% ongoing seepage ($500). The policy pays $700 for the burst and $0 for seepage.",
+  "ask": "Why is fixing or reporting a known problem a different move from insuring?",
+  "odds": [
+   [
+    70,
+    "Dry term"
+   ],
+   [
+    20,
+    "Pipe bursts"
+   ],
+   [
+    10,
+    "Ongoing seepage"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Buy sudden-water cover",
+    "price": 90,
+    "due": [
+     0,
+     200,
+     500
+    ],
+    "paid": [
+     0,
+     700,
+     0
+    ]
+   },
+   {
+    "name": "Keep the premium",
+    "price": 0,
+    "due": [
+     0,
+     900,
+     500
+    ]
+   }
+  ],
+  "art": "tenant",
+  "goal": "Keep the belongings and shelter your household relies on."
+ },
+ {
+  "id": 13,
+  "group": "Tenant and belongings",
+  "title": "Borrowed camera",
+  "setup": "You borrow a $900 camera for a course. Your fictional base policy excludes property you borrowed.",
+  "terms": "Pay $55 for a borrowed-equipment add-on with a $100 theft deductible, or rely on the base policy.",
+  "wheel": "80% safe return ($0); 15% stolen camera ($900); 5% accidental drop ($280). The add-on only pays $800 for theft.",
+  "ask": "Which part of the terms tells you whether the camera qualifies?",
+  "odds": [
+   [
+    80,
+    "Safe return"
+   ],
+   [
+    15,
+    "Stolen camera"
+   ],
+   [
+    5,
+    "Accidental drop"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Add borrowed gear",
+    "price": 55,
+    "due": [
+     0,
+     100,
+     280
+    ],
+    "paid": [
+     0,
+     800,
+     0
+    ]
+   },
+   {
+    "name": "Keep base policy",
+    "price": 0,
+    "due": [
+     0,
+     900,
+     280
+    ]
+   }
+  ],
+  "art": "tenant",
+  "goal": "Keep the belongings and shelter your household relies on."
+ },
+ {
+  "id": 14,
+  "group": "Tenant and belongings",
+  "title": "The spare room",
+  "setup": "A kitchen fire could force you into temporary housing.",
+  "terms": "Pay $65 for a fictional temporary-housing add-on with a $600 cap, or rely on savings.",
+  "wheel": "75% stay home ($0); 20% two nights away ($240); 5% ten nights away ($1,200). The add-on pays $240 or $600.",
+  "ask": "Where would you find the other $600 after the longer move-out?",
+  "odds": [
+   [
+    75,
+    "Stay home"
+   ],
+   [
+    20,
+    "Two nights away"
+   ],
+   [
+    5,
+    "Ten nights away"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Add temporary housing",
+    "price": 65,
+    "due": [
+     0,
+     0,
+     600
+    ],
+    "paid": [
+     0,
+     240,
+     600
+    ]
+   },
+   {
+    "name": "Rely on savings",
+    "price": 0,
+    "due": [
+     0,
+     240,
+     1200
+    ]
+   }
+  ],
+  "art": "tenant",
+  "goal": "Keep the belongings and shelter your household relies on."
+ },
+ {
+  "id": 15,
+  "group": "Tenant and belongings",
+  "title": "Bike away from home",
+  "setup": "You park a $1,300 bike off-site. The fictional base contents plan pays at most $400 for bike theft, after its deductible.",
+  "terms": "Pay $45 for a bike add-on that raises that net payout cap to $1,100, or keep the base plan.",
+  "wheel": "75% safe parking ($0); 20% accessories stripped ($90); 5% whole bike stolen ($1,300). Only whole-bike theft qualifies.",
+  "ask": "How much of the bike’s value is still exposed under each plan?",
+  "odds": [
+   [
+    75,
+    "Safe parking"
+   ],
+   [
+    20,
+    "Accessories stripped"
+   ],
+   [
+    5,
+    "Whole bike stolen"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Raise bike limit",
+    "price": 45,
+    "due": [
+     0,
+     90,
+     200
+    ],
+    "paid": [
+     0,
+     0,
+     1100
+    ]
+   },
+   {
+    "name": "Keep base cap",
+    "price": 0,
+    "due": [
+     0,
+     90,
+     900
+    ],
+    "paid": [
+     0,
+     0,
+     400
+    ]
+   }
+  ],
+  "art": "tenant",
+  "goal": "Keep the belongings and shelter your household relies on."
+ },
+ {
+  "id": 16,
+  "group": "Tenant and belongings",
+  "title": "The dinner guest",
+  "setup": "A dinner guest uses their laptop near your kitchen counter. You would owe them for accidental damage you cause.",
+  "terms": "Pay $70 for the fictional liability option. It covers the visitor’s accidental property damage up to $1,500 with a $200 deductible. Or self-fund.",
+  "wheel": "80% no damage ($0); 15% laptop repair ($600); 5% laptop replacement ($1,800). Plan pays $400 or $1,500.",
+  "ask": "Whose belongings is the liability option protecting you from paying for?",
+  "odds": [
+   [
+    80,
+    "No damage"
+   ],
+   [
+    15,
+    "Laptop repair"
+   ],
+   [
+    5,
+    "Laptop replacement"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Add liability cover",
+    "price": 70,
+    "due": [
+     0,
+     200,
+     300
+    ],
+    "paid": [
+     0,
+     400,
+     1500
+    ]
+   },
+   {
+    "name": "Self-fund",
+    "price": 0,
+    "due": [
+     0,
+     600,
+     1800
+    ]
+   }
+  ],
+  "art": "tenant",
+  "goal": "Keep the belongings and shelter your household relies on."
+ },
+ {
+  "id": 17,
+  "group": "Tenant and belongings",
+  "title": "Old couch new couch",
+  "setup": "A $900 couch is worth $300 used. A fire could make it unusable.",
+  "terms": "Choose a $60 used-value policy or a $100 replacement-cost policy. Each has a $100 deductible.",
+  "wheel": "80% no fire ($0); 15% smoke cleaning ($150); 5% couch destroyed ($900 replacement). Both pay $50 for cleaning. Destruction pays $200 or $800.",
+  "ask": "Why does the valuation method matter even with the same deductible?",
+  "odds": [
+   [
+    80,
+    "No fire"
+   ],
+   [
+    15,
+    "Smoke cleaning"
+   ],
+   [
+    5,
+    "Couch destroyed"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Used-value policy",
+    "price": 60,
+    "due": [
+     0,
+     100,
+     700
+    ],
+    "paid": [
+     0,
+     50,
+     200
+    ]
+   },
+   {
+    "name": "Replacement policy",
+    "price": 100,
+    "due": [
+     0,
+     100,
+     100
+    ],
+    "paid": [
+     0,
+     50,
+     800
+    ]
+   }
+  ],
+  "art": "tenant",
+  "goal": "Keep the belongings and shelter your household relies on."
+ },
+ {
+  "id": 18,
+  "group": "Tenant and belongings",
+  "title": "Roommate on the lease",
+  "setup": "Your policy lists only you. Your roommate assumes it covers their belongings too.",
+  "terms": "Add your roommate’s belongings under this fictional policy for $55 with a $125 deductible, or have them self-fund.",
+  "wheel": "75% quiet month ($0); 20% theft of your roommate’s tablet ($425); 5% fire in their room ($1,625). The add-on pays $300 or $1,500.",
+  "ask": "Which person or property is named in the terms?",
+  "odds": [
+   [
+    75,
+    "Quiet month"
+   ],
+   [
+    20,
+    "Theft of your roommate’s tablet"
+   ],
+   [
+    5,
+    "Fire in their room"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Name the roommate",
+    "price": 55,
+    "due": [
+     0,
+     125,
+     125
+    ],
+    "paid": [
+     0,
+     300,
+     1500
+    ]
+   },
+   {
+    "name": "Roommate self-funds",
+    "price": 0,
+    "due": [
+     0,
+     425,
+     1625
+    ]
+   }
+  ],
+  "art": "tenant",
+  "goal": "Keep the belongings and shelter your household relies on."
+ },
+ {
+  "id": 19,
+  "group": "Tenant and belongings",
+  "title": "Storage locker limit",
+  "setup": "You keep instruments worth $2,200 in an assigned storage locker. The fictional base plan pays at most $500 net for locker theft.",
+  "terms": "Pay $75 to raise the locker theft payout cap to $1,800, or keep the base cap.",
+  "wheel": "80% no theft ($0); 15% small theft ($300); 5% full theft ($2,200). Both pay $200 for the small loss. Full theft pays $500 or $1,800.",
+  "ask": "Why might it make sense to change where you keep the instruments?",
+  "odds": [
+   [
+    80,
+    "No theft"
+   ],
+   [
+    15,
+    "Small theft"
+   ],
+   [
+    5,
+    "Full theft"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Raise locker cap",
+    "price": 75,
+    "due": [
+     0,
+     100,
+     400
+    ],
+    "paid": [
+     0,
+     200,
+     1800
+    ]
+   },
+   {
+    "name": "Keep base cap",
+    "price": 0,
+    "due": [
+     0,
+     100,
+     1700
+    ],
+    "paid": [
+     0,
+     200,
+     500
+    ]
+   }
+  ],
+  "art": "tenant",
+  "goal": "Keep the belongings and shelter your household relies on."
+ },
+ {
+  "id": 20,
+  "group": "Tenant and belongings",
+  "title": "The proof folder",
+  "setup": "Your fictional policy asks for proof of purchase or ownership before it pays for electronics.",
+  "terms": "Spend $10 scanning receipts and serial numbers, or rely on the records you already have.",
+  "wheel": "75% no claim ($0); 15% documented laptop theft ($700); 10% tablet theft ($450). The plan pays $550 for the laptop either way. For the tablet, it pays $300 only with the new records.",
+  "ask": "How can paperwork change the cash you receive for the same contract?",
+  "odds": [
+   [
+    75,
+    "No claim"
+   ],
+   [
+    15,
+    "Documented laptop theft"
+   ],
+   [
+    10,
+    "Tablet theft"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Scan the records",
+    "price": 10,
+    "due": [
+     0,
+     150,
+     150
+    ],
+    "paid": [
+     0,
+     550,
+     300
+    ]
+   },
+   {
+    "name": "Use existing records",
+    "price": 0,
+    "due": [
+     0,
+     150,
+     450
+    ],
+    "paid": [
+     0,
+     550,
+     0
+    ]
+   }
+  ],
+  "art": "tenant",
+  "goal": "Keep the belongings and shelter your household relies on."
+ },
+ {
+  "id": 21,
+  "group": "Auto and transportation",
+  "title": "First commute",
+  "setup": "You need the car for work. Required fictional coverage is already in place.",
+  "terms": "Add coverage for damage to your own car for $120 with a $500 deductible, or set aside the cash.",
+  "wheel": "70% uneventful month ($0); 20% scraped bumper ($400); 10% major collision ($2,600). The option pays $0 for the scrape and $2,100 for the collision.",
+  "ask": "Which loss is the add-on meant to absorb?",
+  "odds": [
+   [
+    70,
+    "Uneventful month"
+   ],
+   [
+    20,
+    "Scraped bumper"
+   ],
+   [
+    10,
+    "Major collision"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Add collision cover",
+    "price": 120,
+    "due": [
+     0,
+     400,
+     500
+    ],
+    "paid": [
+     0,
+     0,
+     2100
+    ]
+   },
+   {
+    "name": "Keep required cover",
+    "price": 0,
+    "due": [
+     0,
+     400,
+     2600
+    ]
+   }
+  ],
+  "art": "auto",
+  "goal": "Keep your ride to work within budget."
+ },
+ {
+  "id": 22,
+  "group": "Auto and transportation",
+  "title": "Two deductibles",
+  "setup": "You are comparing the same fictional collision coverage with two deductibles.",
+  "terms": "Pay a $90 premium with an $800 deductible, or $145 with a $300 deductible.",
+  "wheel": "75% no damage ($0); 20% repair ($650); 5% big repair ($2,200). First plan pays $0 or $1,400. Second pays $350 or $1,900.",
+  "ask": "Could your budget cover the larger deductible today?",
+  "odds": [
+   [
+    75,
+    "No damage"
+   ],
+   [
+    20,
+    "Repair"
+   ],
+   [
+    5,
+    "Big repair"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Choose $800 deductible",
+    "price": 90,
+    "due": [
+     0,
+     650,
+     800
+    ],
+    "paid": [
+     0,
+     0,
+     1400
+    ]
+   },
+   {
+    "name": "Choose $300 deductible",
+    "price": 145,
+    "due": [
+     0,
+     300,
+     300
+    ],
+    "paid": [
+     0,
+     350,
+     1900
+    ]
+   }
+  ],
+  "art": "auto",
+  "goal": "Keep your ride to work within budget."
+ },
+ {
+  "id": 23,
+  "group": "Auto and transportation",
+  "title": "Hail forecast",
+  "setup": "Your car sits outdoors near a summer storm.",
+  "terms": "Pay $75 to garage it for the term, or pay $110 for fictional hail coverage with a $250 deductible, or leave it parked outdoors.",
+  "wheel": "75% mild weather ($0); 20% hail dents ($700); 5% heavy hail ($1,800). Garage prevents both losses. Coverage pays $450 or $1,550.",
+  "ask": "For this period, what does prevention do to the loss itself?",
+  "odds": [
+   [
+    75,
+    "Mild weather"
+   ],
+   [
+    20,
+    "Hail dents"
+   ],
+   [
+    5,
+    "Heavy hail"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Rent the garage",
+    "price": 75,
+    "due": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "Buy hail cover",
+    "price": 110,
+    "due": [
+     0,
+     250,
+     250
+    ],
+    "paid": [
+     0,
+     450,
+     1550
+    ]
+   },
+   {
+    "name": "Park outside",
+    "price": 0,
+    "due": [
+     0,
+     700,
+     1800
+    ]
+   }
+  ],
+  "art": "auto",
+  "goal": "Keep your ride to work within budget."
+ },
+ {
+  "id": 24,
+  "group": "Auto and transportation",
+  "title": "The commuting quote",
+  "setup": "You are about to switch from occasional driving to a daily commute. The fictional policy uses disclosed driving use.",
+  "terms": "Update the declared use for $80, or keep the car for errands and buy a $120 transit pass for work.",
+  "wheel": "70% normal term ($0); 20% route disruption (transit $45, car $0); 10% commute collision (car $500 deductible, transit $0).",
+  "ask": "How can changing the activity change the quote and the exposure?",
+  "odds": [
+   [
+    70,
+    "Normal term"
+   ],
+   [
+    20,
+    "Route disruption"
+   ],
+   [
+    10,
+    "Commute collision"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Declare the commute",
+    "price": 80,
+    "due": [
+     0,
+     0,
+     500
+    ]
+   },
+   {
+    "name": "Buy transit pass",
+    "price": 120,
+    "due": [
+     0,
+     45,
+     0
+    ]
+   }
+  ],
+  "art": "auto",
+  "goal": "Keep your ride to work within budget."
+ },
+ {
+  "id": 25,
+  "group": "Auto and transportation",
+  "title": "The second driver",
+  "setup": "A housemate wants to use your car regularly. The fictional policy requires regular drivers to be named.",
+  "terms": "Add them for $95, or have them use a $55 bus pass.",
+  "wheel": "75% ordinary use ($0); 15% housemate misses the bus ($35 taxi only if they use transit); 10% crash on their trip ($400 deductible with the named driver, $0 with transit).",
+  "ask": "Why does telling the insurer who drives matter?",
+  "odds": [
+   [
+    75,
+    "Ordinary use"
+   ],
+   [
+    15,
+    "Housemate misses the bus"
+   ],
+   [
+    10,
+    "Crash on their trip"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Name the driver",
+    "price": 95,
+    "due": [
+     0,
+     0,
+     400
+    ]
+   },
+   {
+    "name": "Buy a bus pass",
+    "price": 55,
+    "due": [
+     0,
+     35,
+     0
+    ]
+   }
+  ],
+  "art": "auto",
+  "goal": "Keep your ride to work within budget."
+ },
+ {
+  "id": 26,
+  "group": "Auto and transportation",
+  "title": "Car in the shop",
+  "setup": "A repair can take your car off the road. A ride to work costs $30 a day.",
+  "terms": "Pay $40 for a fictional transport add-on paying up to $150 per covered repair, or save that $40.",
+  "wheel": "70% no downtime ($0); 20% two days out ($60); 10% eight days out ($240). The option pays $60 or $150.",
+  "ask": "How does a payout limit change your backup plan?",
+  "odds": [
+   [
+    70,
+    "No downtime"
+   ],
+   [
+    20,
+    "Two days out"
+   ],
+   [
+    10,
+    "Eight days out"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Add transport cover",
+    "price": 40,
+    "due": [
+     0,
+     0,
+     90
+    ],
+    "paid": [
+     0,
+     60,
+     150
+    ]
+   },
+   {
+    "name": "Cover the rides",
+    "price": 0,
+    "due": [
+     0,
+     60,
+     240
+    ]
+   }
+  ],
+  "art": "auto",
+  "goal": "Keep your ride to work within budget."
+ },
+ {
+  "id": 27,
+  "group": "Auto and transportation",
+  "title": "The flat tire",
+  "setup": "There is no spare in your used car. You need help if the tire fails.",
+  "terms": "Pay $65 for one year of fictional roadside assistance, or keep cash for a tow.",
+  "wheel": "75% normal use ($0); 20% city tow ($140); 5% rural tow ($360). The plan pays up to $180 per tow and leaves excess to you.",
+  "ask": "How much is the biggest bill you still face?",
+  "odds": [
+   [
+    75,
+    "Normal use"
+   ],
+   [
+    20,
+    "City tow"
+   ],
+   [
+    5,
+    "Rural tow"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Buy roadside cover",
+    "price": 65,
+    "due": [
+     0,
+     0,
+     180
+    ],
+    "paid": [
+     0,
+     140,
+     180
+    ]
+   },
+   {
+    "name": "Pay per tow",
+    "price": 0,
+    "due": [
+     0,
+     140,
+     360
+    ]
+   }
+  ],
+  "art": "auto",
+  "goal": "Keep your ride to work within budget."
+ },
+ {
+  "id": 28,
+  "group": "Auto and transportation",
+  "title": "Glass chip",
+  "setup": "Your car regularly travels near a construction site.",
+  "terms": "Pay $50 for a fictional glass add-on with a $100 deductible, or handle repairs yourself.",
+  "wheel": "70% clear windshield ($0); 25% chip ($90); 5% cracked windshield ($520). Add-on pays $0 for a chip and $420 for the crack.",
+  "ask": "Why might a cheap repair produce no insurance payment?",
+  "odds": [
+   [
+    70,
+    "Clear windshield"
+   ],
+   [
+    25,
+    "Chip"
+   ],
+   [
+    5,
+    "Cracked windshield"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Add glass cover",
+    "price": 50,
+    "due": [
+     0,
+     90,
+     100
+    ],
+    "paid": [
+     0,
+     0,
+     420
+    ]
+   },
+   {
+    "name": "Handle repairs",
+    "price": 0,
+    "due": [
+     0,
+     90,
+     520
+    ]
+   }
+  ],
+  "art": "auto",
+  "goal": "Keep your ride to work within budget."
+ },
+ {
+  "id": 29,
+  "group": "Auto and transportation",
+  "title": "The rideshare shift",
+  "setup": "You can earn $240 driving passengers. The fictional quote adds coverage for paid trips for $85 with a $300 deductible.",
+  "terms": "Take the shift with the add-on, or skip it and earn $110 on a delivery-free shift.",
+  "wheel": "75% normal shift; 20% slowdown costs $30 in driving revenue; 5% minor collision costs the driving crew its $300 deductible. Other shift pays $110 on all outcomes.",
+  "ask": "What would you compare besides the advertised shift earnings?",
+  "odds": [
+   [
+    75,
+    "Normal shift"
+   ],
+   [
+    20,
+    "Slowdown costs $30 in driving revenue"
+   ],
+   [
+    5,
+    "Minor collision costs the driving crew its $300 deductible"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Drive with cover",
+    "price": 85,
+    "due": [
+     0,
+     0,
+     300
+    ],
+    "income": [
+     240,
+     210,
+     240
+    ]
+   },
+   {
+    "name": "Take other shift",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     0
+    ],
+    "income": [
+     110,
+     110,
+     110
+    ]
+   }
+  ],
+  "art": "auto",
+  "goal": "Keep your ride to work within budget."
+ },
+ {
+  "id": 30,
+  "group": "Auto and transportation",
+  "title": "Borrow the van",
+  "setup": "You can move apartments with a borrowed van or pay a mover.",
+  "terms": "Pay $180 to hire the mover with no crew vehicle exposure, or borrow the van and set aside money for the fictional agreement’s $500 damage charge.",
+  "wheel": "70% smooth move ($0 extra); 20% minor van damage ($250); 10% major van damage ($500). The mover option stays $180 for all outcomes.",
+  "ask": "How much are you willing to spend to cap your moving risk?",
+  "odds": [
+   [
+    70,
+    "Smooth move"
+   ],
+   [
+    20,
+    "Minor van damage"
+   ],
+   [
+    10,
+    "Major van damage"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Hire a mover",
+    "price": 180,
+    "due": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "Borrow the van",
+    "price": 0,
+    "due": [
+     0,
+     250,
+     500
+    ]
+   }
+  ],
+  "art": "auto",
+  "goal": "Keep your ride to work within budget."
+ },
+ {
+  "id": 31,
+  "group": "Health and dental benefits",
+  "title": "The exam and cleaning",
+  "setup": "Compare an individual fictional dental plan with paying the clinic yourself.",
+  "terms": "Pay $90 for 75% reimbursement up to $200 in payouts, or hold the cash.",
+  "wheel": "65% no visit ($0); 25% cleaning ($160); 10% cleaning and filling ($400). The plan pays $120 or $200.",
+  "ask": "What changes once the payout cap is reached?",
+  "odds": [
+   [
+    65,
+    "No visit"
+   ],
+   [
+    25,
+    "Cleaning"
+   ],
+   [
+    10,
+    "Cleaning and filling"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Buy dental cover",
+    "price": 90,
+    "due": [
+     0,
+     40,
+     200
+    ],
+    "paid": [
+     0,
+     120,
+     200
+    ]
+   },
+   {
+    "name": "Pay the clinic",
+    "price": 0,
+    "due": [
+     0,
+     160,
+     400
+    ]
+   }
+  ],
+  "art": "health-dental",
+  "goal": "Get the care you need and cover the bill."
+ },
+ {
+  "id": 32,
+  "group": "Health and dental benefits",
+  "title": "Chipped tooth",
+  "setup": "You play in a weekend league. You can buy a mouthguard or rely on a fictional dental benefit you already have.",
+  "terms": "Pay $35 for the guard, or play without it. The benefit pays half of eligible repair costs, up to $300.",
+  "wheel": "75% no damage; 20% chip ($250, or $100 with guard); 5% serious chip ($700, or $350 with guard). Apply the benefit after adjusting the bill.",
+  "ask": "How do the guard and the benefit work together?",
+  "odds": [
+   [
+    75,
+    "No damage"
+   ],
+   [
+    20,
+    "Chip"
+   ],
+   [
+    5,
+    "Serious chip"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Wear a mouthguard",
+    "price": 35,
+    "due": [
+     0,
+     50,
+     175
+    ],
+    "paid": [
+     0,
+     50,
+     175
+    ]
+   },
+   {
+    "name": "Play without guard",
+    "price": 0,
+    "due": [
+     0,
+     125,
+     400
+    ],
+    "paid": [
+     0,
+     125,
+     300
+    ]
+   }
+  ],
+  "art": "health-dental",
+  "goal": "Get the care you need and cover the bill."
+ },
+ {
+  "id": 33,
+  "group": "Health and dental benefits",
+  "title": "One prescription refill",
+  "setup": "A fictional add-on reimburses 80% of eligible prescription costs with a $160 annual payout cap.",
+  "terms": "Pay $45 for the add-on, or plan to cover medicine yourself.",
+  "wheel": "70% no refill needed ($0); 20% one refill ($80); 10% several refills ($300). Plan reimburses $64 or $160.",
+  "ask": "Which outcome is easiest to handle with savings?",
+  "odds": [
+   [
+    70,
+    "No refill needed"
+   ],
+   [
+    20,
+    "One refill"
+   ],
+   [
+    10,
+    "Several refills"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Add prescription cover",
+    "price": 45,
+    "due": [
+     0,
+     16,
+     140
+    ],
+    "paid": [
+     0,
+     64,
+     160
+    ]
+   },
+   {
+    "name": "Self-fund medicine",
+    "price": 0,
+    "due": [
+     0,
+     80,
+     300
+    ]
+   }
+  ],
+  "art": "health-dental",
+  "goal": "Get the care you need and cover the bill."
+ },
+ {
+  "id": 34,
+  "group": "Health and dental benefits",
+  "title": "Can you see the board",
+  "setup": "Your glasses are already wearing out. You can get a fictional student vision add-on.",
+  "terms": "Pay $60 for reimbursement up to $180 on eligible prescription glasses, or self-fund.",
+  "wheel": "65% existing pair lasts ($0); 25% basic replacement ($140); 10% stronger lenses ($310). Add-on pays $140 or $180.",
+  "ask": "How does an expected expense differ from a surprise loss?",
+  "odds": [
+   [
+    65,
+    "Existing pair lasts"
+   ],
+   [
+    25,
+    "Basic replacement"
+   ],
+   [
+    10,
+    "Stronger lenses"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Add vision cover",
+    "price": 60,
+    "due": [
+     0,
+     0,
+     130
+    ],
+    "paid": [
+     0,
+     140,
+     180
+    ]
+   },
+   {
+    "name": "Pay for glasses",
+    "price": 0,
+    "due": [
+     0,
+     140,
+     310
+    ]
+   }
+  ],
+  "art": "health-dental",
+  "goal": "Get the care you need and cover the bill."
+ },
+ {
+  "id": 35,
+  "group": "Health and dental benefits",
+  "title": "Two plans one tooth",
+  "setup": "You need to choose a fictional dental plan before knowing what the dentist will find.",
+  "terms": "Pay $50 for 50% coverage capped at $300, or $100 for 80% capped at $400.",
+  "wheel": "60% checkup only ($100); 30% filling and checkup ($350); 10% major treatment ($900). Plan A pays $50, $175, or $300. B pays $80, $280, or $400.",
+  "ask": "Which plan makes the worst-case bill smaller?",
+  "odds": [
+   [
+    60,
+    "Checkup only"
+   ],
+   [
+    30,
+    "Filling and checkup"
+   ],
+   [
+    10,
+    "Major treatment"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "50% dental plan",
+    "price": 50,
+    "due": [
+     50,
+     175,
+     600
+    ],
+    "paid": [
+     50,
+     175,
+     300
+    ]
+   },
+   {
+    "name": "80% dental plan",
+    "price": 100,
+    "due": [
+     20,
+     70,
+     500
+    ],
+    "paid": [
+     80,
+     280,
+     400
+    ]
+   }
+  ],
+  "art": "health-dental",
+  "goal": "Get the care you need and cover the bill."
+ },
+ {
+  "id": 36,
+  "group": "Health and dental benefits",
+  "title": "The one provider list",
+  "setup": "A therapy benefit in this fictional plan pays half of eligible listed-provider bills, up to $250.",
+  "terms": "Book a listed provider with a $30 travel cost each visit, or use a nearby provider charging $100 a visit outside the list.",
+  "wheel": "65% no visits; 25% one visit; 10% four visits. Listed provider also charges $100 per visit before benefits.",
+  "ask": "How much does the commute change the value of the benefit?",
+  "odds": [
+   [
+    65,
+    "No visits"
+   ],
+   [
+    25,
+    "One visit"
+   ],
+   [
+    10,
+    "Four visits"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Listed provider",
+    "price": 0,
+    "due": [
+     0,
+     80,
+     320
+    ],
+    "paid": [
+     0,
+     50,
+     200
+    ]
+   },
+   {
+    "name": "Nearby provider",
+    "price": 0,
+    "due": [
+     0,
+     100,
+     400
+    ]
+   }
+  ],
+  "art": "health-dental",
+  "goal": "Get the care you need and cover the bill."
+ },
+ {
+  "id": 37,
+  "group": "Health and dental benefits",
+  "title": "Waiting period",
+  "setup": "A fictional dental add-on starts paying after 30 days.",
+  "terms": "Pay $75 for the add-on now, or self-fund. The plan pays up to $250 for eligible work once active.",
+  "wheel": "70% no work ($0); 20% day-15 filling ($250); 10% day-45 filling ($250). Only day 45 gets reimbursed.",
+  "ask": "Why is the effective date as important as the payout amount?",
+  "odds": [
+   [
+    70,
+    "No work"
+   ],
+   [
+    20,
+    "Day-15 filling"
+   ],
+   [
+    10,
+    "Day-45 filling"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Buy delayed cover",
+    "price": 75,
+    "due": [
+     0,
+     250,
+     0
+    ],
+    "paid": [
+     0,
+     0,
+     250
+    ]
+   },
+   {
+    "name": "Self-fund",
+    "price": 0,
+    "due": [
+     0,
+     250,
+     250
+    ]
+   }
+  ],
+  "art": "health-dental",
+  "goal": "Get the care you need and cover the bill."
+ },
+ {
+  "id": 38,
+  "group": "Health and dental benefits",
+  "title": "The annual cap",
+  "setup": "Your existing fictional physio benefit has $120 left for the year.",
+  "terms": "Pay $55 for a top-up adding $180 to the remaining payout limit, or keep the existing limit.",
+  "wheel": "65% no visits ($0); 25% two eligible visits ($180); 10% four visits ($360). Both plans reimburse dollar for dollar up to their remaining limit.",
+  "ask": "Why should you check how much benefit you already used?",
+  "odds": [
+   [
+    65,
+    "No visits"
+   ],
+   [
+    25,
+    "Two eligible visits"
+   ],
+   [
+    10,
+    "Four visits"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Top up the cap",
+    "price": 55,
+    "due": [
+     0,
+     0,
+     60
+    ],
+    "paid": [
+     0,
+     180,
+     300
+    ]
+   },
+   {
+    "name": "Keep current cap",
+    "price": 0,
+    "due": [
+     0,
+     60,
+     240
+    ],
+    "paid": [
+     0,
+     120,
+     120
+    ]
+   }
+  ],
+  "art": "health-dental",
+  "goal": "Get the care you need and cover the bill."
+ },
+ {
+  "id": 39,
+  "group": "Health and dental benefits",
+  "title": "The lower clinic quote",
+  "setup": "Two clinics offer the same fictional covered procedure. One is farther away.",
+  "terms": "Choose the nearby $450 quote, or a $340 quote plus $40 transport. Your plan reimburses 60% of treatment up to $220.",
+  "wheel": "70% procedure as quoted; 20% extra eligible work adds $100; 10% cancellation, with $0 at the nearby site and $40 sunk at the far site.",
+  "ask": "Is the lower sticker price always the lower total cost after benefits?",
+  "odds": [
+   [
+    70,
+    "Procedure as quoted"
+   ],
+   [
+    20,
+    "Extra eligible work adds $100"
+   ],
+   [
+    10,
+    "Cancellation, with $0 at the nearby site and $40 sunk at the far site"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Nearby clinic",
+    "price": 0,
+    "due": [
+     230,
+     330,
+     0
+    ],
+    "paid": [
+     220,
+     220,
+     0
+    ]
+   },
+   {
+    "name": "Farther clinic",
+    "price": 0,
+    "due": [
+     176,
+     260,
+     40
+    ],
+    "paid": [
+     204,
+     220,
+     0
+    ]
+   }
+  ],
+  "art": "health-dental",
+  "goal": "Get the care you need and cover the bill."
+ },
+ {
+  "id": 40,
+  "group": "Health and dental benefits",
+  "title": "Time off for recovery",
+  "setup": "Your fictional dental plan pays treatment benefits but leaves missed wages to you.",
+  "terms": "Reserve $120 of your existing savings for a possible missed shift, or commit that $120 to a non-refundable purchase now.",
+  "wheel": "70% no missed shift ($0); 20% half shift ($60 wages); 10% full shift ($120 wages). Treatment costs are already covered in this card.",
+  "ask": "What cash risk remains even when the dental claim is paid?",
+  "odds": [
+   [
+    70,
+    "No missed shift"
+   ],
+   [
+    20,
+    "Half shift"
+   ],
+   [
+    10,
+    "Full shift"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Reserve the cash",
+    "price": 0,
+    "due": [
+     0,
+     60,
+     120
+    ]
+   },
+   {
+    "name": "Make the purchase",
+    "price": 120,
+    "due": [
+     0,
+     60,
+     120
+    ]
+   }
+  ],
+  "art": "health-dental",
+  "goal": "Get the care you need and cover the bill."
+ },
+ {
+  "id": 41,
+  "group": "Life insurance and household support",
+  "title": "One income two people",
+  "setup": "You cover $600 a month of a younger sibling’s essentials. The household has $1,800 set aside.",
+  "terms": "Pay $90 from your wallet for a fictional $7,200 term payout to their household, or rely on its savings. Household reserves and benefits stay with the household. Only the remaining support gap reaches your wallet.",
+  "wheel": "90% income continues; 10% covered death triggers a 12-month support need. Add the payout to the household savings only on that outcome.",
+  "ask": "How many months of support can each plan fund?",
+  "odds": [
+   [
+    90,
+    "Income continues"
+   ],
+   [
+    10,
+    "Covered death triggers a 12-month support need"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Buy term cover",
+    "price": 90,
+    "due": [
+     0,
+     0
+    ],
+    "paid": [
+     0,
+     7200
+    ]
+   },
+   {
+    "name": "Use family savings",
+    "price": 0,
+    "due": [
+     0,
+     5400
+    ]
+   }
+  ],
+  "art": "life",
+  "goal": "Keep your dependent’s essentials funded.",
+  "householdNeed": [
+   0,
+   7200
+  ]
+ },
+ {
+  "id": 42,
+  "group": "Life insurance and household support",
+  "title": "The co-signed loan",
+  "setup": "Your co-signer would need to pay a $4,000 balance if you died in this fictional agreement. Household savings are $1,500.",
+  "terms": "Pay $65 for $4,000 of fictional term coverage or rely on the savings. Household reserves and benefits stay with the household. Only the remaining support gap reaches your wallet.",
+  "wheel": "95% loan payments continue; 5% covered death. In that case the full unpaid balance is due and the insured plan pays $4,000 to the household.",
+  "ask": "What amount is exposed after savings, and who would owe it?",
+  "odds": [
+   [
+    95,
+    "Loan payments continue"
+   ],
+   [
+    5,
+    "Covered death"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Cover the co-signer",
+    "price": 65,
+    "due": [
+     0,
+     0
+    ],
+    "paid": [
+     0,
+     4000
+    ]
+   },
+   {
+    "name": "Use savings",
+    "price": 0,
+    "due": [
+     0,
+     2500
+    ]
+   }
+  ],
+  "art": "life",
+  "goal": "Keep your dependent’s essentials funded.",
+  "householdNeed": [
+   0,
+   4000
+  ]
+ },
+ {
+  "id": 43,
+  "group": "Life insurance and household support",
+  "title": "Childcare backup",
+  "setup": "Your contribution pays $450 a month for childcare. Your partner has $1,350 reserved.",
+  "terms": "Pay $75 for a $5,400 term payout to your partner, or rely on the reserve. Household reserves and benefits stay with the household. Only the remaining support gap reaches your wallet.",
+  "wheel": "90% usual budget; 10% covered death and 12 months of childcare need. Coverage adds $5,400 to the household reserve.",
+  "ask": "What essential service does the policy buy time to maintain?",
+  "odds": [
+   [
+    90,
+    "Usual budget"
+   ],
+   [
+    10,
+    "Covered death and 12 months of childcare need"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Buy term cover",
+    "price": 75,
+    "due": [
+     0,
+     0
+    ],
+    "paid": [
+     0,
+     5400
+    ]
+   },
+   {
+    "name": "Use family reserve",
+    "price": 0,
+    "due": [
+     0,
+     4050
+    ]
+   }
+  ],
+  "art": "life",
+  "goal": "Keep your dependent’s essentials funded.",
+  "householdNeed": [
+   0,
+   5400
+  ]
+ },
+ {
+  "id": 44,
+  "group": "Life insurance and household support",
+  "title": "Two employers",
+  "setup": "Your fictional employer benefit pays $5,000 only while you are employed there. You may switch jobs this year.",
+  "terms": "Pay $85 for a separate $8,000 term policy effective for the full year, or rely on the employer benefit. Household need on a loss is $9,000. Household reserves and benefits stay with the household. Only the remaining support gap reaches your wallet.",
+  "wheel": "85% no claim; 10% covered death while still at the employer; 5% covered death after changing jobs. Employer payout applies only in the second outcome.",
+  "ask": "Where does a gap in protection open up?",
+  "odds": [
+   [
+    85,
+    "No claim"
+   ],
+   [
+    10,
+    "Covered death while still at the employer"
+   ],
+   [
+    5,
+    "Covered death after changing jobs"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Add separate policy",
+    "price": 85,
+    "due": [
+     0,
+     0,
+     1000
+    ],
+    "paid": [
+     0,
+     13000,
+     8000
+    ]
+   },
+   {
+    "name": "Use employer cover",
+    "price": 0,
+    "due": [
+     0,
+     4000,
+     9000
+    ],
+    "paid": [
+     0,
+     5000,
+     0
+    ]
+   }
+  ],
+  "art": "life",
+  "goal": "Keep your dependent’s essentials funded.",
+  "householdNeed": [
+   0,
+   9000,
+   9000
+  ]
+ },
+ {
+  "id": 45,
+  "group": "Life insurance and household support",
+  "title": "The longer transition",
+  "setup": "A household needs $400 a month if its main earner dies and has $2,000 reserved.",
+  "terms": "Pay $50 for $2,000 of fictional term coverage, or $95 for $6,000. Household reserves and benefits stay with the household. Only the remaining support gap reaches your wallet.",
+  "wheel": "90% no claim; 5% covered death and nine months of support needed; 5% covered death and 18 months needed. The policy pays its stated amount in either death outcome.",
+  "ask": "Which term amount keeps the household covered for the longer transition?",
+  "odds": [
+   [
+    90,
+    "No claim"
+   ],
+   [
+    5,
+    "Covered death and nine months of support needed"
+   ],
+   [
+    5,
+    "Covered death and 18 months needed"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Buy $2,000 cover",
+    "price": 50,
+    "due": [
+     0,
+     0,
+     3200
+    ],
+    "paid": [
+     0,
+     2000,
+     2000
+    ]
+   },
+   {
+    "name": "Buy $6,000 cover",
+    "price": 95,
+    "due": [
+     0,
+     0,
+     0
+    ],
+    "paid": [
+     0,
+     6000,
+     6000
+    ]
+   }
+  ],
+  "art": "life",
+  "goal": "Keep your dependent’s essentials funded.",
+  "householdNeed": [
+   0,
+   3600,
+   7200
+  ]
+ },
+ {
+  "id": 46,
+  "group": "Life insurance and household support",
+  "title": "The term ends",
+  "setup": "A fictional term contract ends halfway through the game year. The household needs $8,000 if the earner dies.",
+  "terms": "Pay $80 to extend the $8,000 protection through year-end, or keep the six-month plan. Household reserves and benefits stay with the household. Only the remaining support gap reaches your wallet.",
+  "wheel": "90% no claim; 5% covered death in month 4; 5% death in month 10. Existing policy pays $8,000 in month 4. The extension also covers month 10.",
+  "ask": "How does the end date affect whether coverage matches the need?",
+  "odds": [
+   [
+    90,
+    "No claim"
+   ],
+   [
+    5,
+    "Covered death in month 4"
+   ],
+   [
+    5,
+    "Death in month 10"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Extend to year-end",
+    "price": 80,
+    "due": [
+     0,
+     0,
+     0
+    ],
+    "paid": [
+     0,
+     8000,
+     8000
+    ]
+   },
+   {
+    "name": "Keep six-month term",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     8000
+    ],
+    "paid": [
+     0,
+     8000,
+     0
+    ]
+   }
+  ],
+  "art": "life",
+  "goal": "Keep your dependent’s essentials funded.",
+  "householdNeed": [
+   0,
+   8000,
+   8000
+  ]
+ },
+ {
+  "id": 47,
+  "group": "Life insurance and household support",
+  "title": "Care without a paycheque",
+  "setup": "A family member provides unpaid care. Replacing that help would cost $500 a month. The household has $1,000 saved.",
+  "terms": "Pay $70 for a fictional $5,000 term policy on that person, or self-fund. Household reserves and benefits stay with the household. Only the remaining support gap reaches your wallet.",
+  "wheel": "90% current care continues; 10% covered death creates a 10-month paid-care need. The policy adds $5,000 in that outcome.",
+  "ask": "What value did the household depend on even though no wages were paid?",
+  "odds": [
+   [
+    90,
+    "Current care continues"
+   ],
+   [
+    10,
+    "Covered death creates a 10-month paid-care need"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Cover unpaid care",
+    "price": 70,
+    "due": [
+     0,
+     0
+    ],
+    "paid": [
+     0,
+     5000
+    ]
+   },
+   {
+    "name": "Use family savings",
+    "price": 0,
+    "due": [
+     0,
+     4000
+    ]
+   }
+  ],
+  "art": "life",
+  "goal": "Keep your dependent’s essentials funded.",
+  "householdNeed": [
+   0,
+   5000
+  ]
+ },
+ {
+  "id": 48,
+  "group": "Life insurance and household support",
+  "title": "The old beneficiary form",
+  "setup": "In this fictional contract, the named recipient gets the payout. Your intended dependent is different from the current recipient.",
+  "terms": "Update the form for free before the spin, or leave the form as it is. Premium and payout are already set. For this case the dependent needs the full $6,000. Household reserves and benefits stay with the household. Only the remaining support gap reaches your wallet.",
+  "wheel": "95% no claim; 5% covered death with a $6,000 payout. With the update it goes to the intended dependent. Without it the named recipient gets it.",
+  "ask": "What could happen to the dependent’s budget even though a claim was paid?",
+  "odds": [
+   [
+    95,
+    "No claim"
+   ],
+   [
+    5,
+    "Covered death with a $6,000 payout"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Update beneficiary",
+    "price": 0,
+    "due": [
+     0,
+     0
+    ],
+    "paid": [
+     0,
+     6000
+    ]
+   },
+   {
+    "name": "Leave form as is",
+    "price": 0,
+    "due": [
+     0,
+     6000
+    ]
+   }
+  ],
+  "art": "life",
+  "goal": "Keep your dependent’s essentials funded.",
+  "householdNeed": [
+   0,
+   6000
+  ]
+ },
+ {
+  "id": 49,
+  "group": "Life insurance and household support",
+  "title": "Small policy big mortgage",
+  "setup": "A household needs $14,000 over a transition period. It has a $4,000 reserve and a fictional $5,000 existing policy.",
+  "terms": "Pay $80 for an extra $5,000 of term coverage, or keep the existing plan. Household reserves and benefits stay with the household. Only the remaining support gap reaches your wallet.",
+  "wheel": "90% no claim; 10% covered death. Existing policy pays $5,000. The top-up pays another $5,000 if purchased.",
+  "ask": "What is the exact gap left by savings and existing protection?",
+  "odds": [
+   [
+    90,
+    "No claim"
+   ],
+   [
+    10,
+    "Covered death"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Add $5,000 cover",
+    "price": 80,
+    "due": [
+     0,
+     0
+    ],
+    "paid": [
+     0,
+     10000
+    ]
+   },
+   {
+    "name": "Keep base policy",
+    "price": 0,
+    "due": [
+     0,
+     5000
+    ],
+    "paid": [
+     0,
+     5000
+    ]
+   }
+  ],
+  "art": "life",
+  "goal": "Keep your dependent’s essentials funded.",
+  "householdNeed": [
+   0,
+   14000
+  ]
+ },
+ {
+  "id": 50,
+  "group": "Life insurance and household support",
+  "title": "The changing budget",
+  "setup": "Your household reserve is $2,400. It expects $600 monthly expenses after a covered death.",
+  "terms": "Pay $75 for a $4,800 fictional term payout, or preserve the premium. The household must cover 12 months of expenses. Household reserves and benefits stay with the household. Only the remaining support gap reaches your wallet.",
+  "wheel": "90% no claim; 5% covered death with $600 monthly need; 5% covered death with expenses rising to $900 a month. Compare months of runway.",
+  "ask": "Why might you review a coverage amount when household expenses change?",
+  "odds": [
+   [
+    90,
+    "No claim"
+   ],
+   [
+    5,
+    "Covered death with $600 monthly need"
+   ],
+   [
+    5,
+    "Covered death with expenses rising to $900 a month"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Buy term cover",
+    "price": 75,
+    "due": [
+     0,
+     0,
+     3600
+    ],
+    "paid": [
+     0,
+     4800,
+     4800
+    ]
+   },
+   {
+    "name": "Keep the premium",
+    "price": 0,
+    "due": [
+     0,
+     4800,
+     8400
+    ]
+   }
+  ],
+  "art": "life",
+  "goal": "Keep your dependent’s essentials funded.",
+  "householdNeed": [
+   0,
+   7200,
+   10800
+  ]
+ },
+ {
+  "id": 51,
+  "group": "Scams and payment verification",
+  "title": "The changed rent address",
+  "setup": "A message says rent must go to a new account today. You have the signed lease and a $20 late fee only if you miss today’s deadline.",
+  "terms": "Send $950 to the message recipient, call the office from the lease for free before sending, or wait until tomorrow. Rent itself is already set aside. Only lost transfers and late fees come out of your game wallet.",
+  "wheel": "60% real update; 30% fake message; 10% legitimate update with the office line busy. A call sends rent correctly in the first two cases. A busy line delays to tomorrow. Sending to a fake loses $950. Waiting costs $20.",
+  "ask": "What information establishes who should receive the payment?",
+  "odds": [
+   [
+    60,
+    "Real update"
+   ],
+   [
+    30,
+    "Fake message"
+   ],
+   [
+    10,
+    "Legitimate update with the office line busy"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Send to the message",
+    "price": 0,
+    "due": [
+     0,
+     950,
+     0
+    ]
+   },
+   {
+    "name": "Call the lease number",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     20
+    ]
+   },
+   {
+    "name": "Wait until tomorrow",
+    "price": 0,
+    "due": [
+     20,
+     20,
+     20
+    ]
+   }
+  ],
+  "art": "scam-check",
+  "goal": "Get rent to the landlord before the deadline.",
+  "evidence": "Rent is due today. Please transfer $950 to the new account in this message."
+ },
+ {
+  "id": 52,
+  "group": "Scams and payment verification",
+  "title": "Festival wristband",
+  "setup": "A seller wants a $70 transfer for a sold-out ticket. A verified exchange sells a comparable wristband for $85.",
+  "terms": "Choose the $70 direct seller, buy through the verified exchange, or skip the event.",
+  "wheel": "60% direct ticket works; 30% duplicate barcode; 10% seller never delivers. A bad direct deal loses $70 and leaves you without entry. The verified exchange provides entry for $85 in this scenario.",
+  "ask": "What is the extra $15 buying?",
+  "odds": [
+   [
+    60,
+    "Direct ticket works"
+   ],
+   [
+    30,
+    "Duplicate barcode"
+   ],
+   [
+    10,
+    "Seller never delivers"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Pay direct seller",
+    "price": 70,
+    "due": [
+     0,
+     0,
+     0
+    ],
+    "need": [
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "Use verified exchange",
+    "price": 85,
+    "due": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "Skip the festival",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     0
+    ],
+    "need": [
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "art": "scam-check",
+  "goal": "Get the right payment to the right person.",
+  "evidence": "I can sell you my wristband for $70. Transfer first and I’ll send it over."
+ },
+ {
+  "id": 53,
+  "group": "Scams and payment verification",
+  "title": "The missed parcel",
+  "setup": "A delivery text requests $2, and you are expecting a package.",
+  "terms": "Check the order in the retailer app, pay through the text, or wait for the parcel notice. The text route costs $2 on a regular delivery and $12 when pickup is required. A fake fee triggers a total $50 loss.",
+  "wheel": "70% regular delivery; 20% fake fee; 10% actual pickup required. Only the official app reveals the pickup without delay. Paying a fake triggers a $50 game loss. Waiting a day costs $10 of travel in the pickup case.",
+  "ask": "Why verify through a channel you already trust?",
+  "odds": [
+   [
+    70,
+    "Regular delivery"
+   ],
+   [
+    20,
+    "Fake fee"
+   ],
+   [
+    10,
+    "Actual pickup required"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Check retailer app",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "Pay through the text",
+    "price": 0,
+    "due": [
+     2,
+     50,
+     12
+    ]
+   },
+   {
+    "name": "Wait for notice",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     10
+    ]
+   }
+  ],
+  "art": "scam-check",
+  "goal": "Get the right payment to the right person.",
+  "evidence": "Your parcel is waiting. A $2 fee is required to release it."
+ },
+ {
+  "id": 54,
+  "group": "Scams and payment verification",
+  "title": "The deposit demand",
+  "setup": "A rental listing wants a $400 deposit before any viewing. A verified alternative requires $60 in travel to inspect.",
+  "terms": "Send the deposit, inspect the alternative, or keep looking for free. A separate deposit reserve funds a genuine listing. The crew pays only unrecovered losses. A confirmed viewing meets the need. Continuing the search is temporary.",
+  "wheel": "55% listing real and still available; 30% listing copied and $400 lost if sent; 15% unit already taken and any deposit returned. The verified alternative secures a viewing, and waiting costs one week.",
+  "ask": "How much would you risk to save time?",
+  "odds": [
+   [
+    55,
+    "Listing real and still available"
+   ],
+   [
+    30,
+    "Listing copied and $400 lost if sent"
+   ],
+   [
+    15,
+    "Unit already taken and any deposit returned"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Send the deposit",
+    "price": 0,
+    "due": [
+     0,
+     400,
+     0
+    ],
+    "need": [
+     2,
+     0,
+     1
+    ]
+   },
+   {
+    "name": "View verified alternative",
+    "price": 60,
+    "due": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "Keep looking",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     0
+    ],
+    "need": [
+     1,
+     1,
+     1
+    ]
+   }
+  ],
+  "art": "scam-check",
+  "goal": "Get the right payment to the right person.",
+  "evidence": "Send a $400 deposit now to reserve your viewing."
+ },
+ {
+  "id": 55,
+  "group": "Scams and payment verification",
+  "title": "Price drop pressure",
+  "setup": "A marketplace seller claims the price will rise in five minutes. The item is a $180 used phone.",
+  "terms": "Pay $180 in advance, arrange a $15 inspection trip and pay only after checking, or walk away. The purchase price is budgeted separately. Only lost value and travel affect the wallet. The goal is a working phone.",
+  "wheel": "60% good phone; 25% damaged phone worth $80; 15% no phone. Advance payment loses $100 in value or the full $180 on bad outcomes. Inspection exposes both.",
+  "ask": "What does it cost to slow down the deal?",
+  "odds": [
+   [
+    60,
+    "Good phone"
+   ],
+   [
+    25,
+    "Damaged phone worth $80"
+   ],
+   [
+    15,
+    "No phone"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Pay in advance",
+    "price": 0,
+    "due": [
+     0,
+     100,
+     180
+    ],
+    "need": [
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "name": "Inspect in person",
+    "price": 15,
+    "due": [
+     0,
+     0,
+     0
+    ],
+    "need": [
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "name": "Walk away",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     0
+    ],
+    "need": [
+     1,
+     1,
+     1
+    ]
+   }
+  ],
+  "art": "scam-check",
+  "goal": "Get the right payment to the right person.",
+  "evidence": "Price goes up in five minutes. Send $180 to secure the phone."
+ },
+ {
+  "id": 56,
+  "group": "Scams and payment verification",
+  "title": "The job with a fee",
+  "setup": "A job posting asks for $85 upfront for supplies. A second employer offers a real $90 shift after an hour of paperwork.",
+  "terms": "Pay the fee, call the first employer using its official directory, or take the verified shift.",
+  "wheel": "55% real opening pays $160 if worked and waives the fee on official contact; 35% fake opening loses any fee; 10% opening filled and any fee refunded. Verified shift pays $90.",
+  "ask": "Which choice earns money without exposing a payment?",
+  "odds": [
+   [
+    55,
+    "Real opening pays $160 if worked and waives the fee on official contact"
+   ],
+   [
+    35,
+    "Fake opening loses any fee"
+   ],
+   [
+    10,
+    "Opening filled and any fee refunded"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Pay the fee",
+    "price": 85,
+    "due": [
+     0,
+     0,
+     0
+    ],
+    "income": [
+     160,
+     0,
+     85
+    ],
+    "need": [
+     2,
+     0,
+     1
+    ]
+   },
+   {
+    "name": "Call employer directory",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     0
+    ],
+    "income": [
+     160,
+     0,
+     0
+    ],
+    "need": [
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "name": "Take verified shift",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     0
+    ],
+    "income": [
+     90,
+     90,
+     90
+    ]
+   }
+  ],
+  "art": "scam-check",
+  "goal": "Get the right payment to the right person.",
+  "evidence": "Your application is almost complete. Pay $85 for supplies."
+ },
+ {
+  "id": 57,
+  "group": "Scams and payment verification",
+  "title": "The fake refund",
+  "setup": "A text promises a $185 refund after you sign in through its link. You can use the provider’s official portal.",
+  "terms": "Check the portal first, follow the text, or ignore the message.",
+  "wheel": "70% no refund due; 20% fake message and following it costs $120 in the simulation; 10% real refund. The portal claims any real refund. Ignoring gets $0 today.",
+  "ask": "How can you preserve an opportunity and reduce risk at the same time?",
+  "odds": [
+   [
+    70,
+    "No refund due"
+   ],
+   [
+    20,
+    "Fake message and following it costs $120 in the simulation"
+   ],
+   [
+    10,
+    "Real refund"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Check official portal",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     0
+    ],
+    "income": [
+     0,
+     0,
+     185
+    ]
+   },
+   {
+    "name": "Follow refund text",
+    "price": 0,
+    "due": [
+     0,
+     120,
+     0
+    ],
+    "income": [
+     0,
+     0,
+     185
+    ]
+   },
+   {
+    "name": "Ignore the text",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "art": "scam-check",
+  "goal": "Get the right payment to the right person.",
+  "evidence": "You have an unclaimed $185 refund. Sign in through this text to collect it."
+ },
+ {
+  "id": 58,
+  "group": "Scams and payment verification",
+  "title": "The copied fundraiser",
+  "setup": "You want to send $50 to a school fundraiser. A direct message shares a different recipient from the school page.",
+  "terms": "Give using the school page, send through the message, or save the $50. The goal is to get the gift to the fundraiser. A refunded gift is a temporary result.",
+  "wheel": "75% both point to the fundraiser; 20% message redirects the gift; 5% fundraiser closed and the school refunds gifts while the message transfer is lost.",
+  "ask": "Which receipt would help you verify where your money went?",
+  "odds": [
+   [
+    75,
+    "Both point to the fundraiser"
+   ],
+   [
+    20,
+    "Message redirects the gift"
+   ],
+   [
+    5,
+    "Fundraiser closed and the school refunds gifts while the message transfer is lost"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Use school page",
+    "price": 50,
+    "due": [
+     0,
+     0,
+     0
+    ],
+    "income": [
+     0,
+     0,
+     50
+    ],
+    "need": [
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "name": "Give through message",
+    "price": 50,
+    "due": [
+     0,
+     0,
+     0
+    ],
+    "need": [
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "Keep the gift",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     0
+    ],
+    "need": [
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "art": "scam-check",
+  "goal": "Get the right payment to the right person.",
+  "evidence": "School fundraiser here! Send your $50 gift to this account."
+ },
+ {
+  "id": 59,
+  "group": "Scams and payment verification",
+  "title": "The friend in a hurry",
+  "setup": "A friend’s account asks you to cover a $90 ride home. You have their saved number.",
+  "terms": "Call the saved number, transfer immediately, or wait until the next day.",
+  "wheel": "70% friend needs your help and repays the $90; 20% account was taken over and any transfer is lost; 10% friend already got a ride and returns any transfer. Waiting misses the chance to help.",
+  "ask": "What else do you protect by checking instead of waiting?",
+  "odds": [
+   [
+    70,
+    "Friend needs your help and repays the $90"
+   ],
+   [
+    20,
+    "Account was taken over and any transfer is lost"
+   ],
+   [
+    10,
+    "Friend already got a ride and returns any transfer"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Call saved number",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "Transfer immediately",
+    "price": 0,
+    "due": [
+     0,
+     90,
+     0
+    ]
+   },
+   {
+    "name": "Wait one day",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     0
+    ],
+    "need": [
+     0,
+     2,
+     2
+    ]
+   }
+  ],
+  "art": "scam-check",
+  "goal": "Get the right payment to the right person.",
+  "evidence": "Hey, can you send $90? I need a ride home."
+ },
+ {
+  "id": 60,
+  "group": "Scams and payment verification",
+  "title": "The add-on at checkout",
+  "setup": "A fake-looking invoice requests $40 more to ship a $200 instrument. Your order dashboard has the agreed terms.",
+  "terms": "Verify in the order dashboard, pay the new invoice, or cancel for a $25 restocking charge.",
+  "wheel": "65% nothing extra due; 25% bogus fee; 10% listed remote-delivery fee is actually due. Verification only pays the real fee. Paying a bogus fee loses $40.",
+  "ask": "What record makes a surprise invoice easier to challenge?",
+  "odds": [
+   [
+    65,
+    "Nothing extra due"
+   ],
+   [
+    25,
+    "Bogus fee"
+   ],
+   [
+    10,
+    "Listed remote-delivery fee is actually due"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Verify dashboard",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     40
+    ]
+   },
+   {
+    "name": "Pay invoice",
+    "price": 0,
+    "due": [
+     40,
+     40,
+     40
+    ]
+   },
+   {
+    "name": "Cancel the order",
+    "price": 25,
+    "due": [
+     0,
+     0,
+     0
+    ],
+    "need": [
+     1,
+     1,
+     1
+    ]
+   }
+  ],
+  "art": "scam-check",
+  "goal": "Get the right payment to the right person.",
+  "evidence": "Your instrument is ready to ship. Pay this extra $40 invoice."
+ },
+ {
+  "id": 61,
+  "group": "Identity and account protection",
+  "title": "The reused password",
+  "setup": "You reused the same password for a store and a school-club account.",
+  "terms": "Spend 15 minutes making the club password unique and turning on a second sign-in step, or keep preparing a fundraiser.",
+  "wheel": "80% no alert; 15% reused password exposed ($140 recovery cost); 5% recovery email compromised ($80 recovery cost). The upgrade prevents the reused-password loss. The crew still faces the recovery-email outcome.",
+  "ask": "Which account remains the weak point in your plan?",
+  "odds": [
+   [
+    80,
+    "No alert"
+   ],
+   [
+    15,
+    "Reused password exposed"
+   ],
+   [
+    5,
+    "Recovery email compromised"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Secure club account",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     80
+    ]
+   },
+   {
+    "name": "Keep preparing",
+    "price": 0,
+    "due": [
+     0,
+     140,
+     80
+    ]
+   }
+  ],
+  "art": "identity-protection",
+  "goal": "Keep control of your identity and accounts.",
+  "evidence": "Account settings: the club login and store login use the same password."
+ },
+ {
+  "id": 62,
+  "group": "Identity and account protection",
+  "title": "Code on the phone",
+  "setup": "An incoming caller claims to be from your bank and asks for the one-time code a text just showed.",
+  "terms": "Decline to share the code and call the known bank number, share it, or hang up without checking.",
+  "wheel": "70% routine notice; 25% impersonator (sharing costs $300); 5% real account alert (known-number call prevents a $100 loss from delay).",
+  "ask": "Why does a correct-looking caller name leave the code private?",
+  "odds": [
+   [
+    70,
+    "Routine notice"
+   ],
+   [
+    25,
+    "Impersonator"
+   ],
+   [
+    5,
+    "Real account alert"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Call known bank number",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "Share the code",
+    "price": 0,
+    "due": [
+     0,
+     300,
+     100
+    ]
+   },
+   {
+    "name": "Hang up only",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     100
+    ]
+   }
+  ],
+  "art": "identity-protection",
+  "goal": "Keep control of your identity and accounts.",
+  "evidence": "Incoming call: please read the code we just texted you."
+ },
+ {
+  "id": 63,
+  "group": "Identity and account protection",
+  "title": "The misplaced wallet",
+  "setup": "Your student ID and payment card are in the same wallet.",
+  "terms": "Move spare ID home and set card alerts for free, or carry everything together.",
+  "wheel": "75% wallet stays with you; 15% wallet returned ($0); 10% stolen with misuse ($180). Alerts and reduced contents lower the game loss to $40.",
+  "ask": "Which changes limit the damage after the wallet is gone?",
+  "odds": [
+   [
+    75,
+    "Wallet stays with you"
+   ],
+   [
+    15,
+    "Wallet returned"
+   ],
+   [
+    10,
+    "Stolen with misuse"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Move ID and set alerts",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     40
+    ]
+   },
+   {
+    "name": "Carry everything",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     180
+    ]
+   }
+  ],
+  "art": "identity-protection",
+  "goal": "Keep control of your identity and accounts.",
+  "evidence": "Wallet inventory: payment card, student ID and spare ID in one place."
+ },
+ {
+  "id": 64,
+  "group": "Identity and account protection",
+  "title": "Unknown inquiry",
+  "setup": "An account monitor offers an immediate alert on a new credit inquiry.",
+  "terms": "Pay $20 for alerts this term, or schedule a free review at term end.",
+  "wheel": "80% no inquiry; 15% legitimate inquiry ($0); 5% unauthorized application. Early follow-up costs $30 in game time value, while late discovery costs $160.",
+  "ask": "What are you buying when the service promises faster notice?",
+  "odds": [
+   [
+    80,
+    "No inquiry"
+   ],
+   [
+    15,
+    "Legitimate inquiry"
+   ],
+   [
+    5,
+    "Unauthorized application"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Buy immediate alerts",
+    "price": 20,
+    "due": [
+     0,
+     0,
+     30
+    ]
+   },
+   {
+    "name": "Review at term end",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     160
+    ]
+   }
+  ],
+  "art": "identity-protection",
+  "goal": "Keep control of your identity and accounts.",
+  "evidence": "Monitoring offer: receive immediate alerts about new credit inquiries."
+ },
+ {
+  "id": 65,
+  "group": "Identity and account protection",
+  "title": "The discarded statement",
+  "setup": "Your old paperwork has full account details. A community shred event is available.",
+  "terms": "Spend $12 on secure disposal, or recycle the papers intact.",
+  "wheel": "85% no misuse; 10% paperwork recovered but no attempt; 5% identity misuse ($260 recovery cost). Secure disposal prevents that exposure.",
+  "ask": "How could you reduce the risk before disposal day?",
+  "odds": [
+   [
+    85,
+    "No misuse"
+   ],
+   [
+    10,
+    "Paperwork recovered but no attempt"
+   ],
+   [
+    5,
+    "Identity misuse"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Use secure disposal",
+    "price": 12,
+    "due": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "Recycle intact",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     260
+    ]
+   }
+  ],
+  "art": "identity-protection",
+  "goal": "Keep control of your identity and accounts.",
+  "evidence": "Recycling bin: an old statement still shows your full account details."
+ },
+ {
+  "id": 66,
+  "group": "Identity and account protection",
+  "title": "The club spreadsheet",
+  "setup": "A club’s public sign-up could reveal unnecessary details.",
+  "terms": "Spend one prep slot removing optional birthdates and restricting access, or publish the full form today for $30 in extra early registrations.",
+  "wheel": "75% no incident; 20% link forwarded widely ($90 cleanup with full form); 5% details misused ($240 cleanup with full form). Limited access leaves no game loss.",
+  "ask": "What data does the club actually need?",
+  "odds": [
+   [
+    75,
+    "No incident"
+   ],
+   [
+    20,
+    "Link forwarded widely"
+   ],
+   [
+    5,
+    "Details misused"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Restrict the form",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "Open early sign-up",
+    "price": 0,
+    "due": [
+     0,
+     90,
+     240
+    ],
+    "income": [
+     30,
+     30,
+     30
+    ]
+   }
+  ],
+  "art": "identity-protection",
+  "goal": "Keep control of your identity and accounts.",
+  "evidence": "Public form preview: the club sign-up asks for birthdays."
+ },
+ {
+  "id": 67,
+  "group": "Identity and account protection",
+  "title": "Lost unlocked phone",
+  "setup": "An old phone keeps accounts signed in.",
+  "terms": "Turn on a strong screen lock and enable recovery controls, or leave the setup unchanged.",
+  "wheel": "80% phone stays safe; 15% lost at school ($50 device cost); 5% stolen ($250 account recovery plus $50 device cost). Setup prevents the account recovery cost only.",
+  "ask": "Why separate the device loss from the account loss?",
+  "odds": [
+   [
+    80,
+    "Phone stays safe"
+   ],
+   [
+    15,
+    "Lost at school"
+   ],
+   [
+    5,
+    "Stolen"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Lock the phone",
+    "price": 0,
+    "due": [
+     0,
+     50,
+     50
+    ]
+   },
+   {
+    "name": "Keep current setup",
+    "price": 0,
+    "due": [
+     0,
+     50,
+     300
+    ]
+   }
+  ],
+  "art": "identity-protection",
+  "goal": "Keep control of your identity and accounts.",
+  "evidence": "Device settings: this phone opens without a passcode and remembers your accounts."
+ },
+ {
+  "id": 68,
+  "group": "Identity and account protection",
+  "title": "The wrong inbox",
+  "setup": "A new service asks for your ID by reply email. Its verified portal accepts the same document.",
+  "terms": "Use the portal or reply to the email to save a prep slot worth $10.",
+  "wheel": "70% correct mailbox; 20% wrong recipient ($80 cleanup); 10% impersonation ($220 recovery). The verified portal prevents both exposures.",
+  "ask": "What can you confirm before sending a sensitive document?",
+  "odds": [
+   [
+    70,
+    "Correct mailbox"
+   ],
+   [
+    20,
+    "Wrong recipient"
+   ],
+   [
+    10,
+    "Impersonation"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Use verified portal",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "Reply by email",
+    "price": 0,
+    "due": [
+     0,
+     80,
+     220
+    ],
+    "income": [
+     10,
+     10,
+     10
+    ]
+   }
+  ],
+  "art": "identity-protection",
+  "goal": "Keep control of your identity and accounts.",
+  "evidence": "Please email us a copy of your ID to finish setup."
+ },
+ {
+  "id": 69,
+  "group": "Identity and account protection",
+  "title": "Credit under your name",
+  "setup": "You can create a habit of reviewing official statements and reporting unknown accounts promptly.",
+  "terms": "Schedule a review now at a game time cost of $15, or wait until the next major purchase.",
+  "wheel": "80% clean records; 15% clerical error ($15 cleanup either way); 5% fraudulent account ($45 cleanup if found early, $220 if late).",
+  "ask": "Which outcome makes early detection most valuable?",
+  "odds": [
+   [
+    80,
+    "Clean records"
+   ],
+   [
+    15,
+    "Clerical error"
+   ],
+   [
+    5,
+    "Fraudulent account"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Review statements",
+    "price": 15,
+    "due": [
+     0,
+     15,
+     45
+    ]
+   },
+   {
+    "name": "Wait until purchase",
+    "price": 0,
+    "due": [
+     0,
+     15,
+     220
+    ]
+   }
+  ],
+  "art": "identity-protection",
+  "goal": "Keep control of your identity and accounts.",
+  "evidence": "Account reminder: your statements are ready for review."
+ },
+ {
+  "id": 70,
+  "group": "Identity and account protection",
+  "title": "The shared device",
+  "setup": "You use a public tablet to check balances and later need to leave quickly.",
+  "terms": "Sign out and clear saved sign-in information, or rush to a shift worth an extra $20.",
+  "wheel": "75% nobody opens the session; 20% next user spots balance ($30 cleanup); 5% account misuse ($180). Signing out prevents both account exposures here.",
+  "ask": "How do small time pressures affect security habits?",
+  "odds": [
+   [
+    75,
+    "Nobody opens the session"
+   ],
+   [
+    20,
+    "Next user spots balance"
+   ],
+   [
+    5,
+    "Account misuse"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Clear the session",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "Rush to the shift",
+    "price": 0,
+    "due": [
+     0,
+     30,
+     180
+    ],
+    "income": [
+     20,
+     20,
+     20
+    ]
+   }
+  ],
+  "art": "identity-protection",
+  "goal": "Keep control of your identity and accounts.",
+  "evidence": "Shared tablet: your banking session is still open."
+ },
+ {
+  "id": 71,
+  "group": "Credit borrowing and debt",
+  "title": "The payday gap",
+  "setup": "Your rent reserve is intact, but you only have $100 in flexible cash. An appliance may fail.",
+  "terms": "Set up a no-fee emergency loan quote at 10% of principal if used, or keep access to a fast loan at 25%.",
+  "wheel": "70% no repair; 20% $200 repair; 10% $500 replacement. Spend the $100 first, then borrow only the gap if there is one. Compare total repayment.",
+  "ask": "Why compare the total owed rather than how fast you can get it?",
+  "odds": [
+   [
+    70,
+    "No repair"
+   ],
+   [
+    20,
+    "$200 repair"
+   ],
+   [
+    10,
+    "$500 replacement"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Arrange 10% loan",
+    "price": 0,
+    "due": [
+     0,
+     100,
+     100
+    ],
+    "debt": [
+     0,
+     110,
+     440
+    ]
+   },
+   {
+    "name": "Use 25% loan",
+    "price": 0,
+    "due": [
+     0,
+     100,
+     100
+    ],
+    "debt": [
+     0,
+     125,
+     500
+    ]
+   }
+  ],
+  "grant": 100,
+  "art": "credit-shortfall",
+  "goal": "Keep essentials working and manage the debt you take on."
+ },
+ {
+  "id": 72,
+  "group": "Credit borrowing and debt",
+  "title": "Minimum payment",
+  "setup": "You have a $500 fictional card balance. Interest for the round is 2% of the remaining balance after payment.",
+  "terms": "Pay $50 now or pay $200 now from your available $300.",
+  "wheel": "65% extra bill $0; 25% extra bill $100; 10% extra bill $220. Pay the extra bill from remaining cash. Record any shortfall separately from the card balance.",
+  "ask": "When does preserving cash compete with reducing interest?",
+  "odds": [
+   [
+    65,
+    "Extra bill $0"
+   ],
+   [
+    25,
+    "Extra bill $100"
+   ],
+   [
+    10,
+    "Extra bill $220"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Pay $50",
+    "price": 50,
+    "due": [
+     0,
+     100,
+     220
+    ],
+    "debt": [
+     459,
+     459,
+     459
+    ]
+   },
+   {
+    "name": "Pay $200",
+    "price": 200,
+    "due": [
+     0,
+     100,
+     100
+    ],
+    "debt": [
+     306,
+     306,
+     426
+    ]
+   }
+  ],
+  "grant": 300,
+  "art": "credit-shortfall",
+  "goal": "Keep essentials working and manage the debt you take on."
+ },
+ {
+  "id": 73,
+  "group": "Credit borrowing and debt",
+  "title": "Repair on credit",
+  "setup": "Your bike repair is $250 today. A basic loan adds $25, while a payment plan adds $10 for each missed instalment of $125.",
+  "terms": "Take the $275 loan due after the round, choose the two-payment plan, or use transit for $75 and defer the repair.",
+  "wheel": "70% both instalments on time; 20% one missed; 10% both missed. The loan stays $275 and the transit route leaves the bike broken.",
+  "ask": "Which terms make an affordable instalment expensive?",
+  "odds": [
+   [
+    70,
+    "Both instalments on time"
+   ],
+   [
+    20,
+    "One missed"
+   ],
+   [
+    10,
+    "Both missed"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Take fixed loan",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     0
+    ],
+    "debt": [
+     275,
+     275,
+     275
+    ]
+   },
+   {
+    "name": "Use instalments",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     0
+    ],
+    "debt": [
+     250,
+     260,
+     270
+    ]
+   },
+   {
+    "name": "Use transit",
+    "price": 75,
+    "due": [
+     0,
+     0,
+     0
+    ],
+    "need": [
+     1,
+     1,
+     1
+    ]
+   }
+  ],
+  "art": "credit-shortfall",
+  "goal": "Get to work while your bike needs a $250 repair."
+ },
+ {
+  "id": 74,
+  "group": "Credit borrowing and debt",
+  "title": "The appliance plan",
+  "setup": "A used fridge costs $300. A new one costs $480 or 12 payments of $45.",
+  "terms": "Choose the used fridge or finance the new one.",
+  "wheel": "70% used fridge works; 20% used repair costs $90; 10% used replacement costs $300. New fridge has no extra repair cost in this round. Count its full $540 total even though most payments come later.",
+  "ask": "Does a smaller monthly payment make the total smaller?",
+  "odds": [
+   [
+    70,
+    "Used fridge works"
+   ],
+   [
+    20,
+    "Used repair costs $90"
+   ],
+   [
+    10,
+    "Used replacement costs $300"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Buy used fridge",
+    "price": 300,
+    "due": [
+     0,
+     90,
+     300
+    ]
+   },
+   {
+    "name": "Finance new fridge",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     0
+    ],
+    "debt": [
+     540,
+     540,
+     540
+    ]
+   }
+  ],
+  "art": "credit-shortfall",
+  "goal": "Keep essentials working and manage the debt you take on."
+ },
+ {
+  "id": 75,
+  "group": "Credit borrowing and debt",
+  "title": "Refund to the balance",
+  "setup": "You received $250. A fictional loan balance is $600 and one month’s interest is 3% of the outstanding balance after today.",
+  "terms": "Put the $250 toward the balance or hold it as a buffer.",
+  "wheel": "70% no surprise; 20% $100 surprise; 10% $250 surprise. Any unpaid surprise becomes new financing at a one-time 20% charge.",
+  "ask": "How big a surprise makes keeping cash the cheaper move?",
+  "odds": [
+   [
+    70,
+    "No surprise"
+   ],
+   [
+    20,
+    "$100 surprise"
+   ],
+   [
+    10,
+    "$250 surprise"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Pay the balance",
+    "price": 250,
+    "due": [
+     0,
+     0,
+     0
+    ],
+    "debt": [
+     360.5,
+     480.5,
+     660.5
+    ]
+   },
+   {
+    "name": "Hold the refund",
+    "price": 0,
+    "due": [
+     0,
+     100,
+     250
+    ],
+    "debt": [
+     618,
+     618,
+     618
+    ]
+   }
+  ],
+  "grant": 250,
+  "art": "credit-shortfall",
+  "goal": "Keep essentials working and manage the debt you take on."
+ },
+ {
+  "id": 76,
+  "group": "Credit borrowing and debt",
+  "title": "Co-signing the scooter",
+  "setup": "Your friend can buy a scooter only if you co-sign a $1,000 fictional loan. Keep $300 available if you agree.",
+  "terms": "Co-sign, or offer to contribute $75 directly without taking on the loan.",
+  "wheel": "80% friend pays; 15% you cover $200; 5% you owe the full $1,000. With a direct gift you pay only $75.",
+  "ask": "How could agreeing today affect someone else’s budget?",
+  "odds": [
+   [
+    80,
+    "Friend pays"
+   ],
+   [
+    15,
+    "You cover $200"
+   ],
+   [
+    5,
+    "You owe the full $1,000"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Co-sign the scooter",
+    "price": 0,
+    "due": [
+     0,
+     200,
+     1000
+    ]
+   },
+   {
+    "name": "Give $75",
+    "price": 75,
+    "due": [
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "art": "credit-shortfall",
+  "goal": "Keep essentials working and manage the debt you take on."
+ },
+ {
+  "id": 77,
+  "group": "Credit borrowing and debt",
+  "title": "The payment date",
+  "setup": "Your $180 bill comes due just before payday. You have $200 in cash.",
+  "terms": "Pay today or hold the cash for a week and pay a $15 late charge.",
+  "wheel": "70% no other expense; 20% $60 transit expense before payday; 10% $180 urgent expense before payday. If cash runs short, borrow the gap with a $25 flat game fee.",
+  "ask": "When does a timing mismatch turn into debt?",
+  "odds": [
+   [
+    70,
+    "No other expense"
+   ],
+   [
+    20,
+    "$60 transit expense before payday"
+   ],
+   [
+    10,
+    "$180 urgent expense before payday"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Pay today",
+    "price": 180,
+    "due": [
+     0,
+     20,
+     20
+    ],
+    "debt": [
+     0,
+     65,
+     185
+    ]
+   },
+   {
+    "name": "Wait until payday",
+    "price": 0,
+    "due": [
+     0,
+     60,
+     180
+    ],
+    "debt": [
+     195,
+     195,
+     195
+    ]
+   }
+  ],
+  "grant": 200,
+  "art": "credit-shortfall",
+  "goal": "Keep essentials working and manage the debt you take on."
+ },
+ {
+  "id": 78,
+  "group": "Credit borrowing and debt",
+  "title": "Choose the cheaper balance",
+  "setup": "You owe $300 at 1% per round and $300 at 4% per round. You have $150 to allocate after required payments.",
+  "terms": "Put all $150 on the high-rate account, all on the low-rate account, or split it.",
+  "wheel": "75% round lasts one interest period; 20% lasts two; 5% lasts three. Game charges simple interest on the balances left after allocation.",
+  "ask": "How does the length of time change the dollar difference?",
+  "odds": [
+   [
+    75,
+    "Round lasts one interest period"
+   ],
+   [
+    20,
+    "Lasts two"
+   ],
+   [
+    5,
+    "Lasts three"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Pay high-rate first",
+    "price": 150,
+    "due": [
+     0,
+     0,
+     0
+    ],
+    "debt": [
+     459,
+     468,
+     477
+    ]
+   },
+   {
+    "name": "Pay low-rate first",
+    "price": 150,
+    "due": [
+     0,
+     0,
+     0
+    ],
+    "debt": [
+     463.5,
+     477,
+     490.5
+    ]
+   },
+   {
+    "name": "Split the payment",
+    "price": 150,
+    "due": [
+     0,
+     0,
+     0
+    ],
+    "debt": [
+     461.25,
+     472.5,
+     483.75
+    ]
+   }
+  ],
+  "grant": 150,
+  "art": "credit-shortfall",
+  "goal": "Keep essentials working and manage the debt you take on."
+ },
+ {
+  "id": 79,
+  "group": "Credit borrowing and debt",
+  "title": "Borrow for essentials",
+  "setup": "A flood ruins essentials worth $600 and optional items worth $400. You have $500 cash.",
+  "terms": "Replace essentials only and borrow $100, replace everything and borrow $500, or defer all purchases. Loans add 20% once. The $500 replacement fund is already available. The $100 loan reduction is applied before the finance charge.",
+  "wheel": "70% resupply as expected; 20% delay adds $60 of temporary expense if essentials remain missing; 10% a $100 donation reduces the borrowing need (or adds $100 cash if no loan).",
+  "ask": "What part of a loss do you actually need to finance?",
+  "odds": [
+   [
+    70,
+    "Resupply as expected"
+   ],
+   [
+    20,
+    "Delay adds $60 of temporary expense if essentials remain missing"
+   ],
+   [
+    10,
+    "A $100 donation reduces the borrowing need"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Replace essentials",
+    "price": 0,
+    "due": [
+     500,
+     500,
+     500
+    ],
+    "debt": [
+     120,
+     120,
+     0
+    ]
+   },
+   {
+    "name": "Replace everything",
+    "price": 0,
+    "due": [
+     500,
+     500,
+     500
+    ],
+    "debt": [
+     600,
+     600,
+     480
+    ]
+   },
+   {
+    "name": "Defer replacements",
+    "price": 0,
+    "due": [
+     0,
+     60,
+     0
+    ],
+    "income": [
+     0,
+     0,
+     100
+    ],
+    "need": [
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "grant": 500,
+  "art": "credit-shortfall",
+  "goal": "Keep essentials working and manage the debt you take on."
+ },
+ {
+  "id": 80,
+  "group": "Credit borrowing and debt",
+  "title": "Card checkout surprise",
+  "setup": "Your emergency purchase costs $200. The shop offers $20 off if you use its fictional store card.",
+  "terms": "Pay cash, or use the discounted store card and try to pay the balance by the deadline.",
+  "wheel": "75% balance paid on time ($180); 20% missed deadline adds $35 ($215); 5% missed twice adds $70 ($250). Cash always costs $200.",
+  "ask": "When is the checkout discount worth less than the financing costs?",
+  "odds": [
+   [
+    75,
+    "Balance paid on time"
+   ],
+   [
+    20,
+    "Missed deadline adds $35"
+   ],
+   [
+    5,
+    "Missed twice adds $70"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Pay cash",
+    "price": 200,
+    "due": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "Use store card",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     0
+    ],
+    "debt": [
+     180,
+     215,
+     250
+    ]
+   }
+  ],
+  "art": "credit-shortfall",
+  "goal": "Keep essentials working and manage the debt you take on."
+ },
+ {
+  "id": 81,
+  "group": "Emergency savings and tradeoffs",
+  "title": "Split the bonus",
+  "setup": "You earn a $300 bonus and have $75 in emergency cash.",
+  "terms": "Bank all $300, bank $150 and buy new headphones, or spend the whole bonus on a weekend plan.",
+  "wheel": "65% $0 emergency; 25% $175 repair; 10% $400 repair. A repair shortfall can be borrowed with a flat $35 fee.",
+  "ask": "Which plan buys room to handle a mid-sized surprise?",
+  "odds": [
+   [
+    65,
+    "$0 emergency"
+   ],
+   [
+    25,
+    "$175 repair"
+   ],
+   [
+    10,
+    "$400 repair"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Bank the bonus",
+    "price": 0,
+    "due": [
+     0,
+     175,
+     375
+    ],
+    "debt": [
+     0,
+     0,
+     60
+    ]
+   },
+   {
+    "name": "Buy headphones",
+    "price": 150,
+    "due": [
+     0,
+     175,
+     225
+    ],
+    "debt": [
+     0,
+     0,
+     210
+    ]
+   },
+   {
+    "name": "Spend the bonus",
+    "price": 300,
+    "due": [
+     0,
+     75,
+     75
+    ],
+    "debt": [
+     0,
+     135,
+     360
+    ]
+   }
+  ],
+  "grant": 375,
+  "art": "policy-review",
+  "goal": "Keep enough cash for the next essential expense."
+ },
+ {
+  "id": 82,
+  "group": "Emergency savings and tradeoffs",
+  "title": "Hours cut",
+  "setup": "Your next pay could be smaller than planned. Essential bills total $500.",
+  "terms": "Keep $160 in liquid savings, or prepay a course to earn a $25 discount and leave that cash unavailable.",
+  "wheel": "70% pay $550; 20% pay $420; 10% pay $320. Use cash on hand for any bills shortfall.",
+  "ask": "What is liquidity worth when your income varies?",
+  "odds": [
+   [
+    70,
+    "Pay $550"
+   ],
+   [
+    20,
+    "Pay $420"
+   ],
+   [
+    10,
+    "Pay $320"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Keep liquid savings",
+    "price": 0,
+    "due": [
+     500,
+     500,
+     500
+    ],
+    "income": [
+     550,
+     420,
+     320
+    ]
+   },
+   {
+    "name": "Prepay course",
+    "price": 160,
+    "due": [
+     500,
+     500,
+     500
+    ],
+    "income": [
+     550,
+     420,
+     320
+    ]
+   }
+  ],
+  "grant": 160,
+  "art": "policy-review",
+  "goal": "Keep enough cash for the next essential expense."
+ },
+ {
+  "id": 83,
+  "group": "Emergency savings and tradeoffs",
+  "title": "Two envelopes",
+  "setup": "You have $350 set aside for rent and $200 for emergencies. A festival pass costs $140.",
+  "terms": "Buy the pass from emergency savings, or keep both envelopes intact.",
+  "wheel": "70% no issue; 20% $140 emergency; 10% $260 emergency. Keep rent ring-fenced. Borrow any emergency gap at a flat $30 fee.",
+  "ask": "Why might two savings goals need different rules?",
+  "odds": [
+   [
+    70,
+    "No issue"
+   ],
+   [
+    20,
+    "$140 emergency"
+   ],
+   [
+    10,
+    "$260 emergency"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Buy festival pass",
+    "price": 140,
+    "due": [
+     0,
+     60,
+     60
+    ],
+    "debt": [
+     0,
+     110,
+     230
+    ]
+   },
+   {
+    "name": "Keep the envelopes",
+    "price": 0,
+    "due": [
+     0,
+     140,
+     200
+    ],
+    "debt": [
+     0,
+     0,
+     90
+    ]
+   }
+  ],
+  "grant": 200,
+  "art": "policy-review",
+  "goal": "Keep enough cash for the next essential expense."
+ },
+ {
+  "id": 84,
+  "group": "Emergency savings and tradeoffs",
+  "title": "Sinking fund",
+  "setup": "Your laptop battery will need replacement soon. You already have $200 saved.",
+  "terms": "Reserve the $200, or put $120 of it toward a weekend outing and keep $80 for repairs.",
+  "wheel": "65% replacement can wait this term; 25% repair costs $200 now; 10% rush replacement costs $320 now.",
+  "ask": "How is budgeting for wear different from budgeting for a surprise?",
+  "odds": [
+   [
+    65,
+    "Replacement can wait this term"
+   ],
+   [
+    25,
+    "Repair costs $200 now"
+   ],
+   [
+    10,
+    "Rush replacement costs $320 now"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Reserve repair money",
+    "price": 0,
+    "due": [
+     0,
+     200,
+     320
+    ]
+   },
+   {
+    "name": "Buy weekend outing",
+    "price": 120,
+    "due": [
+     0,
+     200,
+     320
+    ]
+   }
+  ],
+  "grant": 200,
+  "art": "policy-review",
+  "goal": "Keep enough cash for the next essential expense."
+ },
+ {
+  "id": 85,
+  "group": "Emergency savings and tradeoffs",
+  "title": "The winter boots",
+  "setup": "An essential purchase is on sale, but your income is irregular.",
+  "terms": "Buy boots now for $90, or hold the cash and buy later if needed for $120.",
+  "wheel": "70% old boots last; 20% old pair fails and you need the $120 pair; 10% early failure adds $30 for same-day shopping if you waited.",
+  "ask": "What evidence about the old pair would change your decision?",
+  "odds": [
+   [
+    70,
+    "Old boots last"
+   ],
+   [
+    20,
+    "Old pair fails and you need the $120 pair"
+   ],
+   [
+    10,
+    "Early failure adds $30 for same-day shopping if you waited"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Buy boots now",
+    "price": 90,
+    "due": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "Wait to buy",
+    "price": 0,
+    "due": [
+     0,
+     120,
+     150
+    ]
+   }
+  ],
+  "art": "policy-review",
+  "goal": "Keep enough cash for the next essential expense."
+ },
+ {
+  "id": 86,
+  "group": "Emergency savings and tradeoffs",
+  "title": "The shared reserve",
+  "setup": "Four members of a club can each add $50 to a shared buffer.",
+  "terms": "Contribute $50 and allow the club to use the buffer for emergencies, or leave the money in your own wallet. For this card, all four members follow the same plan.",
+  "wheel": "75% normal event; 20% shared $160 repair; 5% shared $360 repair. Without a fund, split the repair equally. Return unused buffer equally at the end either way.",
+  "ask": "What problem does funding the buffer in advance solve?",
+  "odds": [
+   [
+    75,
+    "Normal event"
+   ],
+   [
+    20,
+    "Shared $160 repair"
+   ],
+   [
+    5,
+    "Shared $360 repair"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Fund shared buffer",
+    "price": 50,
+    "due": [
+     0,
+     0,
+     40
+    ],
+    "income": [
+     50,
+     10,
+     0
+    ]
+   },
+   {
+    "name": "Split bill later",
+    "price": 0,
+    "due": [
+     0,
+     40,
+     90
+    ]
+   }
+  ],
+  "art": "policy-review",
+  "goal": "Keep enough cash for the next essential expense."
+ },
+ {
+  "id": 87,
+  "group": "Emergency savings and tradeoffs",
+  "title": "The lift home",
+  "setup": "You have $120. An extra $60 at a concert buys a better seat. Late-night transit may be unreliable.",
+  "terms": "Keep the $60 in reserve, or spend it on the upgrade.",
+  "wheel": "70% regular transit ($10); 20% taxi ($60); 10% surge fare ($110). A shortfall means arranging an alternative accounting for $35 in delays.",
+  "ask": "Would you book the seat if the safe trip home cost $110?",
+  "odds": [
+   [
+    70,
+    "Regular transit"
+   ],
+   [
+    20,
+    "Taxi"
+   ],
+   [
+    10,
+    "Surge fare"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Keep ride reserve",
+    "price": 0,
+    "due": [
+     10,
+     60,
+     110
+    ]
+   },
+   {
+    "name": "Buy seat upgrade",
+    "price": 60,
+    "due": [
+     10,
+     60,
+     60
+    ],
+    "debt": [
+     0,
+     0,
+     85
+    ]
+   }
+  ],
+  "grant": 120,
+  "art": "policy-review",
+  "goal": "Keep enough cash for the next essential expense."
+ },
+ {
+  "id": 88,
+  "group": "Emergency savings and tradeoffs",
+  "title": "The device replacement fund",
+  "setup": "You could buy a refurbished phone now or keep saving until something breaks.",
+  "terms": "Pay $220 now or keep the cash.",
+  "wheel": "70% current phone lasts ($0); 25% it fails and a later replacement costs $260; 5% it fails before a shift and costs $260 plus $70 in missed wages. Pre-buying avoids the later loss.",
+  "ask": "When does the function of a device matter more than its price?",
+  "odds": [
+   [
+    70,
+    "Current phone lasts"
+   ],
+   [
+    25,
+    "It fails and a later replacement costs $260"
+   ],
+   [
+    5,
+    "It fails before a shift and costs $260 plus $70 in missed wages"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Pre-buy the phone",
+    "price": 220,
+    "due": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "Wait for failure",
+    "price": 0,
+    "due": [
+     0,
+     260,
+     330
+    ]
+   }
+  ],
+  "art": "policy-review",
+  "goal": "Keep enough cash for the next essential expense."
+ },
+ {
+  "id": 89,
+  "group": "Emergency savings and tradeoffs",
+  "title": "The cash gift",
+  "setup": "You have $250 in spare cash, and a friend asks for help.",
+  "terms": "Give $100 now, give $40, or keep the cash.",
+  "wheel": "70% no surprise; 20% $175 repair; 10% $250 repair. Apply any loss to what you have after the gift.",
+  "ask": "What amount of help could you give and still handle the $175 risk?",
+  "odds": [
+   [
+    70,
+    "No surprise"
+   ],
+   [
+    20,
+    "$175 repair"
+   ],
+   [
+    10,
+    "$250 repair"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Give $100",
+    "price": 100,
+    "due": [
+     0,
+     175,
+     250
+    ]
+   },
+   {
+    "name": "Give $40",
+    "price": 40,
+    "due": [
+     0,
+     175,
+     250
+    ]
+   },
+   {
+    "name": "Keep the cash",
+    "price": 0,
+    "due": [
+     0,
+     175,
+     250
+    ]
+   }
+  ],
+  "grant": 250,
+  "art": "policy-review",
+  "goal": "Keep enough cash for the next essential expense."
+ },
+ {
+  "id": 90,
+  "group": "Emergency savings and tradeoffs",
+  "title": "The repair reserve or warranty",
+  "setup": "You have $180 set aside after buying a used console.",
+  "terms": "Spend $65 on a fictional warranty that pays up to $180 for parts failure, or keep your reserve.",
+  "wheel": "75% no fault; 15% parts fail ($150); 10% liquid spill ($240, excluded). Warranty pays only the $150 parts loss.",
+  "ask": "Which loss is the reserve better positioned to cover?",
+  "odds": [
+   [
+    75,
+    "No fault"
+   ],
+   [
+    15,
+    "Parts fail"
+   ],
+   [
+    10,
+    "Liquid spill"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Buy parts warranty",
+    "price": 65,
+    "due": [
+     0,
+     0,
+     240
+    ],
+    "paid": [
+     0,
+     150,
+     0
+    ]
+   },
+   {
+    "name": "Keep the reserve",
+    "price": 0,
+    "due": [
+     0,
+     150,
+     240
+    ]
+   }
+  ],
+  "grant": 180,
+  "art": "policy-review",
+  "goal": "Keep enough cash for the next essential expense."
+ },
+ {
+  "id": 91,
+  "group": "Mixed risks and capstones",
+  "title": "Rainy block party",
+  "setup": "You have $700 for a party. Rented speakers are in a basement, and a guitarist would cost $200.",
+  "terms": "Pay $30 to move the speakers, pay $100 for water coverage with a $150 deductible, book the guitarist, or keep the cash.",
+  "wheel": "70% dry ($0); 20% basement flood ($600); 10% ceiling leak above the upstairs shelf ($600, only if you moved). Apply coverage to eligible water damage or self-fund.",
+  "ask": "In what case does each plan protect the budget or the show?",
+  "odds": [
+   [
+    70,
+    "Dry"
+   ],
+   [
+    20,
+    "Basement flood"
+   ],
+   [
+    10,
+    "Ceiling leak above the upstairs shelf"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Move the speakers",
+    "price": 30,
+    "due": [
+     0,
+     0,
+     600
+    ]
+   },
+   {
+    "name": "Buy water cover",
+    "price": 100,
+    "due": [
+     0,
+     150,
+     0
+    ],
+    "paid": [
+     0,
+     450,
+     0
+    ]
+   },
+   {
+    "name": "Hire the guitarist",
+    "price": 200,
+    "due": [
+     0,
+     600,
+     0
+    ]
+   },
+   {
+    "name": "Keep the budget",
+    "price": 0,
+    "due": [
+     0,
+     600,
+     0
+    ]
+   }
+  ],
+  "grant": 700,
+  "art": "compare-replay",
+  "goal": "Keep your plans running through a financial setback."
+ },
+ {
+  "id": 92,
+  "group": "Mixed risks and capstones",
+  "title": "The home studio",
+  "setup": "You own $1,400 in equipment and need enough cash to keep taking paid jobs.",
+  "terms": "Pay $80 for theft coverage with a $250 deductible, spend $55 improving the lock, or keep cash.",
+  "wheel": "75% no issue; 15% forced-entry theft ($1,400, reduced to $400 with the lock); 10% accidental spill ($320, excluded). Theft policy pays $1,150 on the theft outcome.",
+  "ask": "Which plan leaves enough money to keep working after its worst result?",
+  "odds": [
+   [
+    75,
+    "No issue"
+   ],
+   [
+    15,
+    "Forced-entry theft"
+   ],
+   [
+    10,
+    "Accidental spill"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Insure the studio",
+    "price": 80,
+    "due": [
+     0,
+     250,
+     320
+    ],
+    "paid": [
+     0,
+     1150,
+     0
+    ]
+   },
+   {
+    "name": "Improve the lock",
+    "price": 55,
+    "due": [
+     0,
+     400,
+     320
+    ]
+   },
+   {
+    "name": "Hold cash",
+    "price": 0,
+    "due": [
+     0,
+     1400,
+     320
+    ]
+   }
+  ],
+  "art": "compare-replay",
+  "goal": "Keep your plans running through a financial setback."
+ },
+ {
+  "id": 93,
+  "group": "Mixed risks and capstones",
+  "title": "A rare winter claim",
+  "setup": "The house has no reserve for temporary accommodation.",
+  "terms": "Spend $85 on a fictional displacement policy covering up to $1,000, or keep cash for smaller problems.",
+  "wheel": "85% no problem; 10% heat failure ($240, excluded); 5% covered fire displacement ($1,400).",
+  "ask": "Which two costs show why insurance and emergency savings can complement each other?",
+  "odds": [
+   [
+    85,
+    "No problem"
+   ],
+   [
+    10,
+    "Heat failure"
+   ],
+   [
+    5,
+    "Covered fire displacement"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Buy displacement cover",
+    "price": 85,
+    "due": [
+     0,
+     240,
+     400
+    ],
+    "paid": [
+     0,
+     0,
+     1000
+    ]
+   },
+   {
+    "name": "Keep cash",
+    "price": 0,
+    "due": [
+     0,
+     240,
+     1400
+    ]
+   }
+  ],
+  "art": "compare-replay",
+  "goal": "Keep your plans running through a financial setback."
+ },
+ {
+  "id": 94,
+  "group": "Mixed risks and capstones",
+  "title": "The wrong quote",
+  "setup": "You are moving to a longer commute. A cheaper fictional quote excludes commuting use.",
+  "terms": "Pay $120 for the accurate commute quote with a $400 deductible, or choose transit for $90 while keeping the car for errands.",
+  "wheel": "75% smooth month; 15% transit interruption ($50 taxi on transit plan only); 10% commute crash ($400 with car, $0 with transit).",
+  "ask": "How does changing the commute remove a risk instead of transferring it?",
+  "odds": [
+   [
+    75,
+    "Smooth month"
+   ],
+   [
+    15,
+    "Transit interruption"
+   ],
+   [
+    10,
+    "Commute crash"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Declare the commute",
+    "price": 120,
+    "due": [
+     0,
+     0,
+     400
+    ]
+   },
+   {
+    "name": "Use transit",
+    "price": 90,
+    "due": [
+     0,
+     50,
+     0
+    ]
+   }
+  ],
+  "art": "compare-replay",
+  "goal": "Keep your plans running through a financial setback."
+ },
+ {
+  "id": 95,
+  "group": "Mixed risks and capstones",
+  "title": "The weekend tournament",
+  "setup": "You have $350 for travel and care. A camp offers a dental rider alongside tournament registration.",
+  "terms": "Pay $40 for the fictional rider paying half of eligible dental bills up to $300, pay $30 for a mouthguard, or save.",
+  "wheel": "70% no bill; 20% dental damage ($300 or $100 with guard); 10% cancelled bus ($120, no rider payout).",
+  "ask": "Which choice covers the most uncomfortable remaining outcome?",
+  "odds": [
+   [
+    70,
+    "No bill"
+   ],
+   [
+    20,
+    "Dental damage"
+   ],
+   [
+    10,
+    "Cancelled bus"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Buy dental rider",
+    "price": 40,
+    "due": [
+     0,
+     150,
+     120
+    ],
+    "paid": [
+     0,
+     150,
+     0
+    ]
+   },
+   {
+    "name": "Buy mouthguard",
+    "price": 30,
+    "due": [
+     0,
+     100,
+     120
+    ]
+   },
+   {
+    "name": "Keep the cash",
+    "price": 0,
+    "due": [
+     0,
+     300,
+     120
+    ]
+   }
+  ],
+  "grant": 350,
+  "art": "compare-replay",
+  "goal": "Keep your plans running through a financial setback."
+ },
+ {
+  "id": 96,
+  "group": "Mixed risks and capstones",
+  "title": "After the flood",
+  "setup": "A claim cheque intended for you could be redirected by a message asking for “updated banking details.”",
+  "terms": "Confirm through the existing claim portal, reply to the message, or wait a week. A reply leaves additional verification pending. Waiting collects the payout a week late.",
+  "wheel": "65% regular $450 payout; 25% impersonation redirects the $450 if you reply; 10% additional verification required. Calling through the portal completes payment after one day in the last case. Waiting delays one week.",
+  "ask": "How can a fraud decision change the usefulness of your insurance?",
+  "odds": [
+   [
+    65,
+    "Regular $450 payout"
+   ],
+   [
+    25,
+    "Impersonation redirects the $450 if you reply"
+   ],
+   [
+    10,
+    "Additional verification required"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Confirm in the portal",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     0
+    ],
+    "income": [
+     450,
+     450,
+     450
+    ]
+   },
+   {
+    "name": "Reply to message",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     0
+    ],
+    "income": [
+     450,
+     0,
+     0
+    ],
+    "need": [
+     2,
+     0,
+     1
+    ]
+   },
+   {
+    "name": "Wait a week",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     0
+    ],
+    "income": [
+     450,
+     450,
+     450
+    ],
+    "need": [
+     1,
+     1,
+     1
+    ]
+   }
+  ],
+  "art": "compare-replay",
+  "goal": "Keep your plans running through a financial setback."
+ },
+ {
+  "id": 97,
+  "group": "Mixed risks and capstones",
+  "title": "The space heater",
+  "setup": "Your team can pay $35 to replace a faulty heater before an event or buy a $70 fictional equipment policy with a $150 deductible for sudden fire.",
+  "terms": "Replace the heater, insure, or keep the money.",
+  "wheel": "75% no fire; 20% fire starts at the heater ($700, prevented by replacement); 5% fire starts outside the room ($700). The policy pays $550 for either fire.",
+  "ask": "What remains exposed after you remove the known hazard?",
+  "odds": [
+   [
+    75,
+    "No fire"
+   ],
+   [
+    20,
+    "Fire starts at the heater"
+   ],
+   [
+    5,
+    "Fire starts outside the room"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Replace the heater",
+    "price": 35,
+    "due": [
+     0,
+     0,
+     700
+    ]
+   },
+   {
+    "name": "Buy fire cover",
+    "price": 70,
+    "due": [
+     0,
+     150,
+     150
+    ],
+    "paid": [
+     0,
+     550,
+     550
+    ]
+   },
+   {
+    "name": "Keep current setup",
+    "price": 0,
+    "due": [
+     0,
+     700,
+     700
+    ]
+   }
+  ],
+  "art": "compare-replay",
+  "goal": "Keep your plans running through a financial setback."
+ },
+ {
+  "id": 98,
+  "group": "Mixed risks and capstones",
+  "title": "The buffer and beneficiary",
+  "setup": "Your family has $2,000. The transition budget after a covered death would be $8,000.",
+  "terms": "Put $100 toward the reserve, or spend it on a fictional $6,000 term policy naming the dependent. The reserve can also cover the $650 repair. Only a remaining household gap reaches the crew wallet. Household reserves and benefits stay with the household. Only the remaining support gap reaches your wallet.",
+  "wheel": "90% no claim; 5% covered death with $8,000 household need; 5% major home repair ($650, outside life coverage). Count the household reserve and any policy payout.",
+  "ask": "Why does one plan handle a different kind of loss?",
+  "odds": [
+   [
+    90,
+    "No claim"
+   ],
+   [
+    5,
+    "Covered death with $8,000 household need"
+   ],
+   [
+    5,
+    "Major home repair"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Add to family reserve",
+    "price": 100,
+    "due": [
+     0,
+     5900,
+     0
+    ]
+   },
+   {
+    "name": "Buy term cover",
+    "price": 100,
+    "due": [
+     0,
+     0,
+     0
+    ],
+    "paid": [
+     0,
+     6000,
+     0
+    ]
+   }
+  ],
+  "art": "compare-replay",
+  "goal": "Keep your plans running through a financial setback.",
+  "householdNeed": [
+   0,
+   8000,
+   650
+  ]
+ },
+ {
+  "id": 99,
+  "group": "Mixed risks and capstones",
+  "title": "One broken item and one missed shift",
+  "setup": "A dropped laptop could disrupt both school and paid work. You have $420 saved.",
+  "terms": "Pay $70 for accidental damage cover with a $150 deductible, reserve $100 for a rental laptop, or hold all cash unallocated.",
+  "wheel": "70% no break; 20% repair $380 and missed wages $100; 10% replacement $780 and missed wages $180. Policy covers damage only. Reserved rental costs $100 when used and prevents missed wages.",
+  "ask": "Which cost is left after the laptop itself is protected?",
+  "odds": [
+   [
+    70,
+    "No break"
+   ],
+   [
+    20,
+    "Repair $380 and missed wages $100"
+   ],
+   [
+    10,
+    "Replacement $780 and missed wages $180"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Buy damage cover",
+    "price": 70,
+    "due": [
+     0,
+     250,
+     330
+    ],
+    "paid": [
+     0,
+     230,
+     630
+    ]
+   },
+   {
+    "name": "Reserve for rental",
+    "price": 0,
+    "due": [
+     0,
+     480,
+     880
+    ]
+   },
+   {
+    "name": "Hold the cash",
+    "price": 0,
+    "due": [
+     0,
+     480,
+     960
+    ]
+   }
+  ],
+  "grant": 420,
+  "art": "compare-replay",
+  "goal": "Keep your plans running through a financial setback."
+ },
+ {
+  "id": 100,
+  "group": "Mixed risks and capstones",
+  "title": "The final month",
+  "setup": "Your crew has $500 in cash and $250 outstanding on a loan. A covered theft would cost $900.",
+  "terms": "Use $250 to clear the loan, pay $95 for fictional theft insurance with a $150 deductible, or keep the whole buffer.",
+  "wheel": "70% no theft; 20% theft ($900); 10% account scam ($300, excluded). Outstanding loan adds a $30 closing charge. Insurance pays $750 only for theft.",
+  "ask": "Run the same spin with a different choice. How do cash, debt and recovery change?",
+  "odds": [
+   [
+    70,
+    "No theft"
+   ],
+   [
+    20,
+    "Theft"
+   ],
+   [
+    10,
+    "Account scam"
+   ]
+  ],
+  "plans": [
+   {
+    "name": "Clear existing loan",
+    "price": 250,
+    "due": [
+     0,
+     900,
+     300
+    ]
+   },
+   {
+    "name": "Buy theft cover",
+    "price": 95,
+    "due": [
+     0,
+     150,
+     300
+    ],
+    "paid": [
+     0,
+     750,
+     0
+    ],
+    "debt": [
+     280,
+     280,
+     280
+    ]
+   },
+   {
+    "name": "Keep the buffer",
+    "price": 0,
+    "due": [
+     0,
+     900,
+     300
+    ],
+    "debt": [
+     280,
+     280,
+     280
+    ]
+   }
+  ],
+  "grant": 500,
+  "art": "compare-replay",
+  "goal": "Keep your plans running through a financial setback."
+ }
+]

@@ -1,0 +1,6636 @@
+[
+ {
+  "id": 1,
+  "title": "Bike to work",
+  "setup": "Your first bakery shift starts before the bus runs. Your bike stays outside the staff door until lunch.",
+  "group": "Prevention and everyday risk",
+  "art": "weigh-risk",
+  "goal": "Decide how to handle seat stolen and bike stolen.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Seat stolen"
+   ],
+   [
+    20,
+    "Bike stolen"
+   ]
+  ],
+  "terms": "Rent locked bike storage for $25. That takes care of the seat stolen cost. You still pay for bike stolen.",
+  "plans": [
+   {
+    "name": "Rent locked bike storage",
+    "price": 25,
+    "due": [
+     0,
+     0,
+     650
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     80,
+     650
+    ]
+   }
+  ],
+  "wheel": "Seat stolen costs $80. Bike stolen costs $650. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on bike stolen instead?",
+  "forecast": {
+   "target": 2,
+   "story": "The lock on the staff gate broke overnight, so anyone can walk a bike out of the yard."
+  }
+ },
+ {
+  "id": 2,
+  "title": "Basement boxes",
+  "setup": "Your textbooks sit on the floor below a pipe. You can move them to a high shelf before leaving for the weekend.",
+  "group": "Prevention and everyday risk",
+  "art": "weigh-risk",
+  "goal": "Decide how to handle floor gets wet and ceiling leaks.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Floor gets wet"
+   ],
+   [
+    20,
+    "Ceiling leaks"
+   ]
+  ],
+  "terms": "Move boxes upstairs for $30. That takes care of the floor gets wet cost. You still pay for ceiling leaks.",
+  "plans": [
+   {
+    "name": "Move boxes upstairs",
+    "price": 30,
+    "due": [
+     0,
+     0,
+     420
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     240,
+     420
+    ]
+   }
+  ],
+  "wheel": "Floor gets wet costs $240. Ceiling leaks costs $420. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on ceiling leaks instead?",
+  "forecast": {
+   "target": 1,
+   "story": "Rainwater is already pooling under the basement door."
+  }
+ },
+ {
+  "id": 3,
+  "title": "Portfolio backup",
+  "setup": "Your design portfolio is due on Friday. The only copy is on your laptop. A backup would let you restore the files tonight.",
+  "group": "Prevention and everyday risk",
+  "art": "weigh-risk",
+  "goal": "Decide how to handle file deleted and drive fails.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "File deleted"
+   ],
+   [
+    20,
+    "Drive fails"
+   ]
+  ],
+  "terms": "Back up the files for $35. That takes care of the file deleted cost. You still pay for drive fails.",
+  "plans": [
+   {
+    "name": "Back up the files",
+    "price": 35,
+    "due": [
+     0,
+     0,
+     480
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     150,
+     480
+    ]
+   }
+  ],
+  "wheel": "File deleted costs $150. Drive fails costs $480. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on drive fails instead?",
+  "forecast": {
+   "target": 2,
+   "story": "Your backup drive has started clicking whenever it warms up."
+  }
+ },
+ {
+  "id": 4,
+  "title": "Icy entrance",
+  "setup": "You run a school market stall. If the entrance freezes, customers may turn back before you open.",
+  "group": "Prevention and everyday risk",
+  "art": "weigh-risk",
+  "goal": "Decide how to handle thin ice and frozen entrance.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Thin ice"
+   ],
+   [
+    20,
+    "Frozen entrance"
+   ]
+  ],
+  "terms": "Treat the walkway for $40. That takes care of the thin ice cost. You still pay for frozen entrance.",
+  "plans": [
+   {
+    "name": "Treat the walkway",
+    "price": 40,
+    "due": [
+     0,
+     0,
+     340
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     100,
+     340
+    ]
+   }
+  ],
+  "wheel": "Thin ice costs $100. Frozen entrance costs $340. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on frozen entrance instead?",
+  "forecast": {
+   "target": 2,
+   "story": "Overnight snow melted across the entrance and the temperature just dropped below freezing."
+  }
+ },
+ {
+  "id": 5,
+  "title": "Spare key",
+  "setup": "You share a flat with a roommate across campus. A spare key could save an after-hours call to the locksmith.",
+  "group": "Prevention and everyday risk",
+  "art": "weigh-risk",
+  "goal": "Decide how to handle daytime lockout and night lockout.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Daytime lockout"
+   ],
+   [
+    20,
+    "Night lockout"
+   ]
+  ],
+  "terms": "Cut a spare key for $45. That takes care of the daytime lockout cost. You still pay for night lockout.",
+  "plans": [
+   {
+    "name": "Cut a spare key",
+    "price": 45,
+    "due": [
+     0,
+     0,
+     190
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     75,
+     190
+    ]
+   }
+  ],
+  "wheel": "Daytime lockout costs $75. Night lockout costs $190. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on night lockout instead?",
+  "forecast": {
+   "target": 2,
+   "story": "Tonight’s shift ends after the building superintendent goes home."
+  }
+ },
+ {
+  "id": 6,
+  "title": "Laptop on the bus",
+  "setup": "Your bag rides on a crowded bus every morning. Padding protects the laptop if the bag hits the floor.",
+  "group": "Prevention and everyday risk",
+  "art": "weigh-risk",
+  "goal": "Decide how to handle bag dropped and bag stolen.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Bag dropped"
+   ],
+   [
+    20,
+    "Bag stolen"
+   ]
+  ],
+  "terms": "Buy a padded sleeve for $50. That takes care of the bag dropped cost. You still pay for bag stolen.",
+  "plans": [
+   {
+    "name": "Buy a padded sleeve",
+    "price": 50,
+    "due": [
+     0,
+     0,
+     950
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     260,
+     950
+    ]
+   }
+  ],
+  "wheel": "Bag dropped costs $260. Bag stolen costs $950. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on bag stolen instead?",
+  "forecast": {
+   "target": 1,
+   "story": "The bus is standing-room only and your bag keeps slipping off your knee."
+  }
+ },
+ {
+  "id": 7,
+  "title": "Last ferry",
+  "setup": "Your crew has one ferry ride left to get home. Leaving early gives you time for traffic, but storms can cancel all sailings.",
+  "group": "Prevention and everyday risk",
+  "art": "weigh-risk",
+  "goal": "Decide how to handle traffic delay and storm closure.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Traffic delay"
+   ],
+   [
+    20,
+    "Storm closure"
+   ]
+  ],
+  "terms": "Take the early ferry for $55. That takes care of the traffic delay cost. You still pay for storm closure.",
+  "plans": [
+   {
+    "name": "Take the early ferry",
+    "price": 55,
+    "due": [
+     0,
+     0,
+     350
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     180,
+     350
+    ]
+   }
+  ],
+  "wheel": "Traffic delay costs $180. Storm closure costs $350. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on storm closure instead?",
+  "forecast": {
+   "target": 2,
+   "story": "A wind warning just went up at the ferry terminal."
+  }
+ },
+ {
+  "id": 8,
+  "title": "Stock at the fair",
+  "setup": "Your club stores donated shirts in cardboard boxes beside the stage. Waterproof bins would keep the stock dry.",
+  "group": "Prevention and everyday risk",
+  "art": "weigh-risk",
+  "goal": "Decide how to handle rain damage and stock stolen.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Rain damage"
+   ],
+   [
+    20,
+    "Stock stolen"
+   ]
+  ],
+  "terms": "Use waterproof bins for $60. That takes care of the rain damage cost. You still pay for stock stolen.",
+  "plans": [
+   {
+    "name": "Use waterproof bins",
+    "price": 60,
+    "due": [
+     0,
+     0,
+     480
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     300,
+     480
+    ]
+   }
+  ],
+  "wheel": "Rain damage costs $300. Stock stolen costs $480. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on stock stolen instead?",
+  "forecast": {
+   "target": 1,
+   "story": "The tent above your stock has a tear and the forecast calls for rain."
+  }
+ },
+ {
+  "id": 9,
+  "title": "Freezer alarm",
+  "setup": "You bought groceries for the month with your roommates. An alarm would warn you if someone left the freezer open.",
+  "group": "Prevention and everyday risk",
+  "art": "weigh-risk",
+  "goal": "Decide how to handle door left open and power outage.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Door left open"
+   ],
+   [
+    20,
+    "Power outage"
+   ]
+  ],
+  "terms": "Install the alarm for $20. That takes care of the door left open cost. You still pay for power outage.",
+  "plans": [
+   {
+    "name": "Install the alarm",
+    "price": 20,
+    "due": [
+     0,
+     0,
+     350
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     160,
+     350
+    ]
+   }
+  ],
+  "wheel": "Door left open costs $160. Power outage costs $350. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on power outage instead?",
+  "forecast": {
+   "target": 1,
+   "story": "A bent box is keeping the freezer door from sealing."
+  }
+ },
+ {
+  "id": 10,
+  "title": "Opening shift",
+  "setup": "An early warehouse shift pays extra. Booking a ride helps when the bus is late, but the whole site closes in heavy snow.",
+  "group": "Prevention and everyday risk",
+  "art": "weigh-risk",
+  "goal": "Decide how to handle bus delay and site closed.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Bus delay"
+   ],
+   [
+    20,
+    "Site closed"
+   ]
+  ],
+  "terms": "Reserve the ride for $25. That takes care of the bus delay cost. You still pay for site closed.",
+  "plans": [
+   {
+    "name": "Reserve the ride",
+    "price": 25,
+    "due": [
+     0,
+     0,
+     140
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     90,
+     140
+    ]
+   }
+  ],
+  "wheel": "Bus delay costs $90. Site closed costs $140. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on site closed instead?",
+  "forecast": {
+   "target": 1,
+   "story": "Construction has closed a lane on the bus route to your opening shift."
+  }
+ },
+ {
+  "id": 11,
+  "title": "First apartment",
+  "setup": "You just moved into a ground-floor flat. Your bike is beside the entrance and your laptop is on the desk. You need both for work.",
+  "group": "Tenant and belongings",
+  "art": "tenant",
+  "goal": "Decide how to handle theft and kitchen fire.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Theft"
+   ],
+   [
+    20,
+    "Kitchen fire"
+   ]
+  ],
+  "terms": "For each event you cover, you pay the first $100 of its bill. The policy pays the rest. An uncovered event costs you the full bill.",
+  "plans": [
+   {
+    "name": "Theft cover",
+    "price": 70,
+    "due": [
+     0,
+     100,
+     2000
+    ],
+    "paid": [
+     0,
+     500,
+     0
+    ]
+   },
+   {
+    "name": "Kitchen fire cover",
+    "price": 220,
+    "due": [
+     0,
+     600,
+     100
+    ],
+    "paid": [
+     0,
+     0,
+     1900
+    ]
+   },
+   {
+    "name": "Cover both",
+    "price": 261,
+    "due": [
+     0,
+     100,
+     100
+    ],
+    "paid": [
+     0,
+     500,
+     1900
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     600,
+     2000
+    ]
+   }
+  ],
+  "wheel": "Theft costs $600. Kitchen fire costs $2,000. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on kitchen fire instead?",
+  "forecast": {
+   "target": 2,
+   "story": "Your roommate spots a scorch mark beside the stove before tonight’s dinner rush."
+  }
+ },
+ {
+  "id": 12,
+  "title": "Basement studio",
+  "setup": "You sleep below street level and edit videos at home. A pipe runs over your desk and the window faces an alley.",
+  "group": "Tenant and belongings",
+  "art": "tenant",
+  "goal": "Decide how to handle theft and burst pipe.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Theft"
+   ],
+   [
+    20,
+    "Burst pipe"
+   ]
+  ],
+  "terms": "For each event you cover, you pay the first $100 of its bill. The policy pays the rest. An uncovered event costs you the full bill.",
+  "plans": [
+   {
+    "name": "Theft cover",
+    "price": 100,
+    "due": [
+     0,
+     100,
+     1300
+    ],
+    "paid": [
+     0,
+     750,
+     0
+    ]
+   },
+   {
+    "name": "Burst pipe cover",
+    "price": 145,
+    "due": [
+     0,
+     850,
+     100
+    ],
+    "paid": [
+     0,
+     0,
+     1200
+    ]
+   },
+   {
+    "name": "Cover both",
+    "price": 220,
+    "due": [
+     0,
+     100,
+     100
+    ],
+    "paid": [
+     0,
+     750,
+     1200
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     850,
+     1300
+    ]
+   }
+  ],
+  "wheel": "Theft costs $850. Burst pipe costs $1,300. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on burst pipe instead?",
+  "forecast": {
+   "target": 2,
+   "story": "A cold snap reaches the exposed pipe along your studio wall."
+  }
+ },
+ {
+  "id": 13,
+  "title": "Borrowed camera",
+  "setup": "Your media club lends you a camera for a weekend shoot. You signed a form agreeing to replace it if it disappears or breaks.",
+  "group": "Tenant and belongings",
+  "art": "tenant",
+  "goal": "Decide how to handle theft and drop damage.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Theft"
+   ],
+   [
+    20,
+    "Drop damage"
+   ]
+  ],
+  "terms": "For each event you cover, you pay the first $50 of its bill. The policy pays the rest. An uncovered event costs you the full bill.",
+  "plans": [
+   {
+    "name": "Theft cover",
+    "price": 130,
+    "due": [
+     0,
+     50,
+     420
+    ],
+    "paid": [
+     0,
+     1050,
+     0
+    ]
+   },
+   {
+    "name": "Drop damage cover",
+    "price": 45,
+    "due": [
+     0,
+     1100,
+     50
+    ],
+    "paid": [
+     0,
+     0,
+     370
+    ]
+   },
+   {
+    "name": "Cover both",
+    "price": 157,
+    "due": [
+     0,
+     50,
+     50
+    ],
+    "paid": [
+     0,
+     1050,
+     370
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     1100,
+     420
+    ]
+   }
+  ],
+  "wheel": "Theft costs $1,100. Drop damage costs $420. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on drop damage instead?",
+  "forecast": {
+   "target": 2,
+   "story": "The buckle on the borrowed camera strap slips when you lift it."
+  }
+ },
+ {
+  "id": 14,
+  "title": "Away for reading week",
+  "setup": "You leave your apartment for a week. A break-in could cost you your speakers. A fire could also leave you paying for a hotel.",
+  "group": "Tenant and belongings",
+  "art": "tenant",
+  "goal": "Decide how to handle theft and fire and hotel.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Theft"
+   ],
+   [
+    20,
+    "Fire and hotel"
+   ]
+  ],
+  "terms": "For each event you cover, you pay the first $100 of its bill. The policy pays the rest. An uncovered event costs you the full bill.",
+  "plans": [
+   {
+    "name": "Theft cover",
+    "price": 45,
+    "due": [
+     0,
+     100,
+     1650
+    ],
+    "paid": [
+     0,
+     280,
+     0
+    ]
+   },
+   {
+    "name": "Fire and hotel cover",
+    "price": 180,
+    "due": [
+     0,
+     380,
+     100
+    ],
+    "paid": [
+     0,
+     0,
+     1550
+    ]
+   },
+   {
+    "name": "Cover both",
+    "price": 202,
+    "due": [
+     0,
+     100,
+     100
+    ],
+    "paid": [
+     0,
+     280,
+     1550
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     380,
+     1650
+    ]
+   }
+  ],
+  "wheel": "Theft costs $380. Fire and hotel costs $1,650. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on fire and hotel instead?",
+  "forecast": {
+   "target": 1,
+   "story": "A note in the lobby says the entrance latch will stay broken over reading week."
+  }
+ },
+ {
+  "id": 15,
+  "title": "Campus bike",
+  "setup": "Your electric bike is locked outside the library most evenings. The apartment bike room has also had a small electrical fire.",
+  "group": "Tenant and belongings",
+  "art": "tenant",
+  "goal": "Decide how to handle theft and fire.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Theft"
+   ],
+   [
+    20,
+    "Fire"
+   ]
+  ],
+  "terms": "For each event you cover, you pay the first $100 of its bill. The policy pays the rest. An uncovered event costs you the full bill.",
+  "plans": [
+   {
+    "name": "Theft cover",
+    "price": 170,
+    "due": [
+     0,
+     100,
+     850
+    ],
+    "paid": [
+     0,
+     1300,
+     0
+    ]
+   },
+   {
+    "name": "Fire cover",
+    "price": 95,
+    "due": [
+     0,
+     1400,
+     100
+    ],
+    "paid": [
+     0,
+     0,
+     750
+    ]
+   },
+   {
+    "name": "Cover both",
+    "price": 238,
+    "due": [
+     0,
+     100,
+     100
+    ],
+    "paid": [
+     0,
+     1300,
+     750
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     1400,
+     850
+    ]
+   }
+  ],
+  "wheel": "Theft costs $1,400. Fire costs $850. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on fire instead?",
+  "forecast": {
+   "target": 1,
+   "story": "The campus bike cage has been left unlocked for maintenance."
+  }
+ },
+ {
+  "id": 16,
+  "title": "Dinner party",
+  "setup": "Friends are bringing laptops to your apartment for a movie night. You promised to replace any gear damaged in your kitchen.",
+  "group": "Tenant and belongings",
+  "art": "tenant",
+  "goal": "Decide how to handle spill and fire.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Spill"
+   ],
+   [
+    20,
+    "Fire"
+   ]
+  ],
+  "terms": "For each event you cover, you pay the first $100 of its bill. The policy pays the rest. An uncovered event costs you the full bill.",
+  "plans": [
+   {
+    "name": "Spill cover",
+    "price": 55,
+    "due": [
+     0,
+     100,
+     1250
+    ],
+    "paid": [
+     0,
+     350,
+     0
+    ]
+   },
+   {
+    "name": "Fire cover",
+    "price": 140,
+    "due": [
+     0,
+     450,
+     100
+    ],
+    "paid": [
+     0,
+     0,
+     1150
+    ]
+   },
+   {
+    "name": "Cover both",
+    "price": 175,
+    "due": [
+     0,
+     100,
+     100
+    ],
+    "paid": [
+     0,
+     350,
+     1150
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     450,
+     1250
+    ]
+   }
+  ],
+  "wheel": "Spill costs $450. Fire costs $1,250. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on fire instead?",
+  "forecast": {
+   "target": 1,
+   "story": "Guests are squeezing past a full juice pitcher on their way to the sofa."
+  }
+ },
+ {
+  "id": 17,
+  "title": "New sofa",
+  "setup": "You saved for a sofa that doubles as your guest bed. It sits beside a baseboard heater and under an upstairs bathroom.",
+  "group": "Tenant and belongings",
+  "art": "tenant",
+  "goal": "Decide how to handle water damage and fire.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Water damage"
+   ],
+   [
+    20,
+    "Fire"
+   ]
+  ],
+  "terms": "For each event you cover, you pay the first $50 of its bill. The policy pays the rest. An uncovered event costs you the full bill.",
+  "plans": [
+   {
+    "name": "Water damage cover",
+    "price": 45,
+    "due": [
+     0,
+     50,
+     980
+    ],
+    "paid": [
+     0,
+     330,
+     0
+    ]
+   },
+   {
+    "name": "Fire cover",
+    "price": 110,
+    "due": [
+     0,
+     380,
+     50
+    ],
+    "paid": [
+     0,
+     0,
+     930
+    ]
+   },
+   {
+    "name": "Cover both",
+    "price": 139,
+    "due": [
+     0,
+     50,
+     50
+    ],
+    "paid": [
+     0,
+     330,
+     930
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     380,
+     980
+    ]
+   }
+  ],
+  "wheel": "Water damage costs $380. Fire costs $980. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on fire instead?",
+  "forecast": {
+   "target": 1,
+   "story": "A slow drip from the ceiling is spreading above the new sofa."
+  }
+ },
+ {
+  "id": 18,
+  "title": "Roommate’s room",
+  "setup": "Your roommate is away on placement. You agreed to look after their tablet and clothes while the flat is quiet.",
+  "group": "Tenant and belongings",
+  "art": "tenant",
+  "goal": "Decide how to handle theft and fire.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Theft"
+   ],
+   [
+    20,
+    "Fire"
+   ]
+  ],
+  "terms": "For each event you cover, you pay the first $100 of its bill. The policy pays the rest. An uncovered event costs you the full bill.",
+  "plans": [
+   {
+    "name": "Theft cover",
+    "price": 60,
+    "due": [
+     0,
+     100,
+     1600
+    ],
+    "paid": [
+     0,
+     420,
+     0
+    ]
+   },
+   {
+    "name": "Fire cover",
+    "price": 175,
+    "due": [
+     0,
+     520,
+     100
+    ],
+    "paid": [
+     0,
+     0,
+     1500
+    ]
+   },
+   {
+    "name": "Cover both",
+    "price": 211,
+    "due": [
+     0,
+     100,
+     100
+    ],
+    "paid": [
+     0,
+     420,
+     1500
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     520,
+     1600
+    ]
+   }
+  ],
+  "wheel": "Theft costs $520. Fire costs $1,600. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on fire instead?",
+  "forecast": {
+   "target": 2,
+   "story": "Your roommate’s desk lamp has been flickering beside a stack of papers."
+  }
+ },
+ {
+  "id": 19,
+  "title": "Storage locker",
+  "setup": "Your band keeps instruments in a basement locker. A forced door or smoke from a nearby workshop could ruin the set.",
+  "group": "Tenant and belongings",
+  "art": "tenant",
+  "goal": "Decide how to handle theft and fire.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Theft"
+   ],
+   [
+    20,
+    "Fire"
+   ]
+  ],
+  "terms": "For each event you cover, you pay the first $100 of its bill. The policy pays the rest. An uncovered event costs you the full bill.",
+  "plans": [
+   {
+    "name": "Theft cover",
+    "price": 230,
+    "due": [
+     0,
+     100,
+     1350
+    ],
+    "paid": [
+     0,
+     1800,
+     0
+    ]
+   },
+   {
+    "name": "Fire cover",
+    "price": 150,
+    "due": [
+     0,
+     1900,
+     100
+    ],
+    "paid": [
+     0,
+     0,
+     1250
+    ]
+   },
+   {
+    "name": "Cover both",
+    "price": 342,
+    "due": [
+     0,
+     100,
+     100
+    ],
+    "paid": [
+     0,
+     1800,
+     1250
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     1900,
+     1350
+    ]
+   }
+  ],
+  "wheel": "Theft costs $1,900. Fire costs $1,350. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on fire instead?",
+  "forecast": {
+   "target": 1,
+   "story": "Someone has forced the latch on the neighbouring storage locker."
+  }
+ },
+ {
+  "id": 20,
+  "title": "Game console",
+  "setup": "Your shared lounge has a console and a screen. Visitors often use the space, and the old outlet gets hot during tournaments.",
+  "group": "Tenant and belongings",
+  "art": "tenant",
+  "goal": "Decide how to handle theft and fire.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Theft"
+   ],
+   [
+    20,
+    "Fire"
+   ]
+  ],
+  "terms": "For each event you cover, you pay the first $50 of its bill. The policy pays the rest. An uncovered event costs you the full bill.",
+  "plans": [
+   {
+    "name": "Theft cover",
+    "price": 65,
+    "due": [
+     0,
+     50,
+     880
+    ],
+    "paid": [
+     0,
+     500,
+     0
+    ]
+   },
+   {
+    "name": "Fire cover",
+    "price": 95,
+    "due": [
+     0,
+     550,
+     50
+    ],
+    "paid": [
+     0,
+     0,
+     830
+    ]
+   },
+   {
+    "name": "Cover both",
+    "price": 144,
+    "due": [
+     0,
+     50,
+     50
+    ],
+    "paid": [
+     0,
+     500,
+     830
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     550,
+     880
+    ]
+   }
+  ],
+  "wheel": "Theft costs $550. Fire costs $880. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on fire instead?",
+  "forecast": {
+   "target": 2,
+   "story": "The power strip behind your console smells scorched."
+  }
+ },
+ {
+  "id": 21,
+  "title": "First commute",
+  "setup": "You drive to a new weekend job. Basic required car insurance is already paid. Today you choose extra protection for your own car.",
+  "group": "Auto and transportation",
+  "art": "auto",
+  "goal": "Decide how to handle crash and theft.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Crash"
+   ],
+   [
+    20,
+    "Theft"
+   ]
+  ],
+  "terms": "For each event you cover, you pay the first $100 of its bill. The policy pays the rest. An uncovered event costs you the full bill.",
+  "plans": [
+   {
+    "name": "Crash cover",
+    "price": 265,
+    "due": [
+     0,
+     100,
+     2900
+    ],
+    "paid": [
+     0,
+     2100,
+     0
+    ]
+   },
+   {
+    "name": "Theft cover",
+    "price": 320,
+    "due": [
+     0,
+     2200,
+     100
+    ],
+    "paid": [
+     0,
+     0,
+     2800
+    ]
+   },
+   {
+    "name": "Cover both",
+    "price": 526,
+    "due": [
+     0,
+     100,
+     100
+    ],
+    "paid": [
+     0,
+     2100,
+     2800
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     2200,
+     2900
+    ]
+   }
+  ],
+  "wheel": "Crash costs $2,200. Theft costs $2,900. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on theft instead?",
+  "forecast": {
+   "target": 1,
+   "story": "Freezing rain has left the intersection on your new route slick."
+  }
+ },
+ {
+  "id": 22,
+  "title": "Parking lot shift",
+  "setup": "You park between delivery vans during your evening shift. Your bumper could get hit while parked, and hail is in the forecast.",
+  "group": "Auto and transportation",
+  "art": "auto",
+  "goal": "Decide how to handle crash and hail.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Crash"
+   ],
+   [
+    20,
+    "Hail"
+   ]
+  ],
+  "terms": "For each event you cover, you pay the first $100 of its bill. The policy pays the rest. An uncovered event costs you the full bill.",
+  "plans": [
+   {
+    "name": "Crash cover",
+    "price": 150,
+    "due": [
+     0,
+     100,
+     900
+    ],
+    "paid": [
+     0,
+     1150,
+     0
+    ]
+   },
+   {
+    "name": "Hail cover",
+    "price": 100,
+    "due": [
+     0,
+     1250,
+     100
+    ],
+    "paid": [
+     0,
+     0,
+     800
+    ]
+   },
+   {
+    "name": "Cover both",
+    "price": 225,
+    "due": [
+     0,
+     100,
+     100
+    ],
+    "paid": [
+     0,
+     1150,
+     800
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     1250,
+     900
+    ]
+   }
+  ],
+  "wheel": "Crash costs $1,250. Hail costs $900. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on hail instead?",
+  "forecast": {
+   "target": 2,
+   "story": "A hail warning arrives just as you park outside for your shift."
+  }
+ },
+ {
+  "id": 23,
+  "title": "Outdoor parking",
+  "setup": "Your building has no garage. You drive a winding road to class and leave the car beside a large maple overnight.",
+  "group": "Auto and transportation",
+  "art": "auto",
+  "goal": "Decide how to handle crash and falling branch.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Crash"
+   ],
+   [
+    20,
+    "Falling branch"
+   ]
+  ],
+  "terms": "For each event you cover, you pay the first $100 of its bill. The policy pays the rest. An uncovered event costs you the full bill.",
+  "plans": [
+   {
+    "name": "Crash cover",
+    "price": 215,
+    "due": [
+     0,
+     100,
+     1150
+    ],
+    "paid": [
+     0,
+     1700,
+     0
+    ]
+   },
+   {
+    "name": "Falling branch cover",
+    "price": 125,
+    "due": [
+     0,
+     1800,
+     100
+    ],
+    "paid": [
+     0,
+     0,
+     1050
+    ]
+   },
+   {
+    "name": "Cover both",
+    "price": 306,
+    "due": [
+     0,
+     100,
+     100
+    ],
+    "paid": [
+     0,
+     1700,
+     1050
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     1800,
+     1150
+    ]
+   }
+  ],
+  "wheel": "Crash costs $1,800. Falling branch costs $1,150. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on falling branch instead?",
+  "forecast": {
+   "target": 2,
+   "story": "High winds have loosened a branch above your usual parking spot."
+  }
+ },
+ {
+  "id": 24,
+  "title": "Longer commute",
+  "setup": "Your placement is across town. The car spends more time on busy roads and sits at an unfamiliar lot until late.",
+  "group": "Auto and transportation",
+  "art": "auto",
+  "goal": "Decide how to handle crash and theft.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Crash"
+   ],
+   [
+    20,
+    "Theft"
+   ]
+  ],
+  "terms": "For each event you cover, you pay the first $100 of its bill. The policy pays the rest. An uncovered event costs you the full bill.",
+  "plans": [
+   {
+    "name": "Crash cover",
+    "price": 170,
+    "due": [
+     0,
+     100,
+     2600
+    ],
+    "paid": [
+     0,
+     1300,
+     0
+    ]
+   },
+   {
+    "name": "Theft cover",
+    "price": 285,
+    "due": [
+     0,
+     1400,
+     100
+    ],
+    "paid": [
+     0,
+     0,
+     2500
+    ]
+   },
+   {
+    "name": "Cover both",
+    "price": 409,
+    "due": [
+     0,
+     100,
+     100
+    ],
+    "paid": [
+     0,
+     1300,
+     2500
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     1400,
+     2600
+    ]
+   }
+  ],
+  "wheel": "Crash costs $1,400. Theft costs $2,600. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on theft instead?",
+  "forecast": {
+   "target": 1,
+   "story": "A detour sends your morning commute through a crowded intersection."
+  }
+ },
+ {
+  "id": 25,
+  "title": "Second driver",
+  "setup": "Your sibling is listed on the family policy and drives you to practice. The arena lot is busy when games finish.",
+  "group": "Auto and transportation",
+  "art": "auto",
+  "goal": "Decide how to handle crash and theft.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Crash"
+   ],
+   [
+    20,
+    "Theft"
+   ]
+  ],
+  "terms": "For each event you cover, you pay the first $100 of its bill. The policy pays the rest. An uncovered event costs you the full bill.",
+  "plans": [
+   {
+    "name": "Crash cover",
+    "price": 115,
+    "due": [
+     0,
+     100,
+     2300
+    ],
+    "paid": [
+     0,
+     850,
+     0
+    ]
+   },
+   {
+    "name": "Theft cover",
+    "price": 255,
+    "due": [
+     0,
+     950,
+     100
+    ],
+    "paid": [
+     0,
+     0,
+     2200
+    ]
+   },
+   {
+    "name": "Cover both",
+    "price": 333,
+    "due": [
+     0,
+     100,
+     100
+    ],
+    "paid": [
+     0,
+     850,
+     2200
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     950,
+     2300
+    ]
+   }
+  ],
+  "wheel": "Crash costs $950. Theft costs $2,300. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on theft instead?",
+  "forecast": {
+   "target": 1,
+   "story": "The second driver is taking an unfamiliar route in heavy rain."
+  }
+ },
+ {
+  "id": 26,
+  "title": "Car in the shop",
+  "setup": "You use your car for a paid placement. Repairs after a crash or flood include a few days of replacement transportation.",
+  "group": "Auto and transportation",
+  "art": "auto",
+  "goal": "Decide how to handle crash and flood.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Crash"
+   ],
+   [
+    20,
+    "Flood"
+   ]
+  ],
+  "terms": "For each event you cover, you pay the first $100 of its bill. The policy pays the rest. An uncovered event costs you the full bill.",
+  "plans": [
+   {
+    "name": "Crash cover",
+    "price": 210,
+    "due": [
+     0,
+     100,
+     2100
+    ],
+    "paid": [
+     0,
+     1650,
+     0
+    ]
+   },
+   {
+    "name": "Flood cover",
+    "price": 230,
+    "due": [
+     0,
+     1750,
+     100
+    ],
+    "paid": [
+     0,
+     0,
+     2000
+    ]
+   },
+   {
+    "name": "Cover both",
+    "price": 396,
+    "due": [
+     0,
+     100,
+     100
+    ],
+    "paid": [
+     0,
+     1650,
+     2000
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     1750,
+     2100
+    ]
+   }
+  ],
+  "wheel": "Crash costs $1,750. Flood costs $2,100. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on flood instead?",
+  "forecast": {
+   "target": 2,
+   "story": "Water is rising on the street next to the repair shop."
+  }
+ },
+ {
+  "id": 27,
+  "title": "Winter roadside",
+  "setup": "Your route home crosses a rural road. Sliding into a barrier damages the car, while a breakdown leaves you paying for a tow.",
+  "group": "Auto and transportation",
+  "art": "auto",
+  "goal": "Decide how to handle crash and breakdown.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Crash"
+   ],
+   [
+    20,
+    "Breakdown"
+   ]
+  ],
+  "terms": "For each event you cover, you pay the first $100 of its bill. The policy pays the rest. An uncovered event costs you the full bill.",
+  "plans": [
+   {
+    "name": "Crash cover",
+    "price": 190,
+    "due": [
+     0,
+     100,
+     420
+    ],
+    "paid": [
+     0,
+     1500,
+     0
+    ]
+   },
+   {
+    "name": "Breakdown cover",
+    "price": 45,
+    "due": [
+     0,
+     1600,
+     100
+    ],
+    "paid": [
+     0,
+     0,
+     320
+    ]
+   },
+   {
+    "name": "Cover both",
+    "price": 211,
+    "due": [
+     0,
+     100,
+     100
+    ],
+    "paid": [
+     0,
+     1500,
+     320
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     1600,
+     420
+    ]
+   }
+  ],
+  "wheel": "Crash costs $1,600. Breakdown costs $420. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on breakdown instead?",
+  "forecast": {
+   "target": 2,
+   "story": "Your battery struggled to start twice during this week’s cold snap."
+  }
+ },
+ {
+  "id": 28,
+  "title": "Roadwork",
+  "setup": "Your commute passes construction trucks. A collision could damage the hood, or a stone could crack the windshield.",
+  "group": "Auto and transportation",
+  "art": "auto",
+  "goal": "Decide how to handle crash and broken glass.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Crash"
+   ],
+   [
+    20,
+    "Broken glass"
+   ]
+  ],
+  "terms": "For each event you cover, you pay the first $100 of its bill. The policy pays the rest. An uncovered event costs you the full bill.",
+  "plans": [
+   {
+    "name": "Crash cover",
+    "price": 185,
+    "due": [
+     0,
+     100,
+     540
+    ],
+    "paid": [
+     0,
+     1450,
+     0
+    ]
+   },
+   {
+    "name": "Broken glass cover",
+    "price": 60,
+    "due": [
+     0,
+     1550,
+     100
+    ],
+    "paid": [
+     0,
+     0,
+     440
+    ]
+   },
+   {
+    "name": "Cover both",
+    "price": 220,
+    "due": [
+     0,
+     100,
+     100
+    ],
+    "paid": [
+     0,
+     1450,
+     440
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     1550,
+     540
+    ]
+   }
+  ],
+  "wheel": "Crash costs $1,550. Broken glass costs $540. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on broken glass instead?",
+  "forecast": {
+   "target": 2,
+   "story": "Loose gravel is bouncing off windshields beside the road crew."
+  }
+ },
+ {
+  "id": 29,
+  "title": "Evening delivery",
+  "setup": "Tonight’s approved delivery shift brings in extra pay. The route includes tight turns and an unattended pickup zone.",
+  "group": "Auto and transportation",
+  "art": "auto",
+  "goal": "Decide how to handle crash and theft.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Crash"
+   ],
+   [
+    20,
+    "Theft"
+   ]
+  ],
+  "terms": "For each event you cover, you pay the first $100 of its bill. The policy pays the rest. An uncovered event costs you the full bill. The extra shift pays $160 on a clear day, $60 on the first loss, and $0 on the second.",
+  "plans": [
+   {
+    "name": "Crash cover",
+    "price": 160,
+    "due": [
+     0,
+     100,
+     2050
+    ],
+    "paid": [
+     0,
+     1250,
+     0
+    ]
+   },
+   {
+    "name": "Theft cover",
+    "price": 225,
+    "due": [
+     0,
+     1350,
+     100
+    ],
+    "paid": [
+     0,
+     0,
+     1950
+    ]
+   },
+   {
+    "name": "Cover both",
+    "price": 346,
+    "due": [
+     0,
+     100,
+     100
+    ],
+    "paid": [
+     0,
+     1250,
+     1950
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     1350,
+     2050
+    ]
+   },
+   {
+    "name": "Take the extra shift",
+    "price": 0,
+    "due": [
+     0,
+     1350,
+     2050
+    ],
+    "income": [
+     160,
+     60,
+     0
+    ]
+   }
+  ],
+  "wheel": "Crash costs $1,350. Theft costs $2,050. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on theft instead?",
+  "forecast": {
+   "target": 1,
+   "story": "Tonight’s deliveries take you through a busy arena exit after the game."
+  }
+ },
+ {
+  "id": 30,
+  "title": "Moving van",
+  "setup": "You rent a van to move into residence. Under the rental agreement you pay for damage to the van during the move.",
+  "group": "Auto and transportation",
+  "art": "auto",
+  "goal": "Decide how to handle crash and broken glass.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Crash"
+   ],
+   [
+    20,
+    "Broken glass"
+   ]
+  ],
+  "terms": "For each event you cover, you pay the first $100 of its bill. The policy pays the rest. An uncovered event costs you the full bill.",
+  "plans": [
+   {
+    "name": "Crash cover",
+    "price": 205,
+    "due": [
+     0,
+     100,
+     580
+    ],
+    "paid": [
+     0,
+     1600,
+     0
+    ]
+   },
+   {
+    "name": "Broken glass cover",
+    "price": 65,
+    "due": [
+     0,
+     1700,
+     100
+    ],
+    "paid": [
+     0,
+     0,
+     480
+    ]
+   },
+   {
+    "name": "Cover both",
+    "price": 243,
+    "due": [
+     0,
+     100,
+     100
+    ],
+    "paid": [
+     0,
+     1600,
+     480
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     1700,
+     580
+    ]
+   }
+  ],
+  "wheel": "Crash costs $1,700. Broken glass costs $580. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on broken glass instead?",
+  "forecast": {
+   "target": 2,
+   "story": "A gravel truck has pulled in ahead of the moving van."
+  }
+ },
+ {
+  "id": 31,
+  "title": "Dental visit",
+  "setup": "Your first term is busy. If your dentist finds a cavity you need a filling. A cracked tooth would need a bigger repair.",
+  "group": "Health and dental benefits",
+  "art": "health-dental",
+  "goal": "Decide how to handle filling and tooth repair.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Filling"
+   ],
+   [
+    20,
+    "Tooth repair"
+   ]
+  ],
+  "terms": "For each event you cover, you pay the first $50 of its bill. The policy pays the rest. An uncovered event costs you the full bill.",
+  "plans": [
+   {
+    "name": "Filling cover",
+    "price": 30,
+    "due": [
+     0,
+     50,
+     820
+    ],
+    "paid": [
+     0,
+     190,
+     0
+    ]
+   },
+   {
+    "name": "Tooth repair cover",
+    "price": 90,
+    "due": [
+     0,
+     240,
+     50
+    ],
+    "paid": [
+     0,
+     0,
+     770
+    ]
+   },
+   {
+    "name": "Cover both",
+    "price": 108,
+    "due": [
+     0,
+     50,
+     50
+    ],
+    "paid": [
+     0,
+     190,
+     770
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     240,
+     820
+    ]
+   }
+  ],
+  "wheel": "Filling costs $240. Tooth repair costs $820. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on tooth repair instead?",
+  "forecast": {
+   "target": 1,
+   "story": "At your last checkup the dentist marked one soft spot to look at again."
+  }
+ },
+ {
+  "id": 32,
+  "title": "Hockey practice",
+  "setup": "You play twice a week. A loose filling can hurt while eating and a puck could chip a tooth during practice.",
+  "group": "Health and dental benefits",
+  "art": "health-dental",
+  "goal": "Decide how to handle filling and chipped tooth.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Filling"
+   ],
+   [
+    20,
+    "Chipped tooth"
+   ]
+  ],
+  "terms": "For each event you cover, you pay the first $50 of its bill. The policy pays the rest. An uncovered event costs you the full bill.",
+  "plans": [
+   {
+    "name": "Filling cover",
+    "price": 25,
+    "due": [
+     0,
+     50,
+     690
+    ],
+    "paid": [
+     0,
+     160,
+     0
+    ]
+   },
+   {
+    "name": "Chipped tooth cover",
+    "price": 75,
+    "due": [
+     0,
+     210,
+     50
+    ],
+    "paid": [
+     0,
+     0,
+     640
+    ]
+   },
+   {
+    "name": "Cover both",
+    "price": 90,
+    "due": [
+     0,
+     50,
+     50
+    ],
+    "paid": [
+     0,
+     160,
+     640
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     210,
+     690
+    ]
+   }
+  ],
+  "wheel": "Filling costs $210. Chipped tooth costs $690. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on chipped tooth instead?",
+  "forecast": {
+   "target": 2,
+   "story": "Your mouthguard split just before contact practice."
+  }
+ },
+ {
+  "id": 33,
+  "title": "Medication refill",
+  "setup": "You have a prescription that might need refilling during exams. Your clinic also offers an optional therapy visit if your wrist flares up.",
+  "group": "Health and dental benefits",
+  "art": "health-dental",
+  "goal": "Decide how to handle prescription and therapy.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Prescription"
+   ],
+   [
+    20,
+    "Therapy"
+   ]
+  ],
+  "terms": "For each event you cover, you pay the first $50 of its bill. The policy pays the rest. An uncovered event costs you the full bill.",
+  "plans": [
+   {
+    "name": "Prescription cover",
+    "price": 20,
+    "due": [
+     0,
+     50,
+     420
+    ],
+    "paid": [
+     0,
+     130,
+     0
+    ]
+   },
+   {
+    "name": "Therapy cover",
+    "price": 45,
+    "due": [
+     0,
+     180,
+     50
+    ],
+    "paid": [
+     0,
+     0,
+     370
+    ]
+   },
+   {
+    "name": "Cover both",
+    "price": 58,
+    "due": [
+     0,
+     50,
+     50
+    ],
+    "paid": [
+     0,
+     130,
+     370
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     180,
+     420
+    ]
+   }
+  ],
+  "wheel": "Prescription costs $180. Therapy costs $420. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on therapy instead?",
+  "forecast": {
+   "target": 1,
+   "story": "Your usual prescription is due for renewal during this placement."
+  }
+ },
+ {
+  "id": 34,
+  "title": "Glasses for class",
+  "setup": "You need clear distance vision to read the board. Your prescription might change, or your old frames might snap in your backpack.",
+  "group": "Health and dental benefits",
+  "art": "health-dental",
+  "goal": "Decide how to handle new lenses and new frames.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "New lenses"
+   ],
+   [
+    20,
+    "New frames"
+   ]
+  ],
+  "terms": "For each event you cover, you pay the first $50 of its bill. The policy pays the rest. An uncovered event costs you the full bill.",
+  "plans": [
+   {
+    "name": "New lenses cover",
+    "price": 35,
+    "due": [
+     0,
+     50,
+     210
+    ],
+    "paid": [
+     0,
+     240,
+     0
+    ]
+   },
+   {
+    "name": "New frames cover",
+    "price": 25,
+    "due": [
+     0,
+     290,
+     50
+    ],
+    "paid": [
+     0,
+     0,
+     160
+    ]
+   },
+   {
+    "name": "Cover both",
+    "price": 54,
+    "due": [
+     0,
+     50,
+     50
+    ],
+    "paid": [
+     0,
+     240,
+     160
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     290,
+     210
+    ]
+   }
+  ],
+  "wheel": "New lenses costs $290. New frames costs $210. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on new frames instead?",
+  "forecast": {
+   "target": 2,
+   "story": "One hinge on your glasses wobbles each time you open them."
+  }
+ },
+ {
+  "id": 35,
+  "title": "Dental emergency",
+  "setup": "You have a routine visit booked next month. A sore tooth could need a filling or an urgent crown before then.",
+  "group": "Health and dental benefits",
+  "art": "health-dental",
+  "goal": "Decide how to handle filling and crown.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Filling"
+   ],
+   [
+    20,
+    "Crown"
+   ]
+  ],
+  "terms": "For each event you cover, you pay the first $50 of its bill. The policy pays the rest. An uncovered event costs you the full bill.",
+  "plans": [
+   {
+    "name": "Filling cover",
+    "price": 30,
+    "due": [
+     0,
+     50,
+     1150
+    ],
+    "paid": [
+     0,
+     220,
+     0
+    ]
+   },
+   {
+    "name": "Crown cover",
+    "price": 125,
+    "due": [
+     0,
+     270,
+     50
+    ],
+    "paid": [
+     0,
+     0,
+     1100
+    ]
+   },
+   {
+    "name": "Cover both",
+    "price": 139,
+    "due": [
+     0,
+     50,
+     50
+    ],
+    "paid": [
+     0,
+     220,
+     1100
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     270,
+     1150
+    ]
+   }
+  ],
+  "wheel": "Filling costs $270. Crown costs $1,150. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on crown instead?",
+  "forecast": {
+   "target": 2,
+   "story": "Your dentist notices a crack spreading across an old repair."
+  }
+ },
+ {
+  "id": 36,
+  "title": "Practice injury",
+  "setup": "Your shoulder has bothered you since volleyball tryouts. Your fictional benefits can help with prescribed medicine or physiotherapy.",
+  "group": "Health and dental benefits",
+  "art": "health-dental",
+  "goal": "Decide how to handle medicine and physio visits.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Medicine"
+   ],
+   [
+    20,
+    "Physio visits"
+   ]
+  ],
+  "terms": "For each event you cover, you pay the first $50 of its bill. The policy pays the rest. An uncovered event costs you the full bill.",
+  "plans": [
+   {
+    "name": "Medicine cover",
+    "price": 20,
+    "due": [
+     0,
+     50,
+     560
+    ],
+    "paid": [
+     0,
+     110,
+     0
+    ]
+   },
+   {
+    "name": "Physio visits cover",
+    "price": 60,
+    "due": [
+     0,
+     160,
+     50
+    ],
+    "paid": [
+     0,
+     0,
+     510
+    ]
+   },
+   {
+    "name": "Cover both",
+    "price": 72,
+    "due": [
+     0,
+     50,
+     50
+    ],
+    "paid": [
+     0,
+     110,
+     510
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     160,
+     560
+    ]
+   }
+  ],
+  "wheel": "Medicine costs $160. Physio visits costs $560. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on physio visits instead?",
+  "forecast": {
+   "target": 2,
+   "story": "Your ankle still feels stiff after practice and the therapist wants a follow-up."
+  }
+ },
+ {
+  "id": 37,
+  "title": "New school term",
+  "setup": "You joined a fictional student benefits plan. Choose coverage for a dental repair or the medication you might need this term.",
+  "group": "Health and dental benefits",
+  "art": "health-dental",
+  "goal": "Decide how to handle dental repair and prescription.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Dental repair"
+   ],
+   [
+    20,
+    "Prescription"
+   ]
+  ],
+  "terms": "For each event you cover, you pay the first $50 of its bill. The policy pays the rest. An uncovered event costs you the full bill.",
+  "plans": [
+   {
+    "name": "Dental repair cover",
+    "price": 75,
+    "due": [
+     0,
+     50,
+     220
+    ],
+    "paid": [
+     0,
+     590,
+     0
+    ]
+   },
+   {
+    "name": "Prescription cover",
+    "price": 25,
+    "due": [
+     0,
+     640,
+     50
+    ],
+    "paid": [
+     0,
+     0,
+     170
+    ]
+   },
+   {
+    "name": "Cover both",
+    "price": 90,
+    "due": [
+     0,
+     50,
+     50
+    ],
+    "paid": [
+     0,
+     590,
+     170
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     640,
+     220
+    ]
+   }
+  ],
+  "wheel": "Dental repair costs $640. Prescription costs $220. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on prescription instead?",
+  "forecast": {
+   "target": 1,
+   "story": "The edge of an old filling catches when you bite down."
+  }
+ },
+ {
+  "id": 38,
+  "title": "Recovery visits",
+  "setup": "You are returning to dance after a minor injury. You may need a brace for practice or extra physio appointments.",
+  "group": "Health and dental benefits",
+  "art": "health-dental",
+  "goal": "Decide how to handle brace and physio visits.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Brace"
+   ],
+   [
+    20,
+    "Physio visits"
+   ]
+  ],
+  "terms": "For each event you cover, you pay the first $50 of its bill. The policy pays the rest. An uncovered event costs you the full bill.",
+  "plans": [
+   {
+    "name": "Brace cover",
+    "price": 25,
+    "due": [
+     0,
+     50,
+     510
+    ],
+    "paid": [
+     0,
+     145,
+     0
+    ]
+   },
+   {
+    "name": "Physio visits cover",
+    "price": 55,
+    "due": [
+     0,
+     195,
+     50
+    ],
+    "paid": [
+     0,
+     0,
+     460
+    ]
+   },
+   {
+    "name": "Cover both",
+    "price": 72,
+    "due": [
+     0,
+     50,
+     50
+    ],
+    "paid": [
+     0,
+     145,
+     460
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     195,
+     510
+    ]
+   }
+  ],
+  "wheel": "Brace costs $195. Physio visits costs $510. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on physio visits instead?",
+  "forecast": {
+   "target": 2,
+   "story": "The therapist wants to check your progress over several visits."
+  }
+ },
+ {
+  "id": 39,
+  "title": "Dental estimates",
+  "setup": "The clinic has checked your tooth and given two possible treatment estimates. You will find out which one applies at your next visit.",
+  "group": "Health and dental benefits",
+  "art": "health-dental",
+  "goal": "Decide how to handle small filling and root canal.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Small filling"
+   ],
+   [
+    20,
+    "Root canal"
+   ]
+  ],
+  "terms": "For each event you cover, you pay the first $50 of its bill. The policy pays the rest. An uncovered event costs you the full bill.",
+  "plans": [
+   {
+    "name": "Small filling cover",
+    "price": 25,
+    "due": [
+     0,
+     50,
+     980
+    ],
+    "paid": [
+     0,
+     150,
+     0
+    ]
+   },
+   {
+    "name": "Root canal cover",
+    "price": 110,
+    "due": [
+     0,
+     200,
+     50
+    ],
+    "paid": [
+     0,
+     0,
+     930
+    ]
+   },
+   {
+    "name": "Cover both",
+    "price": 121,
+    "due": [
+     0,
+     50,
+     50
+    ],
+    "paid": [
+     0,
+     150,
+     930
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     200,
+     980
+    ]
+   }
+  ],
+  "wheel": "Small filling costs $200. Root canal costs $980. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on root canal instead?",
+  "forecast": {
+   "target": 2,
+   "story": "The dentist spots a deep crack and orders a closer look before quoting the work."
+  }
+ },
+ {
+  "id": 40,
+  "title": "Health on placement",
+  "setup": "You start a placement away from home. The fictional benefits office offers help with new glasses or a medicine refill.",
+  "group": "Health and dental benefits",
+  "art": "health-dental",
+  "goal": "Decide how to handle glasses and prescription.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Glasses"
+   ],
+   [
+    20,
+    "Prescription"
+   ]
+  ],
+  "terms": "For each event you cover, you pay the first $50 of its bill. The policy pays the rest. An uncovered event costs you the full bill.",
+  "plans": [
+   {
+    "name": "Glasses cover",
+    "price": 45,
+    "due": [
+     0,
+     50,
+     190
+    ],
+    "paid": [
+     0,
+     320,
+     0
+    ]
+   },
+   {
+    "name": "Prescription cover",
+    "price": 20,
+    "due": [
+     0,
+     370,
+     50
+    ],
+    "paid": [
+     0,
+     0,
+     140
+    ]
+   },
+   {
+    "name": "Cover both",
+    "price": 58,
+    "due": [
+     0,
+     50,
+     50
+    ],
+    "paid": [
+     0,
+     320,
+     140
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     370,
+     190
+    ]
+   }
+  ],
+  "wheel": "Glasses costs $370. Prescription costs $190. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on prescription instead?",
+  "forecast": {
+   "target": 1,
+   "story": "Small scratches on your lenses make the placement’s equipment labels hard to read."
+  }
+ },
+ {
+  "id": 41,
+  "title": "Sibling support",
+  "setup": "You help pay for your younger sibling’s food. Your family has some savings but would need help replacing your contribution if you died.",
+  "group": "Life insurance and household support",
+  "art": "life",
+  "goal": "Protect the household’s support money.",
+  "odds": [
+   [
+    50,
+    "Income continues"
+   ],
+   [
+    30,
+    "Short support gap"
+   ],
+   [
+    20,
+    "Long support gap"
+   ]
+  ],
+  "terms": "The clear slice means the earner lives. On either other slice, this fictional life benefit helps the family pay the support gap.",
+  "plans": [
+   {
+    "name": "Basic family cover",
+    "price": 80,
+    "due": [
+     0,
+     200,
+     2100
+    ],
+    "paid": [
+     0,
+     900,
+     900
+    ]
+   },
+   {
+    "name": "Extra family cover",
+    "price": 190,
+    "due": [
+     0,
+     0,
+     800
+    ],
+    "paid": [
+     0,
+     1100,
+     2200
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     1100,
+     3000
+    ]
+   }
+  ],
+  "wheel": "Short support gap costs $1,100. Long support gap costs $3,000. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on long support gap instead?",
+  "forecast": {
+   "target": 2,
+   "story": "Your sibling’s usual grocery helper is moving away, so replacing your support would take longer."
+  }
+ },
+ {
+  "id": 42,
+  "title": "Co-signed loan",
+  "setup": "A relative co-signed your school loan. If you died before it was paid off, this fictional agreement leaves them responsible for the balance.",
+  "group": "Life insurance and household support",
+  "art": "life",
+  "goal": "Protect the household’s support money.",
+  "odds": [
+   [
+    50,
+    "Income continues"
+   ],
+   [
+    30,
+    "Small balance"
+   ],
+   [
+    20,
+    "Large balance"
+   ]
+  ],
+  "terms": "The clear slice means the earner lives. On either other slice, this fictional life benefit helps the family pay the support gap.",
+  "plans": [
+   {
+    "name": "Basic family cover",
+    "price": 80,
+    "due": [
+     0,
+     0,
+     1500
+    ],
+    "paid": [
+     0,
+     900,
+     900
+    ]
+   },
+   {
+    "name": "Extra family cover",
+    "price": 190,
+    "due": [
+     0,
+     0,
+     200
+    ],
+    "paid": [
+     0,
+     900,
+     2200
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     900,
+     2400
+    ]
+   }
+  ],
+  "wheel": "Small balance costs $900. Large balance costs $2,400. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on large balance instead?",
+  "forecast": {
+   "target": 2,
+   "story": "The next tuition payment will use most of the family’s loan reserve."
+  }
+ },
+ {
+  "id": 43,
+  "title": "Childcare costs",
+  "setup": "A parent provides unpaid childcare every afternoon. If that parent died, the household would need to hire someone for those hours.",
+  "group": "Life insurance and household support",
+  "art": "life",
+  "goal": "Protect the household’s support money.",
+  "odds": [
+   [
+    50,
+    "Income continues"
+   ],
+   [
+    30,
+    "Short care gap"
+   ],
+   [
+    20,
+    "Long care gap"
+   ]
+  ],
+  "terms": "The clear slice means the earner lives. On either other slice, this fictional life benefit helps the family pay the support gap.",
+  "plans": [
+   {
+    "name": "Basic family cover",
+    "price": 80,
+    "due": [
+     0,
+     300,
+     2300
+    ],
+    "paid": [
+     0,
+     900,
+     900
+    ]
+   },
+   {
+    "name": "Extra family cover",
+    "price": 190,
+    "due": [
+     0,
+     0,
+     1000
+    ],
+    "paid": [
+     0,
+     1200,
+     2200
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     1200,
+     3200
+    ]
+   }
+  ],
+  "wheel": "Short care gap costs $1,200. Long care gap costs $3,200. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on long care gap instead?",
+  "forecast": {
+   "target": 2,
+   "story": "The local after-school program has a waiting list until next term."
+  }
+ },
+ {
+  "id": 44,
+  "title": "Changing jobs",
+  "setup": "Your family depends on a worker changing employers. If that worker died, the amount of support needed would depend on the timing.",
+  "group": "Life insurance and household support",
+  "art": "life",
+  "goal": "Protect the household’s support money.",
+  "odds": [
+   [
+    50,
+    "Income continues"
+   ],
+   [
+    30,
+    "Between jobs"
+   ],
+   [
+    20,
+    "After the move"
+   ]
+  ],
+  "terms": "The clear slice means the earner lives. On either other slice, this fictional life benefit helps the family pay the support gap.",
+  "plans": [
+   {
+    "name": "Basic family cover",
+    "price": 80,
+    "due": [
+     0,
+     600,
+     1700
+    ],
+    "paid": [
+     0,
+     900,
+     900
+    ]
+   },
+   {
+    "name": "Extra family cover",
+    "price": 190,
+    "due": [
+     0,
+     0,
+     400
+    ],
+    "paid": [
+     0,
+     1500,
+     2200
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     1500,
+     2600
+    ]
+   }
+  ],
+  "wheel": "Between jobs costs $1,500. After the move costs $2,600. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on after the move instead?",
+  "forecast": {
+   "target": 2,
+   "story": "The move takes the household farther from relatives who usually help with bills."
+  }
+ },
+ {
+  "id": 45,
+  "title": "Rent support",
+  "setup": "Two adults split rent. If one died, the other would need time to find a smaller place. Savings cover only the first month.",
+  "group": "Life insurance and household support",
+  "art": "life",
+  "goal": "Protect the household’s support money.",
+  "odds": [
+   [
+    50,
+    "Income continues"
+   ],
+   [
+    30,
+    "Quick move"
+   ],
+   [
+    20,
+    "Long search"
+   ]
+  ],
+  "terms": "The clear slice means the earner lives. On either other slice, this fictional life benefit helps the family pay the support gap.",
+  "plans": [
+   {
+    "name": "Basic family cover",
+    "price": 80,
+    "due": [
+     0,
+     100,
+     1900
+    ],
+    "paid": [
+     0,
+     900,
+     900
+    ]
+   },
+   {
+    "name": "Extra family cover",
+    "price": 190,
+    "due": [
+     0,
+     0,
+     600
+    ],
+    "paid": [
+     0,
+     1000,
+     2200
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     1000,
+     2800
+    ]
+   }
+  ],
+  "wheel": "Quick move costs $1,000. Long search costs $2,800. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on long search instead?",
+  "forecast": {
+   "target": 2,
+   "story": "The nearest smaller apartments all have long waiting lists."
+  }
+ },
+ {
+  "id": 46,
+  "title": "Final term",
+  "setup": "Your household’s current term life cover is ending. You can buy a new fictional benefit for the next period of family expenses.",
+  "group": "Life insurance and household support",
+  "art": "life",
+  "goal": "Protect the household’s support money.",
+  "odds": [
+   [
+    50,
+    "Income continues"
+   ],
+   [
+    30,
+    "Shortfall"
+   ],
+   [
+    20,
+    "Larger shortfall"
+   ]
+  ],
+  "terms": "The clear slice means the earner lives. On either other slice, this fictional life benefit helps the family pay the support gap.",
+  "plans": [
+   {
+    "name": "Basic family cover",
+    "price": 80,
+    "due": [
+     0,
+     400,
+     2000
+    ],
+    "paid": [
+     0,
+     900,
+     900
+    ]
+   },
+   {
+    "name": "Extra family cover",
+    "price": 190,
+    "due": [
+     0,
+     0,
+     700
+    ],
+    "paid": [
+     0,
+     1300,
+     2200
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     1300,
+     2900
+    ]
+   }
+  ],
+  "wheel": "Shortfall costs $1,300. Larger shortfall costs $2,900. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on larger shortfall instead?",
+  "forecast": {
+   "target": 2,
+   "story": "The family’s second earner will be in school for another term."
+  }
+ },
+ {
+  "id": 47,
+  "title": "Unpaid care",
+  "setup": "A grandparent provides daily care at home. If they died, the family would have to pay for outside help while arranging new care.",
+  "group": "Life insurance and household support",
+  "art": "life",
+  "goal": "Protect the household’s support money.",
+  "odds": [
+   [
+    50,
+    "Income continues"
+   ],
+   [
+    30,
+    "Short care need"
+   ],
+   [
+    20,
+    "Extended care"
+   ]
+  ],
+  "terms": "The clear slice means the earner lives. On either other slice, this fictional life benefit helps the family pay the support gap.",
+  "plans": [
+   {
+    "name": "Basic family cover",
+    "price": 80,
+    "due": [
+     0,
+     50,
+     1550
+    ],
+    "paid": [
+     0,
+     900,
+     900
+    ]
+   },
+   {
+    "name": "Extra family cover",
+    "price": 190,
+    "due": [
+     0,
+     0,
+     250
+    ],
+    "paid": [
+     0,
+     950,
+     2200
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     950,
+     2450
+    ]
+   }
+  ],
+  "wheel": "Short care need costs $950. Extended care costs $2,450. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on extended care instead?",
+  "forecast": {
+   "target": 2,
+   "story": "The only care provider with space offers a long booking block."
+  }
+ },
+ {
+  "id": 48,
+  "title": "Named dependent",
+  "setup": "A dependent relies on monthly support. In this case a new life policy pays directly toward their expenses after a covered death.",
+  "group": "Life insurance and household support",
+  "art": "life",
+  "goal": "Protect the household’s support money.",
+  "odds": [
+   [
+    50,
+    "Income continues"
+   ],
+   [
+    30,
+    "Small need"
+   ],
+   [
+    20,
+    "Large need"
+   ]
+  ],
+  "terms": "The clear slice means the earner lives. On either other slice, this fictional life benefit helps the family pay the support gap.",
+  "plans": [
+   {
+    "name": "Basic family cover",
+    "price": 80,
+    "due": [
+     0,
+     150,
+     1800
+    ],
+    "paid": [
+     0,
+     900,
+     900
+    ]
+   },
+   {
+    "name": "Extra family cover",
+    "price": 190,
+    "due": [
+     0,
+     0,
+     500
+    ],
+    "paid": [
+     0,
+     1050,
+     2200
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     1050,
+     2700
+    ]
+   }
+  ],
+  "wheel": "Small need costs $1,050. Large need costs $2,700. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on large need instead?",
+  "forecast": {
+   "target": 2,
+   "story": "Your dependent has an extra term of school before their first paid placement."
+  }
+ },
+ {
+  "id": 49,
+  "title": "Housing bills",
+  "setup": "Your household shares mortgage payments. If an earner died, the family could face a few months of bills before adjusting.",
+  "group": "Life insurance and household support",
+  "art": "life",
+  "goal": "Protect the household’s support money.",
+  "odds": [
+   [
+    50,
+    "Income continues"
+   ],
+   [
+    30,
+    "Two months"
+   ],
+   [
+    20,
+    "Long transition"
+   ]
+  ],
+  "terms": "The clear slice means the earner lives. On either other slice, this fictional life benefit helps the family pay the support gap.",
+  "plans": [
+   {
+    "name": "Basic family cover",
+    "price": 80,
+    "due": [
+     0,
+     700,
+     2500
+    ],
+    "paid": [
+     0,
+     900,
+     900
+    ]
+   },
+   {
+    "name": "Extra family cover",
+    "price": 190,
+    "due": [
+     0,
+     0,
+     1200
+    ],
+    "paid": [
+     0,
+     1600,
+     2200
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     1600,
+     3400
+    ]
+   }
+  ],
+  "wheel": "Two months costs $1,600. Long transition costs $3,400. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on long transition instead?",
+  "forecast": {
+   "target": 2,
+   "story": "Local homes are taking longer to sell, stretching the possible transition."
+  }
+ },
+ {
+  "id": 50,
+  "title": "Family budget",
+  "setup": "A household has already used part of its reserve. If its main earner died, food and housing expenses would continue.",
+  "group": "Life insurance and household support",
+  "art": "life",
+  "goal": "Protect the household’s support money.",
+  "odds": [
+   [
+    50,
+    "Income continues"
+   ],
+   [
+    30,
+    "Basic support"
+   ],
+   [
+    20,
+    "Extended support"
+   ]
+  ],
+  "terms": "The clear slice means the earner lives. On either other slice, this fictional life benefit helps the family pay the support gap.",
+  "plans": [
+   {
+    "name": "Basic family cover",
+    "price": 80,
+    "due": [
+     0,
+     350,
+     2200
+    ],
+    "paid": [
+     0,
+     900,
+     900
+    ]
+   },
+   {
+    "name": "Extra family cover",
+    "price": 190,
+    "due": [
+     0,
+     0,
+     900
+    ],
+    "paid": [
+     0,
+     1250,
+     2200
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     1250,
+     3100
+    ]
+   }
+  ],
+  "wheel": "Basic support costs $1,250. Extended support costs $3,100. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on extended support instead?",
+  "forecast": {
+   "target": 2,
+   "story": "An overdue utility bill has used up another month of the family reserve."
+  }
+ },
+ {
+  "id": 51,
+  "title": "Rent redirect",
+  "setup": "Rent is due tonight. You already set the rent money aside. A message lists a new recipient, but your lease has the original office number.",
+  "group": "Scams and payment verification",
+  "art": "scam-check",
+  "goal": "Decide how to handle fake request and office busy.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Fake request"
+   ],
+   [
+    20,
+    "Office busy"
+   ]
+  ],
+  "terms": "Compare the request with a trusted record. An early check avoids the first loss. The second cost can still happen. Checking uses your spare time. Proceeding leaves time for a $35 paid task.",
+  "evidence": "Rent is due today. Please transfer $950 to the new account in this message.",
+  "plans": [
+   {
+    "name": "Call the lease number",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     20
+    ]
+   },
+   {
+    "name": "Proceed without checking",
+    "price": 0,
+    "due": [
+     0,
+     950,
+     20
+    ],
+    "income": [
+     35,
+     35,
+     35
+    ]
+   }
+  ],
+  "wheel": "Fake request costs $950. Office busy costs $20. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on office busy instead?",
+  "forecast": {
+   "target": 1,
+   "story": "Two neighbours received the same sudden rent change from different senders."
+  }
+ },
+ {
+  "id": 52,
+  "title": "Festival ticket",
+  "setup": "A seller offers a wristband for a sold-out show. The venue has its own ticket exchange and a help desk to check transfers.",
+  "group": "Scams and payment verification",
+  "art": "scam-check",
+  "goal": "Decide how to handle duplicate ticket and late booking fee.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Duplicate ticket"
+   ],
+   [
+    20,
+    "Late booking fee"
+   ]
+  ],
+  "terms": "Compare the request with a trusted record. An early check avoids the first loss. The second cost can still happen. Checking uses your spare time. Proceeding leaves time for a $35 paid task.",
+  "evidence": "I can sell you my wristband for $70. Transfer first and I’ll send it over.",
+  "plans": [
+   {
+    "name": "Use the venue exchange",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     15
+    ]
+   },
+   {
+    "name": "Proceed without checking",
+    "price": 0,
+    "due": [
+     0,
+     85,
+     15
+    ],
+    "income": [
+     35,
+     35,
+     35
+    ]
+   }
+  ],
+  "wheel": "Duplicate ticket costs $85. Late booking fee costs $15. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on late booking fee instead?",
+  "forecast": {
+   "target": 1,
+   "story": "A friend has spotted the same ticket number in another seller’s photo."
+  }
+ },
+ {
+  "id": 53,
+  "title": "Missed parcel",
+  "setup": "You ordered shoes yesterday. A text asks for a delivery fee. Your receipt shows where to check the real tracking record.",
+  "group": "Scams and payment verification",
+  "art": "scam-check",
+  "goal": "Decide how to handle fake fee and pickup delay.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Fake fee"
+   ],
+   [
+    20,
+    "Pickup delay"
+   ]
+  ],
+  "terms": "Compare the request with a trusted record. An early check avoids the first loss. The second cost can still happen. Checking uses your spare time. Proceeding leaves time for a $35 paid task.",
+  "evidence": "Your parcel is waiting. A $2 fee is required to release it.",
+  "plans": [
+   {
+    "name": "Check order tracking",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     18
+    ]
+   },
+   {
+    "name": "Proceed without checking",
+    "price": 0,
+    "due": [
+     0,
+     125,
+     18
+    ],
+    "income": [
+     35,
+     35,
+     35
+    ]
+   }
+  ],
+  "wheel": "Fake fee costs $125. Pickup delay costs $18. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on pickup delay instead?",
+  "forecast": {
+   "target": 2,
+   "story": "The pickup depot shut one counter on its busiest delivery day."
+  }
+ },
+ {
+  "id": 54,
+  "title": "Rental deposit",
+  "setup": "A listing looks perfect for school. Someone asks for a deposit before showing you the unit. The building office has a public contact number.",
+  "group": "Scams and payment verification",
+  "art": "scam-check",
+  "goal": "Decide how to handle copied listing and viewing delay.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Copied listing"
+   ],
+   [
+    20,
+    "Viewing delay"
+   ]
+  ],
+  "terms": "Compare the request with a trusted record. An early check avoids the first loss. The second cost can still happen. Checking uses your spare time. Proceeding leaves time for a $35 paid task.",
+  "evidence": "Send a $400 deposit now to reserve your viewing.",
+  "plans": [
+   {
+    "name": "Call the building office",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     30
+    ]
+   },
+   {
+    "name": "Proceed without checking",
+    "price": 0,
+    "due": [
+     0,
+     450,
+     30
+    ],
+    "income": [
+     35,
+     35,
+     35
+    ]
+   }
+  ],
+  "wheel": "Copied listing costs $450. Viewing delay costs $30. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on viewing delay instead?",
+  "forecast": {
+   "target": 1,
+   "story": "A neighbour recognizes the rental photos from an older listing across town."
+  }
+ },
+ {
+  "id": 55,
+  "title": "Used phone",
+  "setup": "A seller wants a transfer before you try the phone. You can arrange to inspect it in person through the market desk.",
+  "group": "Scams and payment verification",
+  "art": "scam-check",
+  "goal": "Decide how to handle fake sale and inspection trip.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Fake sale"
+   ],
+   [
+    20,
+    "Inspection trip"
+   ]
+  ],
+  "terms": "Compare the request with a trusted record. An early check avoids the first loss. The second cost can still happen. Checking uses your spare time. Proceeding leaves time for a $35 paid task.",
+  "evidence": "Price goes up in five minutes. Send $180 to secure the phone.",
+  "plans": [
+   {
+    "name": "Inspect the phone",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     18
+    ]
+   },
+   {
+    "name": "Proceed without checking",
+    "price": 0,
+    "due": [
+     0,
+     210,
+     18
+    ],
+    "income": [
+     35,
+     35,
+     35
+    ]
+   }
+  ],
+  "wheel": "Fake sale costs $210. Inspection trip costs $18. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on inspection trip instead?",
+  "forecast": {
+   "target": 1,
+   "story": "The seller reused the same phone photo in three different neighbourhood listings."
+  }
+ },
+ {
+  "id": 56,
+  "title": "Job supplies",
+  "setup": "An online job offer asks for a supply fee today. The actual employer has a hiring desk you can call to check the opening.",
+  "group": "Scams and payment verification",
+  "art": "scam-check",
+  "goal": "Decide how to handle fake opening and delayed shift.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Fake opening"
+   ],
+   [
+    20,
+    "Delayed shift"
+   ]
+  ],
+  "terms": "Compare the request with a trusted record. An early check avoids the first loss. The second cost can still happen. Checking uses your spare time. Proceeding leaves time for a $35 paid task.",
+  "evidence": "Your application is almost complete. Pay $85 for supplies.",
+  "plans": [
+   {
+    "name": "Call the hiring desk",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     45
+    ]
+   },
+   {
+    "name": "Proceed without checking",
+    "price": 0,
+    "due": [
+     0,
+     140,
+     45
+    ],
+    "income": [
+     35,
+     35,
+     35
+    ]
+   }
+  ],
+  "wheel": "Fake opening costs $140. Delayed shift costs $45. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on delayed shift instead?",
+  "forecast": {
+   "target": 1,
+   "story": "The company’s own careers page says this role has already been filled."
+  }
+ },
+ {
+  "id": 57,
+  "title": "Refund message",
+  "setup": "A text promises a refund through a sign-in link. Your provider also lists refunds in its official account portal.",
+  "group": "Scams and payment verification",
+  "art": "scam-check",
+  "goal": "Decide how to handle fake link and processing delay.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Fake link"
+   ],
+   [
+    20,
+    "Processing delay"
+   ]
+  ],
+  "terms": "Compare the request with a trusted record. An early check avoids the first loss. The second cost can still happen. Checking uses your spare time. Proceeding leaves time for a $35 paid task.",
+  "evidence": "You have an unclaimed $185 refund. Sign in through this text to collect it.",
+  "plans": [
+   {
+    "name": "Check the official portal",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     12
+    ]
+   },
+   {
+    "name": "Proceed without checking",
+    "price": 0,
+    "due": [
+     0,
+     190,
+     12
+    ],
+    "income": [
+     35,
+     35,
+     35
+    ]
+   }
+  ],
+  "wheel": "Fake link costs $190. Processing delay costs $12. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on processing delay instead?",
+  "forecast": {
+   "target": 1,
+   "story": "The refund notice arrived minutes after several classmates received identical amounts."
+  }
+ },
+ {
+  "id": 58,
+  "title": "Club fundraiser",
+  "setup": "Your team wants to donate to a school trip. A message lists a payment address that differs from the school website.",
+  "group": "Scams and payment verification",
+  "art": "scam-check",
+  "goal": "Decide how to handle redirected gift and office delay.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Redirected gift"
+   ],
+   [
+    20,
+    "Office delay"
+   ]
+  ],
+  "terms": "Compare the request with a trusted record. An early check avoids the first loss. The second cost can still happen. Checking uses your spare time. Proceeding leaves time for a $35 paid task.",
+  "evidence": "School fundraiser here! Send your $50 gift to this account.",
+  "plans": [
+   {
+    "name": "Use the school page",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     10
+    ]
+   },
+   {
+    "name": "Proceed without checking",
+    "price": 0,
+    "due": [
+     0,
+     100,
+     10
+    ],
+    "income": [
+     35,
+     35,
+     35
+    ]
+   }
+  ],
+  "wheel": "Redirected gift costs $100. Office delay costs $10. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on office delay instead?",
+  "forecast": {
+   "target": 1,
+   "story": "The charity’s treasurer says the account on the poster changed overnight."
+  }
+ },
+ {
+  "id": 59,
+  "title": "Friend needs a ride",
+  "setup": "A friend’s account asks for ride money. You have their saved number and can call to check who needs help.",
+  "group": "Scams and payment verification",
+  "art": "scam-check",
+  "goal": "Decide how to handle stolen account and late pickup.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Stolen account"
+   ],
+   [
+    20,
+    "Late pickup"
+   ]
+  ],
+  "terms": "Compare the request with a trusted record. An early check avoids the first loss. The second cost can still happen. Checking uses your spare time. Proceeding leaves time for a $35 paid task.",
+  "evidence": "Hey, can you send $90? I need a ride home.",
+  "plans": [
+   {
+    "name": "Call your friend",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     25
+    ]
+   },
+   {
+    "name": "Proceed without checking",
+    "price": 0,
+    "due": [
+     0,
+     110,
+     25
+    ],
+    "income": [
+     35,
+     35,
+     35
+    ]
+   }
+  ],
+  "wheel": "Stolen account costs $110. Late pickup costs $25. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on late pickup instead?",
+  "forecast": {
+   "target": 1,
+   "story": "Your friend’s account just messaged the whole group asking for the same ride money."
+  }
+ },
+ {
+  "id": 60,
+  "title": "Shipping invoice",
+  "setup": "An instrument you ordered is on its way. An unexpected invoice asks for another payment before the parcel can move.",
+  "group": "Scams and payment verification",
+  "art": "scam-check",
+  "goal": "Decide how to handle fake invoice and delivery delay.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Fake invoice"
+   ],
+   [
+    20,
+    "Delivery delay"
+   ]
+  ],
+  "terms": "Compare the request with a trusted record. An early check avoids the first loss. The second cost can still happen. Checking uses your spare time. Proceeding leaves time for a $35 paid task.",
+  "evidence": "Your instrument is ready to ship. Pay this extra $40 invoice.",
+  "plans": [
+   {
+    "name": "Check the original order",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     20
+    ]
+   },
+   {
+    "name": "Proceed without checking",
+    "price": 0,
+    "due": [
+     0,
+     160,
+     20
+    ],
+    "income": [
+     35,
+     35,
+     35
+    ]
+   }
+  ],
+  "wheel": "Fake invoice costs $160. Delivery delay costs $20. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on delivery delay instead?",
+  "forecast": {
+   "target": 2,
+   "story": "A backlog at the depot is holding up this week’s invoice checks."
+  }
+ },
+ {
+  "id": 61,
+  "title": "Shared password",
+  "setup": "Your store account and club account use one password. A notice asks you to review your sign-in settings before the fundraiser.",
+  "group": "Identity and account protection",
+  "art": "identity-protection",
+  "goal": "Decide how to handle password exposed and recovery email lost.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Password exposed"
+   ],
+   [
+    20,
+    "Recovery email lost"
+   ]
+  ],
+  "terms": "Compare the request with a trusted record. An early check avoids the first loss. The second cost can still happen. Checking uses your spare time. Proceeding leaves time for a $35 paid task.",
+  "evidence": "Account settings: the club login and store login use the same password.",
+  "plans": [
+   {
+    "name": "Change the reused password",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     100
+    ]
+   },
+   {
+    "name": "Proceed without checking",
+    "price": 0,
+    "due": [
+     0,
+     240,
+     100
+    ],
+    "income": [
+     35,
+     35,
+     35
+    ]
+   }
+  ],
+  "wheel": "Password exposed costs $240. Recovery email lost costs $100. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on recovery email lost instead?",
+  "forecast": {
+   "target": 1,
+   "story": "The store has sent a notice about exposed logins from last term."
+  }
+ },
+ {
+  "id": 62,
+  "title": "Bank code",
+  "setup": "A caller says someone is using your card and asks for a code. The real bank number is printed on your card.",
+  "group": "Identity and account protection",
+  "art": "identity-protection",
+  "goal": "Decide how to handle impersonator and separate account issue.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Impersonator"
+   ],
+   [
+    20,
+    "Separate account issue"
+   ]
+  ],
+  "terms": "Compare the request with a trusted record. An early check avoids the first loss. The second cost can still happen. Checking uses your spare time. Proceeding leaves time for a $35 paid task.",
+  "evidence": "Incoming call: please read the code we just texted you.",
+  "plans": [
+   {
+    "name": "Call the number on your card",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     95
+    ]
+   },
+   {
+    "name": "Proceed without checking",
+    "price": 0,
+    "due": [
+     0,
+     450,
+     95
+    ],
+    "income": [
+     35,
+     35,
+     35
+    ]
+   }
+  ],
+  "wheel": "Impersonator costs $450. Separate account issue costs $95. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on separate account issue instead?",
+  "forecast": {
+   "target": 1,
+   "story": "Another student just reported a caller using exactly the same bank script."
+  }
+ },
+ {
+  "id": 63,
+  "title": "Missing wallet",
+  "setup": "Your wallet holds both your card and ID. Your account app lets you freeze the card and report the loss.",
+  "group": "Identity and account protection",
+  "art": "identity-protection",
+  "goal": "Decide how to handle card misuse and id replacement.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Card misuse"
+   ],
+   [
+    20,
+    "ID replacement"
+   ]
+  ],
+  "terms": "Compare the request with a trusted record. An early check avoids the first loss. The second cost can still happen. Checking uses your spare time. Proceeding leaves time for a $35 paid task.",
+  "evidence": "Wallet inventory: payment card, student ID and spare ID in one place.",
+  "plans": [
+   {
+    "name": "Freeze the card",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     75
+    ]
+   },
+   {
+    "name": "Proceed without checking",
+    "price": 0,
+    "due": [
+     0,
+     280,
+     75
+    ],
+    "income": [
+     35,
+     35,
+     35
+    ]
+   }
+  ],
+  "wheel": "Card misuse costs $280. ID replacement costs $75. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on id replacement instead?",
+  "forecast": {
+   "target": 1,
+   "story": "A transit rider saw someone pick up your wallet and leave the platform."
+  }
+ },
+ {
+  "id": 64,
+  "title": "New inquiry",
+  "setup": "You receive an alert about a credit check you did not request. Your official report lets you verify what happened.",
+  "group": "Identity and account protection",
+  "art": "identity-protection",
+  "goal": "Decide how to handle fake account and record error.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Fake account"
+   ],
+   [
+    20,
+    "Record error"
+   ]
+  ],
+  "terms": "Compare the request with a trusted record. An early check avoids the first loss. The second cost can still happen. Checking uses your spare time. Proceeding leaves time for a $35 paid task.",
+  "evidence": "Monitoring offer: receive immediate alerts about new credit inquiries.",
+  "plans": [
+   {
+    "name": "Review the official report",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     80
+    ]
+   },
+   {
+    "name": "Proceed without checking",
+    "price": 0,
+    "due": [
+     0,
+     320,
+     80
+    ],
+    "income": [
+     35,
+     35,
+     35
+    ]
+   }
+  ],
+  "wheel": "Fake account costs $320. Record error costs $80. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on record error instead?",
+  "forecast": {
+   "target": 2,
+   "story": "The credit report shows another person’s middle initial beside the inquiry."
+  }
+ },
+ {
+  "id": 65,
+  "title": "Old statement",
+  "setup": "You find bank statements in a shared recycling bin. They show your account details. You can recover and securely dispose of the papers.",
+  "group": "Identity and account protection",
+  "art": "identity-protection",
+  "goal": "Decide how to handle identity misuse and other account issue.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Identity misuse"
+   ],
+   [
+    20,
+    "Other account issue"
+   ]
+  ],
+  "terms": "Compare the request with a trusted record. An early check avoids the first loss. The second cost can still happen. Checking uses your spare time. Proceeding leaves time for a $35 paid task.",
+  "evidence": "Recycling bin: an old statement still shows your full account details.",
+  "plans": [
+   {
+    "name": "Secure the papers",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     85
+    ]
+   },
+   {
+    "name": "Proceed without checking",
+    "price": 0,
+    "due": [
+     0,
+     310,
+     85
+    ],
+    "income": [
+     35,
+     35,
+     35
+    ]
+   }
+  ],
+  "wheel": "Identity misuse costs $310. Other account issue costs $85. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on other account issue instead?",
+  "forecast": {
+   "target": 1,
+   "story": "The recycling bin holding your statement spilled across the shared hallway."
+  }
+ },
+ {
+  "id": 66,
+  "title": "Club signup",
+  "setup": "Your club form collects birthdays and addresses. The preview shows that anyone with the link can read the list.",
+  "group": "Identity and account protection",
+  "art": "identity-protection",
+  "goal": "Decide how to handle shared details and unrelated error.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Shared details"
+   ],
+   [
+    20,
+    "Unrelated error"
+   ]
+  ],
+  "terms": "Compare the request with a trusted record. An early check avoids the first loss. The second cost can still happen. Checking uses your spare time. Proceeding leaves time for a $35 paid task.",
+  "evidence": "Public form preview: the club sign-up asks for birthdays.",
+  "plans": [
+   {
+    "name": "Restrict the form",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     65
+    ]
+   },
+   {
+    "name": "Proceed without checking",
+    "price": 0,
+    "due": [
+     0,
+     200,
+     65
+    ],
+    "income": [
+     35,
+     35,
+     35
+    ]
+   }
+  ],
+  "wheel": "Shared details costs $200. Unrelated error costs $65. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on unrelated error instead?",
+  "forecast": {
+   "target": 1,
+   "story": "The signup sheet is now visible to everyone in the club chat."
+  }
+ },
+ {
+  "id": 67,
+  "title": "Lost phone",
+  "setup": "You use your phone for your student job. Your accounts stay signed in and the phone can be opened from the lock screen.",
+  "group": "Identity and account protection",
+  "art": "identity-protection",
+  "goal": "Decide how to handle account misuse and device repair.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Account misuse"
+   ],
+   [
+    20,
+    "Device repair"
+   ]
+  ],
+  "terms": "Compare the request with a trusted record. An early check avoids the first loss. The second cost can still happen. Checking uses your spare time. Proceeding leaves time for a $35 paid task.",
+  "evidence": "Device settings: this phone opens without a passcode and remembers your accounts.",
+  "plans": [
+   {
+    "name": "Lock the phone",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     180
+    ]
+   },
+   {
+    "name": "Proceed without checking",
+    "price": 0,
+    "due": [
+     0,
+     350,
+     180
+    ],
+    "income": [
+     35,
+     35,
+     35
+    ]
+   }
+  ],
+  "wheel": "Account misuse costs $350. Device repair costs $180. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on device repair instead?",
+  "forecast": {
+   "target": 1,
+   "story": "A friend saw your lost phone light up with its screen still unlocked."
+  }
+ },
+ {
+  "id": 68,
+  "title": "Send your ID",
+  "setup": "A service asks you to email a photo of your ID. Its official account has a secure document upload page.",
+  "group": "Identity and account protection",
+  "art": "identity-protection",
+  "goal": "Decide how to handle wrong recipient and processing delay.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Wrong recipient"
+   ],
+   [
+    20,
+    "Processing delay"
+   ]
+  ],
+  "terms": "Compare the request with a trusted record. An early check avoids the first loss. The second cost can still happen. Checking uses your spare time. Proceeding leaves time for a $35 paid task.",
+  "evidence": "Please email us a copy of your ID to finish setup.",
+  "plans": [
+   {
+    "name": "Use the secure portal",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     30
+    ]
+   },
+   {
+    "name": "Proceed without checking",
+    "price": 0,
+    "due": [
+     0,
+     230,
+     30
+    ],
+    "income": [
+     35,
+     35,
+     35
+    ]
+   }
+  ],
+  "wheel": "Wrong recipient costs $230. Processing delay costs $30. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on processing delay instead?",
+  "forecast": {
+   "target": 1,
+   "story": "The address on the request differs by one letter from the office directory."
+  }
+ },
+ {
+  "id": 69,
+  "title": "Unknown card",
+  "setup": "An unfamiliar card appears on a statement. You can check the official report and contact the issuer yourself.",
+  "group": "Identity and account protection",
+  "art": "identity-protection",
+  "goal": "Decide how to handle fraudulent balance and clerical error.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Fraudulent balance"
+   ],
+   [
+    20,
+    "Clerical error"
+   ]
+  ],
+  "terms": "Compare the request with a trusted record. An early check avoids the first loss. The second cost can still happen. Checking uses your spare time. Proceeding leaves time for a $35 paid task.",
+  "evidence": "Account reminder: your statements are ready for review.",
+  "plans": [
+   {
+    "name": "Contact the issuer",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     75
+    ]
+   },
+   {
+    "name": "Proceed without checking",
+    "price": 0,
+    "due": [
+     0,
+     400,
+     75
+    ],
+    "income": [
+     35,
+     35,
+     35
+    ]
+   }
+  ],
+  "wheel": "Fraudulent balance costs $400. Clerical error costs $75. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on clerical error instead?",
+  "forecast": {
+   "target": 2,
+   "story": "The last digit on the statement differs from the account on your own paperwork."
+  }
+ },
+ {
+  "id": 70,
+  "title": "Library tablet",
+  "setup": "Your shift starts soon and your banking session is open on a shared tablet. The sign-out screen lets you clear the session.",
+  "group": "Identity and account protection",
+  "art": "identity-protection",
+  "goal": "Decide how to handle session misuse and unrelated fee.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Session misuse"
+   ],
+   [
+    20,
+    "Unrelated fee"
+   ]
+  ],
+  "terms": "Compare the request with a trusted record. An early check avoids the first loss. The second cost can still happen. Checking uses your spare time. Proceeding leaves time for a $35 paid task.",
+  "evidence": "Shared tablet: your banking session is still open.",
+  "plans": [
+   {
+    "name": "Sign out and clear the session",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     35
+    ]
+   },
+   {
+    "name": "Proceed without checking",
+    "price": 0,
+    "due": [
+     0,
+     260,
+     35
+    ],
+    "income": [
+     35,
+     35,
+     35
+    ]
+   }
+  ],
+  "wheel": "Session misuse costs $260. Unrelated fee costs $35. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on unrelated fee instead?",
+  "forecast": {
+   "target": 1,
+   "story": "The person after you sat down before the tablet’s screen locked."
+  }
+ },
+ {
+  "id": 71,
+  "title": "Appliance repair",
+  "setup": "Your kitchen fridge is making a grinding sound. A shop offers to check it today before you commit to a loan for repairs.",
+  "group": "Credit borrowing and debt",
+  "art": "credit-shortfall",
+  "goal": "Decide how to handle small repair and replacement.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Small repair"
+   ],
+   [
+    20,
+    "Replacement"
+   ]
+  ],
+  "terms": "Book an inspection for $60. That takes care of the small repair cost. You still pay for replacement.",
+  "plans": [
+   {
+    "name": "Book an inspection",
+    "price": 60,
+    "due": [
+     0,
+     0,
+     750
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     180,
+     750
+    ]
+   }
+  ],
+  "wheel": "Small repair costs $180. Replacement costs $750. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on replacement instead?",
+  "forecast": {
+   "target": 2,
+   "story": "The repair shop hears the fridge motor cutting out even with the door shut."
+  }
+ },
+ {
+  "id": 72,
+  "title": "Card balance",
+  "setup": "You have one repair bill on your card. Paying for an inspection now could reduce the next bill and the amount you borrow.",
+  "group": "Credit borrowing and debt",
+  "art": "credit-shortfall",
+  "goal": "Decide how to handle small bill and large bill.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Small bill"
+   ],
+   [
+    20,
+    "Large bill"
+   ]
+  ],
+  "terms": "Inspect the appliance for $20. That takes care of the small bill cost. You still pay for large bill.",
+  "plans": [
+   {
+    "name": "Inspect the appliance",
+    "price": 20,
+    "due": [
+     0,
+     0,
+     780
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     220,
+     780
+    ]
+   }
+  ],
+  "wheel": "Small bill costs $220. Large bill costs $780. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on large bill instead?",
+  "forecast": {
+   "target": 2,
+   "story": "Two purchases are due on the same card statement this week."
+  }
+ },
+ {
+  "id": 73,
+  "title": "Repair on credit",
+  "setup": "Your bike chain slips on the way to work. A mechanic offers a tune-up today. If parts fail later, you must pay the remaining repair bill.",
+  "group": "Credit borrowing and debt",
+  "art": "credit-shortfall",
+  "goal": "Decide how to handle chain repair and drivetrain repair.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Chain repair"
+   ],
+   [
+    20,
+    "Drivetrain repair"
+   ]
+  ],
+  "terms": "Tune up the bike for $25. That takes care of the chain repair cost. You still pay for drivetrain repair. Financing puts the repair plus a $25 fee on your debt when a repair happens.",
+  "plans": [
+   {
+    "name": "Tune up the bike",
+    "price": 25,
+    "due": [
+     0,
+     0,
+     680
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     220,
+     680
+    ]
+   },
+   {
+    "name": "Finance the repair",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     0
+    ],
+    "debt": [
+     0,
+     245,
+     705
+    ]
+   }
+  ],
+  "wheel": "Chain repair costs $220. Drivetrain repair costs $680. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on drivetrain repair instead?",
+  "forecast": {
+   "target": 2,
+   "story": "The mechanic spots worn gear teeth as well as the slipping chain."
+  }
+ },
+ {
+  "id": 74,
+  "title": "Used fridge",
+  "setup": "A neighbour offers a used fridge for your shared flat. You can pay a technician to inspect it before you take it home.",
+  "group": "Credit borrowing and debt",
+  "art": "credit-shortfall",
+  "goal": "Decide how to handle seal fails and motor fails.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Seal fails"
+   ],
+   [
+    20,
+    "Motor fails"
+   ]
+  ],
+  "terms": "Inspect the fridge for $30. That takes care of the seal fails cost. You still pay for motor fails.",
+  "plans": [
+   {
+    "name": "Inspect the fridge",
+    "price": 30,
+    "due": [
+     0,
+     0,
+     620
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     160,
+     620
+    ]
+   }
+  ],
+  "wheel": "Seal fails costs $160. Motor fails costs $620. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on motor fails instead?",
+  "forecast": {
+   "target": 1,
+   "story": "Cold air is leaking around a visible tear in the fridge seal."
+  }
+ },
+ {
+  "id": 75,
+  "title": "Refund buffer",
+  "setup": "Your household expects a refund. You can use some available cash for a service visit today or keep the cash for any repair.",
+  "group": "Credit borrowing and debt",
+  "art": "credit-shortfall",
+  "goal": "Decide how to handle small repair and big repair.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Small repair"
+   ],
+   [
+    20,
+    "Big repair"
+   ]
+  ],
+  "terms": "Book a service visit for $35. That takes care of the small repair cost. You still pay for big repair.",
+  "plans": [
+   {
+    "name": "Book a service visit",
+    "price": 35,
+    "due": [
+     0,
+     0,
+     850
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     210,
+     850
+    ]
+   }
+  ],
+  "wheel": "Small repair costs $210. Big repair costs $850. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on big repair instead?",
+  "forecast": {
+   "target": 2,
+   "story": "The machine started making a grinding noise after yesterday’s breakdown."
+  }
+ },
+ {
+  "id": 76,
+  "title": "Scooter loan",
+  "setup": "You use a financed scooter for class. A service appointment today can reduce some repair costs before the next payment comes due.",
+  "group": "Credit borrowing and debt",
+  "art": "credit-shortfall",
+  "goal": "Decide how to handle brake repair and motor damage.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Brake repair"
+   ],
+   [
+    20,
+    "Motor damage"
+   ]
+  ],
+  "terms": "Service the scooter for $40. That takes care of the brake repair cost. You still pay for motor damage. Financing puts the repair plus a $25 fee on your debt when a repair happens.",
+  "plans": [
+   {
+    "name": "Service the scooter",
+    "price": 40,
+    "due": [
+     0,
+     0,
+     790
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     200,
+     790
+    ]
+   },
+   {
+    "name": "Finance the repair",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     0
+    ],
+    "debt": [
+     0,
+     225,
+     815
+    ]
+   }
+  ],
+  "wheel": "Brake repair costs $200. Motor damage costs $790. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on motor damage instead?",
+  "forecast": {
+   "target": 1,
+   "story": "The scooter brake rubs against the wheel even on level ground."
+  }
+ },
+ {
+  "id": 77,
+  "title": "Bill due Friday",
+  "setup": "Your heating bill is due before payday. A small service fee today lets you check the meter and correct an avoidable charge.",
+  "group": "Credit borrowing and debt",
+  "art": "credit-shortfall",
+  "goal": "Decide how to handle meter error and cold-weather bill.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Meter error"
+   ],
+   [
+    20,
+    "Cold-weather bill"
+   ]
+  ],
+  "terms": "Check the meter for $45. That takes care of the meter error cost. You still pay for cold-weather bill.",
+  "plans": [
+   {
+    "name": "Check the meter",
+    "price": 45,
+    "due": [
+     0,
+     0,
+     420
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     150,
+     420
+    ]
+   }
+  ],
+  "wheel": "Meter error costs $150. Cold-weather bill costs $420. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on cold-weather bill instead?",
+  "forecast": {
+   "target": 2,
+   "story": "An overnight freeze kept the heaters running into the morning."
+  }
+ },
+ {
+  "id": 78,
+  "title": "Phone instalments",
+  "setup": "Your phone is still on a payment plan. A protective case can reduce impact damage while the balance is outstanding.",
+  "group": "Credit borrowing and debt",
+  "art": "credit-shortfall",
+  "goal": "Decide how to handle dropped phone and phone stolen.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Dropped phone"
+   ],
+   [
+    20,
+    "Phone stolen"
+   ]
+  ],
+  "terms": "Buy a protective case for $50. That takes care of the dropped phone cost. You still pay for phone stolen.",
+  "plans": [
+   {
+    "name": "Buy a protective case",
+    "price": 50,
+    "due": [
+     0,
+     0,
+     820
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     310,
+     820
+    ]
+   }
+  ],
+  "wheel": "Dropped phone costs $310. Phone stolen costs $820. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on phone stolen instead?",
+  "forecast": {
+   "target": 1,
+   "story": "Your phone case cracked just before a week of crowded commutes."
+  }
+ },
+ {
+  "id": 79,
+  "title": "After the flood",
+  "setup": "Your ground-floor unit has flooded before. Raising your work equipment may save a repair bill that would otherwise need financing.",
+  "group": "Credit borrowing and debt",
+  "art": "credit-shortfall",
+  "goal": "Decide how to handle floor flooded and ceiling damage.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Floor flooded"
+   ],
+   [
+    20,
+    "Ceiling damage"
+   ]
+  ],
+  "terms": "Raise the equipment for $55. That takes care of the floor flooded cost. You still pay for ceiling damage.",
+  "plans": [
+   {
+    "name": "Raise the equipment",
+    "price": 55,
+    "due": [
+     0,
+     0,
+     820
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     390,
+     820
+    ]
+   }
+  ],
+  "wheel": "Floor flooded costs $390. Ceiling damage costs $820. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on ceiling damage instead?",
+  "forecast": {
+   "target": 1,
+   "story": "Rainwater from the last storm is still sitting at the basement entrance."
+  }
+ },
+ {
+  "id": 80,
+  "title": "Emergency checkout",
+  "setup": "You need a working laptop for exams. You can have your current one serviced today before deciding whether to finance a replacement.",
+  "group": "Credit borrowing and debt",
+  "art": "credit-shortfall",
+  "goal": "Decide how to handle battery failure and board failure.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Battery failure"
+   ],
+   [
+    20,
+    "Board failure"
+   ]
+  ],
+  "terms": "Service the laptop for $60. That takes care of the battery failure cost. You still pay for board failure. Financing puts the repair plus a $25 fee on your debt when a repair happens.",
+  "plans": [
+   {
+    "name": "Service the laptop",
+    "price": 60,
+    "due": [
+     0,
+     0,
+     790
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     220,
+     790
+    ]
+   },
+   {
+    "name": "Finance the repair",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     0
+    ],
+    "debt": [
+     0,
+     245,
+     815
+    ]
+   }
+  ],
+  "wheel": "Battery failure costs $220. Board failure costs $790. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on board failure instead?",
+  "forecast": {
+   "target": 1,
+   "story": "The repair counter sees your battery level drop while the device is idle."
+  }
+ },
+ {
+  "id": 81,
+  "title": "Earn the bonus",
+  "setup": "A weekend shift pays extra if you bring a working bike. A service check could keep the repair bill manageable on the way in.",
+  "group": "Emergency savings and tradeoffs",
+  "art": "policy-review",
+  "goal": "Decide how to handle flat tire and bike damage.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Flat tire"
+   ],
+   [
+    20,
+    "Bike damage"
+   ]
+  ],
+  "terms": "Service the bike for $20. That takes care of the flat tire cost. You still pay for bike damage. The extra shift pays $160 on a clear day, $60 on the first loss, and $0 on the second.",
+  "plans": [
+   {
+    "name": "Service the bike",
+    "price": 20,
+    "due": [
+     0,
+     0,
+     550
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     150,
+     550
+    ]
+   },
+   {
+    "name": "Take the extra shift",
+    "price": 0,
+    "due": [
+     0,
+     150,
+     550
+    ],
+    "income": [
+     160,
+     60,
+     0
+    ]
+   }
+  ],
+  "wheel": "Flat tire costs $150. Bike damage costs $550. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on bike damage instead?",
+  "forecast": {
+   "target": 1,
+   "story": "A strip of broken glass lies across your usual cycling route."
+  }
+ },
+ {
+  "id": 82,
+  "title": "Cut hours",
+  "setup": "Your employer may cut shifts. You can pay to qualify for a backup shift before the schedule comes out.",
+  "group": "Emergency savings and tradeoffs",
+  "art": "policy-review",
+  "goal": "Decide how to handle one shift lost and several shifts lost.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "One shift lost"
+   ],
+   [
+    20,
+    "Several shifts lost"
+   ]
+  ],
+  "terms": "Qualify for backup shifts for $25. That takes care of the one shift lost cost. You still pay for several shifts lost.",
+  "plans": [
+   {
+    "name": "Qualify for backup shifts",
+    "price": 25,
+    "due": [
+     0,
+     0,
+     460
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     130,
+     460
+    ]
+   }
+  ],
+  "wheel": "One shift lost costs $130. Several shifts lost costs $460. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on several shifts lost instead?",
+  "forecast": {
+   "target": 2,
+   "story": "The manager has shortened the schedule for the whole weekend."
+  }
+ },
+ {
+  "id": 83,
+  "title": "Festival envelope",
+  "setup": "Your rent money is set aside. You have extra cash for a festival and can book backup travel before tickets sell out.",
+  "group": "Emergency savings and tradeoffs",
+  "art": "policy-review",
+  "goal": "Decide how to handle bus delay and route closed.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Bus delay"
+   ],
+   [
+    20,
+    "Route closed"
+   ]
+  ],
+  "terms": "Reserve backup travel for $30. That takes care of the bus delay cost. You still pay for route closed.",
+  "plans": [
+   {
+    "name": "Reserve backup travel",
+    "price": 30,
+    "due": [
+     0,
+     0,
+     320
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     120,
+     320
+    ]
+   }
+  ],
+  "wheel": "Bus delay costs $120. Route closed costs $320. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on route closed instead?",
+  "forecast": {
+   "target": 1,
+   "story": "Roadworks have pushed several buses behind schedule this morning."
+  }
+ },
+ {
+  "id": 84,
+  "title": "Battery fund",
+  "setup": "You have a laptop for homework. The battery is wearing out, and a service check could catch trouble before exam week.",
+  "group": "Emergency savings and tradeoffs",
+  "art": "policy-review",
+  "goal": "Decide how to handle battery swap and urgent repair.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Battery swap"
+   ],
+   [
+    20,
+    "Urgent repair"
+   ]
+  ],
+  "terms": "Check the battery for $35. That takes care of the battery swap cost. You still pay for urgent repair.",
+  "plans": [
+   {
+    "name": "Check the battery",
+    "price": 35,
+    "due": [
+     0,
+     0,
+     450
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     190,
+     450
+    ]
+   }
+  ],
+  "wheel": "Battery swap costs $190. Urgent repair costs $450. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on urgent repair instead?",
+  "forecast": {
+   "target": 1,
+   "story": "Your battery warning light came on twice on the way to work."
+  }
+ },
+ {
+  "id": 85,
+  "title": "Winter boots",
+  "setup": "You walk to work in winter. Repairing the soles today may avoid a costly replacement on short notice.",
+  "group": "Emergency savings and tradeoffs",
+  "art": "policy-review",
+  "goal": "Decide how to handle sole breaks and boots lost.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Sole breaks"
+   ],
+   [
+    20,
+    "Boots lost"
+   ]
+  ],
+  "terms": "Repair the soles for $40. That takes care of the sole breaks cost. You still pay for boots lost.",
+  "plans": [
+   {
+    "name": "Repair the soles",
+    "price": 40,
+    "due": [
+     0,
+     0,
+     240
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     145,
+     240
+    ]
+   }
+  ],
+  "wheel": "Sole breaks costs $145. Boots lost costs $240. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on boots lost instead?",
+  "forecast": {
+   "target": 1,
+   "story": "The seam between your boot and its sole has started to open."
+  }
+ },
+ {
+  "id": 86,
+  "title": "Club reserve",
+  "setup": "Your club runs a weekend event. You can pay for a safety inspection before a shared piece of equipment breaks.",
+  "group": "Emergency savings and tradeoffs",
+  "art": "policy-review",
+  "goal": "Decide how to handle loose fitting and power failure.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Loose fitting"
+   ],
+   [
+    20,
+    "Power failure"
+   ]
+  ],
+  "terms": "Inspect the equipment for $45. That takes care of the loose fitting cost. You still pay for power failure.",
+  "plans": [
+   {
+    "name": "Inspect the equipment",
+    "price": 45,
+    "due": [
+     0,
+     0,
+     420
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     150,
+     420
+    ]
+   }
+  ],
+  "wheel": "Loose fitting costs $150. Power failure costs $420. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on power failure instead?",
+  "forecast": {
+   "target": 1,
+   "story": "One connector wobbles during the club’s sound check."
+  }
+ },
+ {
+  "id": 87,
+  "title": "Ride home",
+  "setup": "Your concert ends late. You can reserve a ride before the show or take your chances on the last bus.",
+  "group": "Emergency savings and tradeoffs",
+  "art": "policy-review",
+  "goal": "Decide how to handle missed bus and route closure.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Missed bus"
+   ],
+   [
+    20,
+    "Route closure"
+   ]
+  ],
+  "terms": "Reserve the ride for $50. That takes care of the missed bus cost. You still pay for route closure.",
+  "plans": [
+   {
+    "name": "Reserve the ride",
+    "price": 50,
+    "due": [
+     0,
+     0,
+     210
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     100,
+     210
+    ]
+   }
+  ],
+  "wheel": "Missed bus costs $100. Route closure costs $210. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on route closure instead?",
+  "forecast": {
+   "target": 2,
+   "story": "A parade barricade has appeared across the night bus route."
+  }
+ },
+ {
+  "id": 88,
+  "title": "Phone for work",
+  "setup": "You take orders on your phone. A service check can reduce the cost of a breakdown before a paid shift.",
+  "group": "Emergency savings and tradeoffs",
+  "art": "policy-review",
+  "goal": "Decide how to handle battery fails and phone damaged.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Battery fails"
+   ],
+   [
+    20,
+    "Phone damaged"
+   ]
+  ],
+  "terms": "Service the phone for $55. That takes care of the battery fails cost. You still pay for phone damaged.",
+  "plans": [
+   {
+    "name": "Service the phone",
+    "price": 55,
+    "due": [
+     0,
+     0,
+     570
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     210,
+     570
+    ]
+   }
+  ],
+  "wheel": "Battery fails costs $210. Phone damaged costs $570. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on phone damaged instead?",
+  "forecast": {
+   "target": 1,
+   "story": "Your work phone shut down twice before its battery gauge reached empty."
+  }
+ },
+ {
+  "id": 89,
+  "title": "Helping at home",
+  "setup": "You promised to pick up groceries for your family. An insulated box could protect the food during a delay on the way back.",
+  "group": "Emergency savings and tradeoffs",
+  "art": "policy-review",
+  "goal": "Decide how to handle food warms up and bag lost.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Food warms up"
+   ],
+   [
+    20,
+    "Bag lost"
+   ]
+  ],
+  "terms": "Buy an insulated box for $60. That takes care of the food warms up cost. You still pay for bag lost.",
+  "plans": [
+   {
+    "name": "Buy an insulated box",
+    "price": 60,
+    "due": [
+     0,
+     0,
+     220
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     160,
+     220
+    ]
+   }
+  ],
+  "wheel": "Food warms up costs $160. Bag lost costs $220. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on bag lost instead?",
+  "forecast": {
+   "target": 1,
+   "story": "The zip on the insulated food bag has split during the trip home."
+  }
+ },
+ {
+  "id": 90,
+  "title": "Console warranty",
+  "setup": "Your used console runs a school games night. Parts could fail, or someone might spill a drink during setup.",
+  "group": "Emergency savings and tradeoffs",
+  "art": "policy-review",
+  "goal": "Decide how to handle parts failure and liquid damage.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Parts failure"
+   ],
+   [
+    20,
+    "Liquid damage"
+   ]
+  ],
+  "terms": "For each event you cover, you pay the first $50 of its bill. The policy pays the rest. An uncovered event costs you the full bill.",
+  "plans": [
+   {
+    "name": "Parts failure cover",
+    "price": 30,
+    "due": [
+     0,
+     50,
+     530
+    ],
+    "paid": [
+     0,
+     200,
+     0
+    ]
+   },
+   {
+    "name": "Liquid damage cover",
+    "price": 60,
+    "due": [
+     0,
+     250,
+     50
+    ],
+    "paid": [
+     0,
+     0,
+     480
+    ]
+   },
+   {
+    "name": "Cover both",
+    "price": 81,
+    "due": [
+     0,
+     50,
+     50
+    ],
+    "paid": [
+     0,
+     200,
+     480
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     250,
+     530
+    ]
+   }
+  ],
+  "wheel": "Parts failure costs $250. Liquid damage costs $530. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on liquid damage instead?",
+  "forecast": {
+   "target": 2,
+   "story": "The only place for the console tonight is beside the drinks table."
+  }
+ },
+ {
+  "id": 91,
+  "title": "Block party",
+  "setup": "Your block rents speakers for a street party. You store them overnight in a basement near a water line.",
+  "group": "Mixed risks and capstones",
+  "art": "compare-replay",
+  "goal": "Decide how to handle theft and water damage.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Theft"
+   ],
+   [
+    20,
+    "Water damage"
+   ]
+  ],
+  "terms": "For each event you cover, you pay the first $50 of its bill. The policy pays the rest. An uncovered event costs you the full bill.",
+  "plans": [
+   {
+    "name": "Theft cover",
+    "price": 115,
+    "due": [
+     0,
+     50,
+     650
+    ],
+    "paid": [
+     0,
+     900,
+     0
+    ]
+   },
+   {
+    "name": "Water damage cover",
+    "price": 70,
+    "due": [
+     0,
+     950,
+     50
+    ],
+    "paid": [
+     0,
+     0,
+     600
+    ]
+   },
+   {
+    "name": "Cover both",
+    "price": 166,
+    "due": [
+     0,
+     50,
+     50
+    ],
+    "paid": [
+     0,
+     900,
+     600
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     950,
+     650
+    ]
+   }
+  ],
+  "wheel": "Theft costs $950. Water damage costs $650. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on water damage instead?",
+  "forecast": {
+   "target": 2,
+   "story": "Rainwater is collecting against the basement wall beside the speakers."
+  }
+ },
+ {
+  "id": 92,
+  "title": "Home studio",
+  "setup": "Your microphone and laptop help you earn recording fees. They stay in a shared studio accessible to several people.",
+  "group": "Mixed risks and capstones",
+  "art": "compare-replay",
+  "goal": "Decide how to handle theft and fire.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Theft"
+   ],
+   [
+    20,
+    "Fire"
+   ]
+  ],
+  "terms": "For each event you cover, you pay the first $100 of its bill. The policy pays the rest. An uncovered event costs you the full bill.",
+  "plans": [
+   {
+    "name": "Theft cover",
+    "price": 180,
+    "due": [
+     0,
+     100,
+     1900
+    ],
+    "paid": [
+     0,
+     1400,
+     0
+    ]
+   },
+   {
+    "name": "Fire cover",
+    "price": 210,
+    "due": [
+     0,
+     1500,
+     100
+    ],
+    "paid": [
+     0,
+     0,
+     1800
+    ]
+   },
+   {
+    "name": "Cover both",
+    "price": 351,
+    "due": [
+     0,
+     100,
+     100
+    ],
+    "paid": [
+     0,
+     1400,
+     1800
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     1500,
+     1900
+    ]
+   }
+  ],
+  "wheel": "Theft costs $1,500. Fire costs $1,900. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on fire instead?",
+  "forecast": {
+   "target": 1,
+   "story": "The studio’s shared entry door is stuck open for deliveries."
+  }
+ },
+ {
+  "id": 93,
+  "title": "Winter housing",
+  "setup": "Your flat has one heater and an ageing kitchen outlet. A serious loss could force you to pay for a short hotel stay.",
+  "group": "Mixed risks and capstones",
+  "art": "compare-replay",
+  "goal": "Decide how to handle heat failure and fire.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Heat failure"
+   ],
+   [
+    20,
+    "Fire"
+   ]
+  ],
+  "terms": "For each event you cover, you pay the first $100 of its bill. The policy pays the rest. An uncovered event costs you the full bill.",
+  "plans": [
+   {
+    "name": "Heat failure cover",
+    "price": 40,
+    "due": [
+     0,
+     100,
+     1450
+    ],
+    "paid": [
+     0,
+     220,
+     0
+    ]
+   },
+   {
+    "name": "Fire cover",
+    "price": 160,
+    "due": [
+     0,
+     320,
+     100
+    ],
+    "paid": [
+     0,
+     0,
+     1350
+    ]
+   },
+   {
+    "name": "Cover both",
+    "price": 180,
+    "due": [
+     0,
+     100,
+     100
+    ],
+    "paid": [
+     0,
+     220,
+     1350
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     320,
+     1450
+    ]
+   }
+  ],
+  "wheel": "Heat failure costs $320. Fire costs $1,450. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on fire instead?",
+  "forecast": {
+   "target": 1,
+   "story": "The furnace has been cutting out on the coldest nights."
+  }
+ },
+ {
+  "id": 94,
+  "title": "Weekend commute",
+  "setup": "A new shift pays extra for driving out of town. Your own car is parked in an open lot after dark.",
+  "group": "Mixed risks and capstones",
+  "art": "compare-replay",
+  "goal": "Decide how to handle crash and theft.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Crash"
+   ],
+   [
+    20,
+    "Theft"
+   ]
+  ],
+  "terms": "For each event you cover, you pay the first $100 of its bill. The policy pays the rest. An uncovered event costs you the full bill. The extra shift pays $160 on a clear day, $60 on the first loss, and $0 on the second.",
+  "plans": [
+   {
+    "name": "Crash cover",
+    "price": 210,
+    "due": [
+     0,
+     100,
+     2200
+    ],
+    "paid": [
+     0,
+     1650,
+     0
+    ]
+   },
+   {
+    "name": "Theft cover",
+    "price": 240,
+    "due": [
+     0,
+     1750,
+     100
+    ],
+    "paid": [
+     0,
+     0,
+     2100
+    ]
+   },
+   {
+    "name": "Cover both",
+    "price": 405,
+    "due": [
+     0,
+     100,
+     100
+    ],
+    "paid": [
+     0,
+     1650,
+     2100
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     1750,
+     2200
+    ]
+   },
+   {
+    "name": "Take the extra shift",
+    "price": 0,
+    "due": [
+     0,
+     1750,
+     2200
+    ],
+    "income": [
+     160,
+     60,
+     0
+    ]
+   }
+  ],
+  "wheel": "Crash costs $1,750. Theft costs $2,200. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on theft instead?",
+  "forecast": {
+   "target": 1,
+   "story": "Weekend traffic is backing up at an unmarked junction on your route."
+  }
+ },
+ {
+  "id": 95,
+  "title": "School tournament",
+  "setup": "Your team travels for a weekend tournament. A tooth injury or an unexpected prescription could come out of the travel budget.",
+  "group": "Mixed risks and capstones",
+  "art": "compare-replay",
+  "goal": "Decide how to handle dental repair and prescription.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Dental repair"
+   ],
+   [
+    20,
+    "Prescription"
+   ]
+  ],
+  "terms": "For each event you cover, you pay the first $50 of its bill. The policy pays the rest. An uncovered event costs you the full bill.",
+  "plans": [
+   {
+    "name": "Dental repair cover",
+    "price": 70,
+    "due": [
+     0,
+     50,
+     220
+    ],
+    "paid": [
+     0,
+     540,
+     0
+    ]
+   },
+   {
+    "name": "Prescription cover",
+    "price": 25,
+    "due": [
+     0,
+     590,
+     50
+    ],
+    "paid": [
+     0,
+     0,
+     170
+    ]
+   },
+   {
+    "name": "Cover both",
+    "price": 85,
+    "due": [
+     0,
+     50,
+     50
+    ],
+    "paid": [
+     0,
+     540,
+     170
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     590,
+     220
+    ]
+   }
+  ],
+  "wheel": "Dental repair costs $590. Prescription costs $220. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on prescription instead?",
+  "forecast": {
+   "target": 1,
+   "story": "Your mouthguard no longer fits snugly before the tournament."
+  }
+ },
+ {
+  "id": 96,
+  "title": "Claim payment",
+  "setup": "You expect an insurance payment after a flood. A message asks you to update bank details before the claim can be paid.",
+  "group": "Mixed risks and capstones",
+  "art": "compare-replay",
+  "goal": "Decide how to handle diverted payment and processing delay.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Diverted payment"
+   ],
+   [
+    20,
+    "Processing delay"
+   ]
+  ],
+  "terms": "Compare the request with a trusted record. An early check avoids the first loss. The second cost can still happen. Checking uses your spare time. Proceeding leaves time for a $35 paid task.",
+  "evidence": "You expect an insurance payment after a flood. A message asks you to update bank details before the claim can be paid.",
+  "plans": [
+   {
+    "name": "Check the claim portal",
+    "price": 0,
+    "due": [
+     0,
+     0,
+     25
+    ]
+   },
+   {
+    "name": "Proceed without checking",
+    "price": 0,
+    "due": [
+     0,
+     450,
+     25
+    ],
+    "income": [
+     35,
+     35,
+     35
+    ]
+   }
+  ],
+  "wheel": "Diverted payment costs $450. Processing delay costs $25. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on processing delay instead?",
+  "forecast": {
+   "target": 1,
+   "story": "The new payment instructions use a different address from the earlier claim letters."
+  }
+ },
+ {
+  "id": 97,
+  "title": "Space heater",
+  "setup": "Your crew stores gear in a room with an old heater. Fire could damage the gear and a break-in could empty the room.",
+  "group": "Mixed risks and capstones",
+  "art": "compare-replay",
+  "goal": "Decide how to handle fire and theft.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Fire"
+   ],
+   [
+    20,
+    "Theft"
+   ]
+  ],
+  "terms": "For each event you cover, you pay the first $50 of its bill. The policy pays the rest. An uncovered event costs you the full bill.",
+  "plans": [
+   {
+    "name": "Fire cover",
+    "price": 115,
+    "due": [
+     0,
+     50,
+     750
+    ],
+    "paid": [
+     0,
+     910,
+     0
+    ]
+   },
+   {
+    "name": "Theft cover",
+    "price": 80,
+    "due": [
+     0,
+     960,
+     50
+    ],
+    "paid": [
+     0,
+     0,
+     700
+    ]
+   },
+   {
+    "name": "Cover both",
+    "price": 175,
+    "due": [
+     0,
+     50,
+     50
+    ],
+    "paid": [
+     0,
+     910,
+     700
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     960,
+     750
+    ]
+   }
+  ],
+  "wheel": "Fire costs $960. Theft costs $750. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on theft instead?",
+  "forecast": {
+   "target": 1,
+   "story": "The heater plug feels hot after a few minutes beside the boxes."
+  }
+ },
+ {
+  "id": 98,
+  "title": "Family move",
+  "setup": "Your household is moving closer to work. Furniture and boxes spend a night in a rented storage unit during the move.",
+  "group": "Mixed risks and capstones",
+  "art": "compare-replay",
+  "goal": "Decide how to handle fire and theft.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Fire"
+   ],
+   [
+    20,
+    "Theft"
+   ]
+  ],
+  "terms": "For each event you cover, you pay the first $100 of its bill. The policy pays the rest. An uncovered event costs you the full bill.",
+  "plans": [
+   {
+    "name": "Fire cover",
+    "price": 160,
+    "due": [
+     0,
+     100,
+     980
+    ],
+    "paid": [
+     0,
+     1250,
+     0
+    ]
+   },
+   {
+    "name": "Theft cover",
+    "price": 110,
+    "due": [
+     0,
+     1350,
+     100
+    ],
+    "paid": [
+     0,
+     0,
+     880
+    ]
+   },
+   {
+    "name": "Cover both",
+    "price": 243,
+    "due": [
+     0,
+     100,
+     100
+    ],
+    "paid": [
+     0,
+     1250,
+     880
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     1350,
+     980
+    ]
+   }
+  ],
+  "wheel": "Fire costs $1,350. Theft costs $980. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on theft instead?",
+  "forecast": {
+   "target": 2,
+   "story": "Moving-day traffic has left the building entrance propped open."
+  }
+ },
+ {
+  "id": 99,
+  "title": "Work laptop",
+  "setup": "You need your laptop for school and weekend work. A repair after a spill or theft would come out of the same wallet.",
+  "group": "Mixed risks and capstones",
+  "art": "compare-replay",
+  "goal": "Decide how to handle liquid damage and theft.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Liquid damage"
+   ],
+   [
+    20,
+    "Theft"
+   ]
+  ],
+  "terms": "For each event you cover, you pay the first $50 of its bill. The policy pays the rest. An uncovered event costs you the full bill.",
+  "plans": [
+   {
+    "name": "Liquid damage cover",
+    "price": 60,
+    "due": [
+     0,
+     50,
+     1100
+    ],
+    "paid": [
+     0,
+     470,
+     0
+    ]
+   },
+   {
+    "name": "Theft cover",
+    "price": 120,
+    "due": [
+     0,
+     520,
+     50
+    ],
+    "paid": [
+     0,
+     0,
+     1050
+    ]
+   },
+   {
+    "name": "Cover both",
+    "price": 162,
+    "due": [
+     0,
+     50,
+     50
+    ],
+    "paid": [
+     0,
+     470,
+     1050
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     520,
+     1100
+    ]
+   }
+  ],
+  "wheel": "Liquid damage costs $520. Theft costs $1,100. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on theft instead?",
+  "forecast": {
+   "target": 1,
+   "story": "The desk wobbles whenever someone sets a drink beside the work laptop."
+  }
+ },
+ {
+  "id": 100,
+  "title": "Final shift",
+  "setup": "You take an extra shift before moving out. Your gear stays in the apartment while you work and the building has had recent break-ins.",
+  "group": "Mixed risks and capstones",
+  "art": "compare-replay",
+  "goal": "Decide how to handle theft and fire.",
+  "odds": [
+   [
+    50,
+    "Clear day"
+   ],
+   [
+    30,
+    "Theft"
+   ],
+   [
+    20,
+    "Fire"
+   ]
+  ],
+  "terms": "For each event you cover, you pay the first $100 of its bill. The policy pays the rest. An uncovered event costs you the full bill. The extra shift pays $160 on a clear day, $60 on the first loss, and $0 on the second.",
+  "plans": [
+   {
+    "name": "Theft cover",
+    "price": 115,
+    "due": [
+     0,
+     100,
+     1600
+    ],
+    "paid": [
+     0,
+     850,
+     0
+    ]
+   },
+   {
+    "name": "Fire cover",
+    "price": 175,
+    "due": [
+     0,
+     950,
+     100
+    ],
+    "paid": [
+     0,
+     0,
+     1500
+    ]
+   },
+   {
+    "name": "Cover both",
+    "price": 261,
+    "due": [
+     0,
+     100,
+     100
+    ],
+    "paid": [
+     0,
+     850,
+     1500
+    ]
+   },
+   {
+    "name": "Pay out of pocket",
+    "price": 0,
+    "due": [
+     0,
+     950,
+     1600
+    ]
+   },
+   {
+    "name": "Take the extra shift",
+    "price": 0,
+    "due": [
+     0,
+     950,
+     1600
+    ],
+    "income": [
+     160,
+     60,
+     0
+    ]
+   }
+  ],
+  "wheel": "Theft costs $950. Fire costs $1,600. Only one event happens today.",
+  "ask": "Which choice would leave your crew with the most money if the wheel landed on fire instead?",
+  "forecast": {
+   "target": 2,
+   "story": "The extension cord at the closing shift has a scorched socket."
+  }
+ }
+]
